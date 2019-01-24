@@ -2,4 +2,5 @@
 
 Autonomous excavation has a trend nowadays as it is directly linked to the increased research of celestial bodies and  to know more about it. Autonomous excavation bot is a machine which collects the samples of sand, mud, rocks, etc. It also uses modern technology to give accurate and improved results.
 In simple words,
-Excavating robot is a robot with three degrees of freedom in a planar form, can realize the autonomous motion, obstacle avoidance and other special tasks, but its trajectory planning is more complicated than non-redundant structure. 
+Excavating robot is a robot with three degrees of freedom in a planar form, can realize the autonomous motion, obstacle avoidance and other special tasks, but its trajectory planning is more complicated than non-redundant structure.
+![Excavation bot](https://www.google.com/imgres?imgurl=https%3A%2F%2Ffsmedia.imgix.net%2Fcc%2F68%2Fff%2Fe2%2F4698%2F4a78%2F92ed%2F8a6ef6a3dcac%2Fthis-but-twenty-of-them.png%3Fauto%3Dformat%252Ccompress%26w%3D650&imgrefurl=https%3A%2F%2Fwww.inverse.com%2Farticle%2F50875-lunar-outpost-first-commercial-lunar-rover-tested&docid=Ry03QvcI4axnyM&tbnid=FBKa4_IavkfDrM%3A&vet=10ahUKEwiPkaffmYbgAhUIcCsKHTFcAKgQMwhJKAswCw..i&w=1300&h=716&bih=706&biw=1536&q=what%20is%20autonomous%20excavation%20bot%20on%20moon&ved=0ahUKEwiPkaffmYbgAhUIcCsKHTFcAKgQMwhJKAswCw&iact=mrc&uact=8)
