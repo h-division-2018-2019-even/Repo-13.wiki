@@ -11,12 +11,6 @@ __**Autonomous Excavation Bot**__ has a trend nowadays as it is directly linked 
 In simple words,
 **Excavating robot** is a robot with three degrees of freedom in a planar form, can realize the autonomous motion, obstacle avoidance and other special tasks, but its trajectory planning is more complicated than non-redundant structure.
 
-**## References:**
-
-[1]. https://www.vocabulary.com/dictionary/excavation
-[2]. https://techterms.com/definition/bot
-[3].https://mars.nasa.gov/mer/mission/spacecraft_surface_rover.html
-
 ### Solution(s):
 The three important aspects of robotics, i.e. mechanical, electrical, and software, each pose a
 unique challenge when designing a robot. Using these aspects we can design a robot which can fulfill our needs.
@@ -28,4 +22,15 @@ unique challenge when designing a robot. Using these aspects we can design a rob
 ### TABLE 1: INFORMATION COLLECTED BY VARIOUS SOURCES::
 
 Sl.no.     Components or parts used            Mechanism or working principle with links  
-            Electrical                
+            Electrical   
+
+
+
+
+
+
+**## References:**
+
+[1]. https://www.vocabulary.com/dictionary/excavation
+[2]. https://techterms.com/definition/bot
+[3].https://mars.nasa.gov/mer/mission/spacecraft_surface_rover.html             
