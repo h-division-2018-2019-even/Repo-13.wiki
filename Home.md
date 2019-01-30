@@ -21,8 +21,8 @@ unique challenge when designing a robot. Using these aspects we can design a rob
 
 ### TABLE 1: Information collected by various sources:
 
-Sl.no.     Components or parts used(Left Column)Mechanism or working principle with links(Right Column)  
-                 Electrical              |                   Mechanical
+Sl.no.     Components or parts used(Left Column)     Mechanism or working principle with links(Right Column)  
+                 Electrical                               Mechanical
   1.            Arduino(Mega)            |                Robotic arm(Link:)
   2.           Jumper cables             |                
   3.             Battery                 |
@@ -36,9 +36,12 @@ Sl.no.     Components or parts used(Left Column)Mechanism or working principle w
 
 
 
+### Cost Estimation:
 
-### Direct solutions available:
-1. 
+
+
+
+ 
 **## References:**
 
 [1]. https://www.vocabulary.com/dictionary/excavation
