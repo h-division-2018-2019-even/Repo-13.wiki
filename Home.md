@@ -13,3 +13,4 @@ In simple words,
 
 [1]. https://www.vocabulary.com/dictionary/excavation
 [2]. https://techterms.com/definition/bot
+[3].https://mars.nasa.gov/mer/mission/spacecraft_surface_rover.html
