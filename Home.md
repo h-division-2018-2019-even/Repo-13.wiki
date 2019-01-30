@@ -43,7 +43,9 @@ Sl.no.     Components or parts used(Left Column)     Mechanism or working princi
 
 
  
-**## References:**https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwiDjfjXiZbgAhXGqY8KHcduBwkQjRx6BAgBEAU&url=%2Furl%3Fsa%3Di%26source%3Dimages%26cd%3D%26ved%3D%26url%3Dhttps%253A%252F%252Fgiphy.com%252Fgifs%252Frobot-robotics-robotic-arm-v4sOCVX9Dhsv6%26psig%3DAOvVaw2QVoXjhKqFaxYTX76O39mJ%26ust%3D1548957175850084&psig=AOvVaw2QVoXjhKqFaxYTX76O39mJ&ust=1548957175850084
+**## References:**
+
+https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwiDjfjXiZbgAhXGqY8KHcduBwkQjRx6BAgBEAU&url=%2Furl%3Fsa%3Di%26source%3Dimages%26cd%3D%26ved%3D%26url%3Dhttps%253A%252F%252Fgiphy.com%252Fgifs%252Frobot-robotics-robotic-arm-v4sOCVX9Dhsv6%26psig%3DAOvVaw2QVoXjhKqFaxYTX76O39mJ%26ust%3D1548957175850084&psig=AOvVaw2QVoXjhKqFaxYTX76O39mJ&ust=1548957175850084
 
 [1]. https://www.vocabulary.com/dictionary/excavation
 [2]. https://techterms.com/definition/bot
