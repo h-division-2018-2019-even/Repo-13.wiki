@@ -5,7 +5,7 @@ There are many types of excavation, but they all involve digging holes in the ea
 
 A **bot** (short for "**robot**") is an automated program that runs over the Internet. Some bots run automatically, while others only execute commands when they receive specific input.[2]
 
-![](![](https://www.nasa.gov/images/content/721688main_RASSOR-climbing.jpg))
+![](https://www.nasa.gov/images/content/721688main_RASSOR-climbing.jpg)
 
 __**Autonomous Excavation Bot**__ has a trend nowadays as it is directly linked to the increased research of celestial bodies and  to know more about it. Autonomous excavation bot is a machine which collects the samples of sand, mud, rocks, etc. It also uses modern technology to give accurate and improved results.
 In simple words,
