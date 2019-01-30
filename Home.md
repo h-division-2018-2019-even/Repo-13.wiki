@@ -36,7 +36,7 @@ Sl.no.     Components or parts used(Left Column)Mechanism or working principle w
 
 
 
-![](encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVs3Ah6I3LwcNmDugZC8VuZTNCMluNoOHeAfha6f7607qnjiWrlg.jpg)
+
 ### Direct solutions available:
 1. 
 **## References:**
