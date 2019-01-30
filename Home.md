@@ -18,7 +18,7 @@ unique challenge when designing a robot. Using these aspects we can design a rob
 **Aspects:**
 1. Mechanical:Here we use robotic arms which use mechanical parts.
 2. Electrical:Here we use electric components like battery,jumper cables or simply cables,etc.
-3. Software:Here we code using Arduino(Mega,Uno,etc.).
+3. Software:Here we code using Arduino(Mega,Uno,etc.),Java runtime or any other coding platforms which support arduino code.
 
 ### TABLE 1: Information collected by various sources:
 
