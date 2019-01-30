@@ -29,7 +29,7 @@ Sl.no.     Components or parts used      |      Mechanism or working principle w
   4.           Bread Board               |
   5.            Sensors                  | 
 
-
+![](encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVs3Ah6I3LwcNmDugZC8VuZTNCMluNoOHeAfha6f7607qnjiWrlg.jpg)
 ### Direct solutions available:
 1. 
 **## References:**
