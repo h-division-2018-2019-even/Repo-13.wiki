@@ -16,3 +16,16 @@ In simple words,
 [1]. https://www.vocabulary.com/dictionary/excavation
 [2]. https://techterms.com/definition/bot
 [3].https://mars.nasa.gov/mer/mission/spacecraft_surface_rover.html
+
+### Solution(s):
+The three important aspects of robotics, i.e. mechanical, electrical, and software, each pose a
+unique challenge when designing a robot. Using these aspects we can design a robot which can fulfill our needs.
+**Aspects:**
+1. Mechanical:Here we use robotic arms which use mechanical parts.
+2. Electrical:Here we use electric components like battery,jumper cables or simply cables,etc.
+3. Software:Here we code using Arduino(Mega,Uno,etc.).
+
+### TABLE 1: INFORMATION COLLECTED BY VARIOUS SOURCES::
+
+Sl.no.     Components or parts used            Mechanism or working principle with links  
+            Electrical                
