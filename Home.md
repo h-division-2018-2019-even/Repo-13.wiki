@@ -19,18 +19,19 @@ unique challenge when designing a robot. Using these aspects we can design a rob
 2. Electrical:Here we use electric components like battery,jumper cables or simply cables,etc.
 3. Software:Here we code using Arduino(Mega,Uno,etc.).
 
-### TABLE 1: INFORMATION COLLECTED BY VARIOUS SOURCES::
+### TABLE 1: Information collected by various sources:
 
-Sl.no.     Components or parts used            Mechanism or working principle with links  
-            Electrical   
+Sl.no.     Components or parts used      |      Mechanism or working principle with links  
+                 Electrical              |                   Mechanical
+  1.            Arduino(Mega)            |                Robotic arm(Link:)
+  2.           Jumper cables             |                
+  3.             Battery                 |
+  4.           Bread Board               |
+  5.            Sensors                  | 
 
 
-
-
-
-
-
-
+### Direct solutions available:
+1. 
 **## References:**
 
 [1]. https://www.vocabulary.com/dictionary/excavation
