@@ -16,7 +16,7 @@ In simple words,
 **The Technology**
 egolith excavation is desired in future space missions for the purpose of In Situ Resource Utilization (ISRU) to make local commodities, such as propellants and breathing air, and to pursue construction operations. The excavation of regolith on another planetary body surface, such as the Moon, Mars, an asteroid, or a comet is extremely difficult because of the high bulk density of regolith at lower depths. Additionally, because of the low gravity in these space surface environments, the mass of the excavator vehicle does not provide enough reaction force to enable the excavation blade to penetrate the regolith if traditional terrestrial methods are used.
 ![](https://www.nasa.gov/images/content/721688main_RASSOR-climbing.jpg)
-                               Fig.1 Excavation Robot[3]
+                               _**Fig.1 Excavation Robot[3]**_
 
 RASSOR uses counterrotating bucket drums on opposing arms to provide near-zero horizontal and minimal vertical net reaction force so that excavation is not reliant on the traction or weight of the mobility system to provide a reaction force to counteract the excavation force in low-gravity environments. The excavator can traverse steep slopes and rough terrain, and its symmetrical design enables it to operate in reverse so that it can recover from overturning by continuing to dig in the new orientation. The system is capable of standing up in a vertical position to dump into a receiving hopper without using a ramp. This eliminates the need for an onboard dump bin, thus reducing complexity and weight.
 
@@ -24,8 +24,9 @@ During loading, the bucket drums excavate soil/regolith by scoops mounted on the
 
 ### 2.Underground Excavation
     The European Union is sponsoring a project to make underground robotics happen through the development of a “robotic system that will be able to drill, maneuver, localize, map and navigate in the underground space, and which will be equipped with tools for constructing horizontal and vertical networks of stable bores and pipelines.” Called BADGER (roBot for Autonomous nDerGround trenchless opERations, mapping and navigation), it is both an interesting and innovative idea and also the most ridiculous acronym we have ever seen.
+
 ![](https://spectrum.ieee.org/image/MjkyMjA1NQ.jpeg)
-     Fig.2 Underground Excavation bot[5]
+    _ **Fig.2 Underground Excavation bot[5]**_
 
 The drilling mechanism will be a combination of rotary and impact drilling tech, along with “a novel . . . ultrasonic drill-tool” designed to “foster pulverization of the rock.” All that pulverized rock will be sucked up and flushed out the back of the robot to keep the tunnel clear. The robot will propel itself through bioinspired peristaltic motion, kind of like a worm. Or your intestines. The entire thing is modular, and the drive modules, joint modules, and tool modules can all be swapped out depending on what you’re trying to accomplish. Ground penetrating radar antenna arrays, electronic navigation sensors, and lasers help keep the robot on course via underground SLAM while avoiding underground obstacles like rocks, other pipes.
 Eventually the idea is to end up with a “robotic system, following a highly modular approach and architecture, while at the same time ensuring reliable and dependable operation in real-life underground environments in synergy with existing robust market technologies for trenchless applications.[6]
