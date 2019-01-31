@@ -49,4 +49,7 @@ https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwiDjf
 
 [1]. https://www.vocabulary.com/dictionary/excavation
 [2]. https://techterms.com/definition/bot
-[3]. https://www.nasa.gov/images/content/721688main_RASSOR-climbing.jpg            
+[3]. https://www.nasa.gov/images/content/721688main_RASSOR-climbing.jpg  
+
+ SOLUTION(2)     
+     
