@@ -20,7 +20,15 @@ egolith excavation is desired in future space missions for the purpose of In Sit
 
 RASSOR uses counterrotating bucket drums on opposing arms to provide near-zero horizontal and minimal vertical net reaction force so that excavation is not reliant on the traction or weight of the mobility system to provide a reaction force to counteract the excavation force in low-gravity environments. The excavator can traverse steep slopes and rough terrain, and its symmetrical design enables it to operate in reverse so that it can recover from overturning by continuing to dig in the new orientation. The system is capable of standing up in a vertical position to dump into a receiving hopper without using a ramp. This eliminates the need for an onboard dump bin, thus reducing complexity and weight.
 
-During loading, the bucket drums excavate soil/regolith by scoops mounted on the drums exteriors that sequentially take multiple cuts of soil/regolith while rotating at approximately 20 revolutions per minute. During hauling, the bucket drums are raised by rotating the arms to provide clearance above the surface being excavated. The mobility platform can then travel while the soil/regolith remains in the raised bucket drums. When the excavator reaches the dump location, the bucket drums are commanded to reverse their direction of rotation, which causes soil/regolith to be expelled out of each successive scoop. RASSOR has wireless control, telemetry, and onboard transmitting cameras, allowing for teleoperation with situational awareness. The unit can be programmed to operate autonomously for selected tasks.
+During loading, the bucket drums excavate soil/regolith by scoops mounted on the drums exteriors that sequentially take multiple cuts of soil/regolith while rotating at approximately 20 revolutions per minute. During hauling, the bucket drums are raised by rotating the arms to provide clearance above the surface being excavated. The mobility platform can then travel while the soil/regolith remains in the raised bucket drums. When the excavator reaches the dump location, the bucket drums are commanded to reverse their direction of rotation, which causes soil/regolith to be expelled out of each successive scoop. RASSOR has wireless control, telemetry, and onboard transmitting cameras, allowing for teleoperation with situational awareness. The unit can be programmed to operate autonomously for selected tasks.[4]
+
+### 2.Underground Excavation
+    The European Union is sponsoring a project to make underground robotics happen through the development of a “robotic system that will be able to drill, maneuver, localize, map and navigate in the underground space, and which will be equipped with tools for constructing horizontal and vertical networks of stable bores and pipelines.” Called BADGER (roBot for Autonomous nDerGround trenchless opERations, mapping and navigation), it is both an interesting and innovative idea and also the most ridiculous acronym we have ever seen.
+![](https://spectrum.ieee.org/image/MjkyMjA1NQ.jpeg)
+     Fig.2 Underground Excavation bot[5]
+
+The drilling mechanism will be a combination of rotary and impact drilling tech, along with “a novel . . . ultrasonic drill-tool” designed to “foster pulverization of the rock.” All that pulverized rock will be sucked up and flushed out the back of the robot to keep the tunnel clear. The robot will propel itself through bioinspired peristaltic motion, kind of like a worm. Or your intestines. The entire thing is modular, and the drive modules, joint modules, and tool modules can all be swapped out depending on what you’re trying to accomplish. Ground penetrating radar antenna arrays, electronic navigation sensors, and lasers help keep the robot on course via underground SLAM while avoiding underground obstacles like rocks, other pipes.
+Eventually the idea is to end up with a “robotic system, following a highly modular approach and architecture, while at the same time ensuring reliable and dependable operation in real-life underground environments in synergy with existing robust market technologies for trenchless applications.[6]
 
 
 
@@ -62,6 +70,8 @@ https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwiDjf
 [1]. https://www.vocabulary.com/dictionary/excavation
 [2]. https://techterms.com/definition/bot
 [3]. https://www.nasa.gov/images/content/721688main_RASSOR-climbing.jpg  
+[4] https://technology.nasa.gov/patent/KSC-TOPS-7
+[5] https://spectrum.ieee.org/image/MjkyMjA1NQ.jpeg
+[6] https://spectrum.ieee.org/automaton/robotics/industrial-robots/eu-developing-robot-badgers-for-underground-excavation
 
- SOLUTION(2)     
-     who deleted 
+
