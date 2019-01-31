@@ -1,18 +1,30 @@
 # AUTONOMOUS EXCAVATION BOT
+## INTRODUCTION 
 
 **Excavation** is the act or process of digging, especially when something specific is being removed from the ground. Archaeologists use excavation to find artifacts and fossils.
 There are many types of excavation, but they all involve digging holes in the earth. Mining for coal, gold, or diamonds all require excavation, and before buildings and houses can be built, there is often some excavation that's done before a foundation can be poured. The Latin source of excavation is excavationem, "a hollowing out," from excavare, "to hollow out," with its roots of ex-, "out," and cavare, "to hollow." [1]
 
 A **bot** (short for "**robot**") is an automated program that runs over the Internet. Some bots run automatically, while others only execute commands when they receive specific input.[2]
 
-![](https://www.nasa.gov/images/content/721688main_RASSOR-climbing.jpg)
-                               Fig.1 Excavation Robot[3]
-
 __**Autonomous Excavation Bot**__ has a trend nowadays as it is directly linked to the increased research of celestial bodies and  to know more about it. Autonomous excavation bot is a machine which collects the samples of sand, mud, rocks, etc. It also uses modern technology to give accurate and improved results.
 In simple words,
 **Excavating robot** is a robot with three degrees of freedom in a planar form, can realize the autonomous motion, obstacle avoidance and other special tasks, but its trajectory planning is more complicated than non-redundant structure.
 
-### Solution(s):
+## Different Types Of Excavation Bot
+### 1.RASSOR Excavator
+   The National Aeronautics and Space Administration (NASA) seeks partners interested in the commercial application of the Regolith Advanced Surface Systems Operations Robot (RASSOR) Excavator. NASAs Kennedy Space Center is soliciting licensees for this innovative technology. RASSOR is a teleoperated mobile robotic platform with a unique space regolith excavation capability. Its design incorporates net-zero reaction force, thus allowing it to load, haul, and dump space regolith under extremely low gravity conditions with high reliability. With space transportation costs hovering at approximately $4,000 per pound and tight launch vehicle shroud constraints, this compact, lightweight unit enables the launch of an efficient, rugged, versatile robotic excavator on precursor landing missions with minimum cost. RASSOR could also be scaled up and used for terrestrial mining operations in difficult-to-reach or dangerous locations.
+**The Technology**
+egolith excavation is desired in future space missions for the purpose of In Situ Resource Utilization (ISRU) to make local commodities, such as propellants and breathing air, and to pursue construction operations. The excavation of regolith on another planetary body surface, such as the Moon, Mars, an asteroid, or a comet is extremely difficult because of the high bulk density of regolith at lower depths. Additionally, because of the low gravity in these space surface environments, the mass of the excavator vehicle does not provide enough reaction force to enable the excavation blade to penetrate the regolith if traditional terrestrial methods are used.
+![](https://www.nasa.gov/images/content/721688main_RASSOR-climbing.jpg)
+                               Fig.1 Excavation Robot[3]
+
+RASSOR uses counterrotating bucket drums on opposing arms to provide near-zero horizontal and minimal vertical net reaction force so that excavation is not reliant on the traction or weight of the mobility system to provide a reaction force to counteract the excavation force in low-gravity environments. The excavator can traverse steep slopes and rough terrain, and its symmetrical design enables it to operate in reverse so that it can recover from overturning by continuing to dig in the new orientation. The system is capable of standing up in a vertical position to dump into a receiving hopper without using a ramp. This eliminates the need for an onboard dump bin, thus reducing complexity and weight.
+
+During loading, the bucket drums excavate soil/regolith by scoops mounted on the drums exteriors that sequentially take multiple cuts of soil/regolith while rotating at approximately 20 revolutions per minute. During hauling, the bucket drums are raised by rotating the arms to provide clearance above the surface being excavated. The mobility platform can then travel while the soil/regolith remains in the raised bucket drums. When the excavator reaches the dump location, the bucket drums are commanded to reverse their direction of rotation, which causes soil/regolith to be expelled out of each successive scoop. RASSOR has wireless control, telemetry, and onboard transmitting cameras, allowing for teleoperation with situational awareness. The unit can be programmed to operate autonomously for selected tasks.
+
+
+
+## Solution(s):
 The three important aspects of robotics, i.e. mechanical, electrical, and software, each pose a
 unique challenge when designing a robot. Using these aspects we can design a robot which can fulfill our needs.
 **Aspects:**
