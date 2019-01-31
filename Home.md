@@ -52,4 +52,4 @@ https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwiDjf
 [3]. https://www.nasa.gov/images/content/721688main_RASSOR-climbing.jpg  
 
  SOLUTION(2)     
-     
+     who deleted 
