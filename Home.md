@@ -77,9 +77,23 @@ https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwiDjf
 
 **solution 3**
 
- **Engineering Students Digging in for a Win at a NASA Robotics Competition at Kennedy Space Center**
+ **Engineering Students Digging sand **
 
-The team designed and built a robot, called a “lunabot”, that can collect and move simulated lunar dirt.NASA, in an effort to attract the brightest minds in science, technology, engineering, and math, gave each team $4,000 to spend on building the robots and traveling to the competition.
+The team designed and built a robot, called a “lunabot”, that can collect and move mud.the bot is run in wireless mode
+with the help of a laptop .The robot is so smartly programmed that i full fills the need of digging the sand.The bot functions with the help of a on board laptop system ...
+
+**about the structure**
+the robot consists of :
+1. metal body for stiffness.
+2. has separate motors for the wheels to run .
+3. out of the six motors 4 work for the locomotion.
+4.the remaining two wheels called the mining wheels are run by powerful motors.
+5. the work of the six motors makes it suitable for exploration.
+6. has a slider that runs with the help of the pully arrangement that pics the sand .
+interior is made of 
+1. motherboard that is programmed to preform the prescribed task .
+2. has a conveyer belt to run the motors.
+
 ![](https://tamucc.edu/news/2013/05/images/Robot-350x438.JPG)
 
 
