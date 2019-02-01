@@ -93,6 +93,8 @@ the robot consists of :
 interior is made of 
 1. motherboard that is programmed to preform the prescribed task .
 2. has a conveyer belt to run the motors.
+   description of digging machine 
+ https://www.youtube.com/watch?v=n9eyT_hOYxM
 
 ![](https://tamucc.edu/news/2013/05/images/Robot-350x438.JPG)
 
