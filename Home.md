@@ -75,4 +75,7 @@ https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwiDjf
 [5] https://spectrum.ieee.org/image/MjkyMjA1NQ.jpeg
 [6] https://spectrum.ieee.org/automaton/robotics/industrial-robots/eu-developing-robot-badgers-for-underground-excavation
 
+**solution 3**
+Engineering Students Digging in for a Win at a NASA Robotics Competition at Kennedy Space Center
+
 
