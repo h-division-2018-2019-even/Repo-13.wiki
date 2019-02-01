@@ -76,6 +76,10 @@ https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwiDjf
 [6] https://spectrum.ieee.org/automaton/robotics/industrial-robots/eu-developing-robot-badgers-for-underground-excavation
 
 **solution 3**
-Engineering Students Digging in for a Win at a NASA Robotics Competition at Kennedy Space Center
+
+ **Engineering Students Digging in for a Win at a NASA Robotics Competition at Kennedy Space Center**
+
+The team designed and built a robot, called a “lunabot”, that can collect and move simulated lunar dirt.NASA, in an effort to attract the brightest minds in science, technology, engineering, and math, gave each team $4,000 to spend on building the robots and traveling to the competition.
+![](https://tamucc.edu/news/2013/05/images/Robot-350x438.JPG)
 
 
