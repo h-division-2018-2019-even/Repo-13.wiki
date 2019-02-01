@@ -10,7 +10,7 @@ __**Autonomous Excavation Bot**__ has a trend nowadays as it is directly linked 
 In simple words,
 **Excavating robot** is a robot with three degrees of freedom in a planar form, can realize the autonomous motion, obstacle avoidance and other special tasks, but its trajectory planning is more complicated than non-redundant structure.
 
-## Different Types Of Excavation Bot
+## Existing Solution 
 ### 1.RASSOR Excavator
    The National Aeronautics and Space Administration (NASA) seeks partners interested in the commercial application of the Regolith Advanced Surface Systems Operations Robot (RASSOR) Excavator. NASAs Kennedy Space Center is soliciting licensees for this innovative technology. RASSOR is a teleoperated mobile robotic platform with a unique space regolith excavation capability. Its design incorporates net-zero reaction force, thus allowing it to load, haul, and dump space regolith under extremely low gravity conditions with high reliability. With space transportation costs hovering at approximately $4,000 per pound and tight launch vehicle shroud constraints, this compact, lightweight unit enables the launch of an efficient, rugged, versatile robotic excavator on precursor landing missions with minimum cost. RASSOR could also be scaled up and used for terrestrial mining operations in difficult-to-reach or dangerous locations.
 **The Technology**
@@ -31,53 +31,7 @@ During loading, the bucket drums excavate soil/regolith by scoops mounted on the
 The drilling mechanism will be a combination of rotary and impact drilling tech, along with “a novel . . . ultrasonic drill-tool” designed to “foster pulverization of the rock.” All that pulverized rock will be sucked up and flushed out the back of the robot to keep the tunnel clear. The robot will propel itself through bioinspired peristaltic motion, kind of like a worm. Or your intestines. The entire thing is modular, and the drive modules, joint modules, and tool modules can all be swapped out depending on what you’re trying to accomplish. Ground penetrating radar antenna arrays, electronic navigation sensors, and lasers help keep the robot on course via underground SLAM while avoiding underground obstacles like rocks, other pipes.
 Eventually the idea is to end up with a “robotic system, following a highly modular approach and architecture, while at the same time ensuring reliable and dependable operation in real-life underground environments in synergy with existing robust market technologies for trenchless applications.[6]
 
-
-
-## Solution(s):
-The three important aspects of robotics, i.e. mechanical, electrical, and software, each pose a
-unique challenge when designing a robot. Using these aspects we can design a robot which can fulfill our needs.
-**Aspects:**
-1. Mechanical:Here we use robotic arms which use mechanical parts.
-2. Electrical:Here we use electric components like battery,jumper cables or simply cables,etc.
-3. Software:Here we code using Arduino(Mega,Uno,etc.),Java runtime or any other coding platforms which support arduino code.
-
-### TABLE 1: Information collected by various sources:
-
-Sl.no.     Components or parts used(Left Column)     Mechanism or working principle with links(Right Column)  
-                 Electrical                               Mechanical
-  1.            Arduino(Mega)            |                Robotic arm(Link:)
-  2.           Jumper cables             |                
-  3.             Battery                 |
-  4.           Bread Board               |
-  5.            Sensors                  | 
-
-
-### Direct solutions available:
-1. 
-
-
-
-
-### Cost Estimation:
-
-
-
-
- 
-**## References:**
-
-https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwiDjfjXiZbgAhXGqY8KHcduBwkQjRx6BAgBEAU&url=%2Furl%3Fsa%3Di%26source%3Dimages%26cd%3D%26ved%3D%26url%3Dhttps%253A%252F%252Fgiphy.com%252Fgifs%252Frobot-robotics-robotic-arm-v4sOCVX9Dhsv6%26psig%3DAOvVaw2QVoXjhKqFaxYTX76O39mJ%26ust%3D1548957175850084&psig=AOvVaw2QVoXjhKqFaxYTX76O39mJ&ust=1548957175850084
-
-[1]. https://www.vocabulary.com/dictionary/excavation
-[2]. https://techterms.com/definition/bot
-[3]. https://www.nasa.gov/images/content/721688main_RASSOR-climbing.jpg  
-[4] https://technology.nasa.gov/patent/KSC-TOPS-7
-[5] https://spectrum.ieee.org/image/MjkyMjA1NQ.jpeg
-[6] https://spectrum.ieee.org/automaton/robotics/industrial-robots/eu-developing-robot-badgers-for-underground-excavation
-
-**solution 3**
-
- **Engineering Students Digging sand **
+**3.Engineering Students Digging sand **
 
 The team designed and built a robot, called a “lunabot”, that can collect and move mud.the bot is run in wireless mode
 with the help of a laptop .The robot is so smartly programmed that i full fills the need of digging the sand.The bot functions with the help of a on board laptop system ...
@@ -101,3 +55,32 @@ interior is made of
   https://www.youtube.com/watch?v=BmTJ4sGeW9E
 
 
+## Solution(s):
+The three important aspects of robotics, i.e. mechanical, electrical, and software, each pose a
+unique challenge when designing a robot. Using these aspects we can design a robot which can fulfill our needs.
+**Aspects:**
+1. Mechanical:Here we use robotic arms which use mechanical parts.
+2. Electrical:Here we use electric components like battery,jumper cables or simply cables,etc.
+3. Software:Here we code using Arduino(Mega,Uno,etc.),Java runtime or any other coding platforms which support arduino code.
+
+### TABLE 1: Information collected by various sources:
+
+Sl.no.     Components or parts used(Left Column)     Mechanism or working principle with links(Right Column)  
+                 Electrical                               Mechanical
+  1.            Arduino(Mega)            |                Robotic arm(Link:)
+  2.           Jumper cables             |                
+  3.             Battery                 |
+  4.           Bread Board               |
+  5.            Sensors                  | 
+
+
+**## References:**
+
+https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwiDjfjXiZbgAhXGqY8KHcduBwkQjRx6BAgBEAU&url=%2Furl%3Fsa%3Di%26source%3Dimages%26cd%3D%26ved%3D%26url%3Dhttps%253A%252F%252Fgiphy.com%252Fgifs%252Frobot-robotics-robotic-arm-v4sOCVX9Dhsv6%26psig%3DAOvVaw2QVoXjhKqFaxYTX76O39mJ%26ust%3D1548957175850084&psig=AOvVaw2QVoXjhKqFaxYTX76O39mJ&ust=1548957175850084
+
+[1]. https://www.vocabulary.com/dictionary/excavation
+[2]. https://techterms.com/definition/bot
+[3]. https://www.nasa.gov/images/content/721688main_RASSOR-climbing.jpg  
+[4] https://technology.nasa.gov/patent/KSC-TOPS-7
+[5] https://spectrum.ieee.org/image/MjkyMjA1NQ.jpeg
+[6] https://spectrum.ieee.org/automaton/robotics/industrial-robots/eu-developing-robot-badgers-for-underground-excavation
