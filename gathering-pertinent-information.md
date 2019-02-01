@@ -31,7 +31,7 @@ During loading, the bucket drums excavate soil/regolith by scoops mounted on the
 The drilling mechanism will be a combination of rotary and impact drilling tech, along with “a novel . . . ultrasonic drill-tool” designed to “foster pulverization of the rock.” All that pulverized rock will be sucked up and flushed out the back of the robot to keep the tunnel clear. The robot will propel itself through bioinspired peristaltic motion, kind of like a worm. Or your intestines. The entire thing is modular, and the drive modules, joint modules, and tool modules can all be swapped out depending on what you’re trying to accomplish. Ground penetrating radar antenna arrays, electronic navigation sensors, and lasers help keep the robot on course via underground SLAM while avoiding underground obstacles like rocks, other pipes.
 Eventually the idea is to end up with a “robotic system, following a highly modular approach and architecture, while at the same time ensuring reliable and dependable operation in real-life underground environments in synergy with existing robust market technologies for trenchless applications.[6]
 
-**3.Engineering Students Digging sand **
+### 3.Engineering Students Digging sand
 
 The team designed and built a robot, called a “lunabot”, that can collect and move mud.the bot is run in wireless mode
 with the help of a laptop .The robot is so smartly programmed that i full fills the need of digging the sand.The bot functions with the help of a on board laptop system ...
@@ -53,6 +53,25 @@ interior is made of
  https://www.youtube.com/watch?v=sW7Hk89ceCg
   **final test of the machine **
   https://www.youtube.com/watch?v=BmTJ4sGeW9E
+
+### 4.RC Excavator
+It is the common Excavator used in digging of land. RC Excavator is the proto type of **PC200 Excavator** 
+![](http://4.bp.blogspot.com/-h8pAU2Y3MNk/TweuQYijlUI/AAAAAAAAADc/I8d5405k6KU/s1600/KOMATSU+650.jpg)
+_**RC Excavator[7]**_
+What you need is:
+- A model tracked excavator from "Bruder"
+-Six metal geared servo's that need to be hacked so they can run indefinitely
+-Six CTI motorcontrollers, ore you can use the controllers that are in the servo's
+-Six microswitches
+-Six diodes
+-Two cheap 2.4Ghz transmitters with reseivers if you want to build it yourself, ore you can use what ever transmitter you like. But you will need six channels.
+-3 Wooddrillbits
+-Slewgears 
+-Aluminium tubing
+-JB weld
+-Epoxy
+-Paint. I spraypainted the wholemodel in Caterpillarcolors.  I wanted my model to look as realas possible. Just go to a Caterpillar  dealer and ask for the spraypaint, they will sell  you the paint.
+-A metallathe is very handy
 
 
 ## Solution(s):
@@ -84,3 +103,4 @@ https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwiDjf
 [4] https://technology.nasa.gov/patent/KSC-TOPS-7
 [5] https://spectrum.ieee.org/image/MjkyMjA1NQ.jpeg
 [6] https://spectrum.ieee.org/automaton/robotics/industrial-robots/eu-developing-robot-badgers-for-underground-excavation
+[7] http://4.bp.blogspot.com/-h8pAU2Y3MNk/TweuQYijlUI/AAAAAAAAADc/I8d5405k6KU/s1600/KOMATSU+650.jpg
