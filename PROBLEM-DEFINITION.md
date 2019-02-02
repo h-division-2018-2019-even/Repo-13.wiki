@@ -15,7 +15,24 @@ sl no. |         question       |answer     | category
 1.  **arrange tis in a table**
 Objective :
 What are the materials the bot has to be able to dig
+
 What are all the basic need that our robo should meet
+
 Who will have access to the product?
+
 What are the basic motors needed to use ?
+
+
+
+Constaint:
+
+What is the max cost of the machine
+
+Is there any limitations for the shape of the bot
+
+Is there any limit for digging ?
+
+The max cost of the model 
+
+
       
