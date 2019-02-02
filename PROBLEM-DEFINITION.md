@@ -24,7 +24,7 @@ What are the basic motors needed to use ?
 
 
 
-Constaint:
+Constraint:
 
 What is the max cost of the machine
 
