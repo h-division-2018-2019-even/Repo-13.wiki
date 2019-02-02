@@ -95,4 +95,4 @@ For the  exploration there is a need of digging different soils .their aim is to
 with normal  material used. / the material used should be . the machine shouls be made within 2000 
 having a shape of------------ with the maximum speed of travel------------.
 
-**rest my team members will do** till did aditya krishna vamsy .
+**rest my team will** .
