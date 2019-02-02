@@ -76,3 +76,15 @@ material used
 3.	The product should  be accsessable to 
 
 4.	The robot must be stable.
+
+**Problem Definition Version 1.1**
+
+For the need of exploration there is a need of digging different soils .their aim is to dig sand and gravel so there is a need to design a stable robot that is affordable and easy to maintain 
+with normal  material used. / the material used should be 
+**List of Constraints :**
+
+The cost of the machine should be with in 2000
+the bot should be of the shape ----------------
+the bot must be able to collect sand at a speed of --------------
+
+
