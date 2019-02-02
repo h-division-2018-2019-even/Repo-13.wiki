@@ -12,5 +12,10 @@ clients: Madhu
 
 users: customer, public.
 sl no. |         question       |answer     | category 
-1. 
-            
+1.  **arrange tis in a table**
+Objective :
+What are the materials the bot has to be able to dig
+What are all the basic need that our robo should meet
+Who will have access to the product?
+What are the basic motors needed to use ?
+      
