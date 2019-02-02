@@ -81,10 +81,16 @@ material used
 
 For the need of exploration there is a need of digging different soils .their aim is to dig sand and gravel so there is a need to design a stable robot that is affordable and easy to maintain 
 with normal  material used. / the material used should be 
+
 **List of Constraints :**
 
 The cost of the machine should be with in 2000
 the bot should be of the shape ----------------
 the bot must be able to collect sand at a speed of --------------
 
+Problem Definition Version 1.2
+
+For the  exploration there is a need of digging different soils .their aim is to dig sand and gravel so there is a need to design a stable robot that is affordable and easy to maintain 
+with normal  material used. / the material used should be . the machine shouls be made within 2000 
+having a shape of------------ with the maximum speed of travel------------.
 
