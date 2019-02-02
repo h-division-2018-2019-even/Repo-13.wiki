@@ -67,3 +67,12 @@ affordable
 affordable
 
 material used
+
+  list of Objectives :
+1.	The bot able to dig sand gravel .
+
+2.	The bot is made by ----------- motors.
+
+3.	The product should  be accsessable to 
+
+4.	The robot must be stable.
