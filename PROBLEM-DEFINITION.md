@@ -11,7 +11,6 @@ designers:
 clients: Madhu 
 
 users: customer, public.
-sl no. | question |answer| category 
-------- |---------| ------ ---------
-       |           | 
+sl no. |         question       |answer     | category 
+1. 
             
