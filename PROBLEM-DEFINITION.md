@@ -48,7 +48,22 @@ Speed of moving
 The types of the land it must move on?
 
                                          Affordable:         Maintainence:    Material used   Stable   total
+
    Affordable                       *            1                       1                       0        2
+
   Maintainence:                     1             *                      1                       0        2
+
  Material used                0                 0                      *                        0          0
-Stable                         1                   1                    1                   *          3
+
+    Stable                         1                   1                    1                   *          3
+ make this table with heading 
+
+
+ranking of objectives is as follows :
+stable
+
+affordable
+
+affordable
+
+material used
