@@ -34,5 +34,20 @@ Is there any limit for digging ?
 
 The max cost of the model 
 
+Function:
+The mode of operation
+
+The time limit for digging 
+
+The speed of collecting sand
+
+The material for the belt or tiers
+
+Speed of moving 
+
+The types of the land it must move on?
+
+
+
 
       
