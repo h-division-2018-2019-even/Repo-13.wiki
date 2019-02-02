@@ -15,6 +15,7 @@ sl no. |         question       |answer     | category
 1.  **arrange tis in a table**
 Objective :
 What are the materials the bot has to be able to dig
+r
 
 What are all the basic need that our robo should meet
 
@@ -94,3 +95,4 @@ For the  exploration there is a need of digging different soils .their aim is to
 with normal  material used. / the material used should be . the machine shouls be made within 2000 
 having a shape of------------ with the maximum speed of travel------------.
 
+**rest my team members will do** till did aditya krishna vamsy .
