@@ -16,17 +16,17 @@ In simple words,
 **The Technology**
 egolith excavation is desired in future space missions for the purpose of In Situ Resource Utilization (ISRU) to make local commodities, such as propellants and breathing air, and to pursue construction operations. The excavation of regolith on another planetary body surface, such as the Moon, Mars, an asteroid, or a comet is extremely difficult because of the high bulk density of regolith at lower depths. Additionally, because of the low gravity in these space surface environments, the mass of the excavator vehicle does not provide enough reaction force to enable the excavation blade to penetrate the regolith if traditional terrestrial methods are used.
 ![](https://www.nasa.gov/images/content/721688main_RASSOR-climbing.jpg)
-                               _**Fig.1 Excavation Robot[3]**_
+                              <p align="center">  _**Fig.1 Excavation Robot[3]**_
 
 RASSOR uses counterrotating bucket drums on opposing arms to provide near-zero horizontal and minimal vertical net reaction force so that excavation is not reliant on the traction or weight of the mobility system to provide a reaction force to counteract the excavation force in low-gravity environments. The excavator can traverse steep slopes and rough terrain, and its symmetrical design enables it to operate in reverse so that it can recover from overturning by continuing to dig in the new orientation. The system is capable of standing up in a vertical position to dump into a receiving hopper without using a ramp. This eliminates the need for an onboard dump bin, thus reducing complexity and weight.
 
 During loading, the bucket drums excavate soil/regolith by scoops mounted on the drums exteriors that sequentially take multiple cuts of soil/regolith while rotating at approximately 20 revolutions per minute. During hauling, the bucket drums are raised by rotating the arms to provide clearance above the surface being excavated. The mobility platform can then travel while the soil/regolith remains in the raised bucket drums. When the excavator reaches the dump location, the bucket drums are commanded to reverse their direction of rotation, which causes soil/regolith to be expelled out of each successive scoop. RASSOR has wireless control, telemetry, and onboard transmitting cameras, allowing for teleoperation with situational awareness. The unit can be programmed to operate autonomously for selected tasks.[4]
 
 ### 2.Underground Excavation:
-    The European Union is sponsoring a project to make underground robotics happen through the development of a robotic system that will be able to drill, maneuver, localize, map and navigate in the underground space, and which will be equipped with tools for constructing horizontal and vertical networks of stable bores and pipelines. Called BADGER (roBot for Autonomous nDerGround trenchless opERations, mapping and navigation), it is both an interesting and innovative idea and also the most ridiculous acronym I have ever seen.
+&nbsp;&nbsp;&nbsp;&nbsp;  The European Union is sponsoring a project to make underground robotics happen through the development of a robotic system that will be able to drill, maneuver, localize, map and navigate in the underground space, and which will be equipped with tools for constructing horizontal and vertical networks of stable bores and pipelines. Called BADGER (roBot for Autonomous nDerGround trenchless opERations, mapping and navigation), it is both an interesting and innovative idea and also the most ridiculous acronym I have ever seen.
 
 ![](https://spectrum.ieee.org/image/MjkyMjA1NQ.jpeg)
-    **_Fig.2 Underground Excavation bot[5]_**
+                      <p align="center">      _**Fig.2 Underground Excavation bot[5]**_
 
 The drilling mechanism will be a combination of rotary and impact drilling tech, along with “a novel . . . ultrasonic drill-tool” designed to “foster pulverization of the rock.” All that pulverized rock will be sucked up and flushed out the back of the robot to keep the tunnel clear. The robot will propel itself through bioinspired peristaltic motion, kind of like a worm. Or your intestines. The entire thing is modular, and the drive modules, joint modules, and tool modules can all be swapped out depending on what you’re trying to accomplish. Ground penetrating radar antenna arrays, electronic navigation sensors, and lasers help keep the robot on course via underground SLAM while avoiding underground obstacles like rocks, other pipes.
 Eventually the idea is to end up with a “robotic system, following a highly modular approach and architecture, while at the same time ensuring reliable and dependable operation in real-life underground environments in synergy with existing robust market technologies for trenchless applications.[6]
@@ -35,6 +35,10 @@ Eventually the idea is to end up with a “robotic system, following a highly mo
 
 The team designed and built a robot, called a “lunabot”, that can collect and move mud.the bot is run in wireless mode
 with the help of a laptop .The robot is so smartly programmed that i full fills the need of digging the sand.The bot functions with the help of a on board laptop system ...
+  
+![](https://www3.laurentian.ca/engineering/wp-content/uploads/2016/09/lunabot-600x400.jpg)
+   
+_**Fig.3 LunaBot [9]**_
 
 **About the structure**
 The bot consists of :
@@ -48,12 +52,7 @@ interior is made of
 7.Programmed to preform the specified task .
 8.Use of conveyor belt to run the motors.
     
- https://www.youtube.com/watch?v=n9eyT_hOYxM
-  **description of digging machine** 
- https://www.youtube.com/watch?v=sW7Hk89ceCg
-  **with the robot**
-  https://www.youtube.com/watch?v=BmTJ4sGeW9E
-  **final test of the machine **
+ 
 ### 4.RC Excavator:
 It is the common Excavator used in digging of land. RC Excavator is the proto type of **PC200 Excavator** 
 ![](http://4.bp.blogspot.com/-h8pAU2Y3MNk/TweuQYijlUI/AAAAAAAAADc/I8d5405k6KU/s1600/KOMATSU+650.jpg)
@@ -97,6 +96,13 @@ Sl.no.     Components or parts used(Left Column)     Mechanism or working princi
 
 https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwiDjfjXiZbgAhXGqY8KHcduBwkQjRx6BAgBEAU&url=%2Furl%3Fsa%3Di%26source%3Dimages%26cd%3D%26ved%3D%26url%3Dhttps%253A%252F%252Fgiphy.com%252Fgifs%252Frobot-robotics-robotic-arm-v4sOCVX9Dhsv6%26psig%3DAOvVaw2QVoXjhKqFaxYTX76O39mJ%26ust%3D1548957175850084&psig=AOvVaw2QVoXjhKqFaxYTX76O39mJ&ust=1548957175850084
 
+https://www.youtube.com/watch?v=n9eyT_hOYxM
+  **description of digging machine** 
+ https://www.youtube.com/watch?v=sW7Hk89ceCg
+  **with the robot**
+  https://www.youtube.com/watch?v=BmTJ4sGeW9E
+  **final test of the machine **
+
 [1]. https://www.vocabulary.com/dictionary/excavation
 [2]. https://techterms.com/definition/bot
 [3]. https://www.nasa.gov/images/content/721688main_RASSOR-climbing.jpg  
@@ -104,11 +110,8 @@ https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwiDjf
 [5] https://spectrum.ieee.org/image/MjkyMjA1NQ.jpeg
 [6] https://spectrum.ieee.org/automaton/robotics/industrial-robots/eu-developing-robot-badgers-for-underground-excavation
 [7] http://4.bp.blogspot.com/-h8pAU2Y3MNk/TweuQYijlUI/AAAAAAAAADc/I8d5405k6KU/s1600/KOMATSU+650.jpg
-**friends this might help **
- aditya krishna vamsy:
-Photos of the Day: Dual-Armed Digging Robot
+[9] https://www3.laurentian.ca/engineering/wp-content/uploads/2016/09/lunabot-600x400.jpg
+
 https://www.ecnmag.com/news/2017/06/photos-day-dual-armed-digging-robot-2
 
-2.
- aditya krishna vamsy:
 https://youtu.be/8qvgaV9gvOk
