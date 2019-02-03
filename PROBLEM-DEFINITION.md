@@ -1,5 +1,5 @@
 # **Need Statement:-**
- ISRO in its next chandrayaan is willing to have an autonomous excavation bot which is helpful in collecting samples1(soil,mud,etc.) for scientific study and research.
+ ISRO in its next Chandrayaan is willing to have an autonomous excavation bot which is helpful in collecting samples1(soil,mud,etc.) for scientific study and research.
 
 **Designers:**
   1. Achyut Pujar
@@ -23,50 +23,47 @@ Users: Scientists & researchers(ISRO).
 | 9 | Time limit for digging ?|||
 | 10 | Speed of the bot in collecting the sample(s) ?|||
 | 11 | Material needed for locomotion?|||
-| 12 | Speed of locomotion?||| 
+| 12 | Minimum speed of the bot?||| 
 
 
 
 |S.No|**Observation and from Lit.Survey**| **Requirement of the survey**| 
 |---|---|---|
-|1|Based on the cost of competing products in the market.|Cost between 2000-2500|  
-|2|Based on the basic need our robot is able to meet.|Bot must be able to dig sand and gravel| 
-|3|Based on the accessibility.|The bot must be accessible to mining companies , excavation team.| 
-|4|Based on the use of the basic motors.|The motors must be of the power| 
+|1|Based on the cost of competing products in the market.|Cost is between 2000-2500|  
+|2|Based on the basic need our robot is able to meet.|Bot must be able to dig the sand and gravel| 
+|3|Based on the accessibility.|The bot must be accessible to mining companies,excavation team.| 
+|4|Based on the use of the basic motors.|The motors must be powerful| 
  
-The types of the land it must move on?
-	Affordable:	Maintainance:	Material used	Stable	total
-Affordable  	*	  1	1	0	2
-Maintaience          	1	*	1	0	2
-Material used	0	0	*	0	0
-stable	1	1	1	*	3
+The types of the land on which it moves:
+	       Affordable	     Maintenance	     Material used	    Stability	    Total
+Affordable   	   *	                1	                   1	               0	      2
+Maintenance        1	                *	                   1	               0	      2
+Material used	   0	                0	                   *	               0	      0
+Stability	           1	                1	                   1	               *	      3  
+
+### Pair-wise Comparison Chart:
+                    Affordable         Maintenance      Material used     Stability     Total
+
+Affordable              *                   1                 1              0            2
+
+Maintenance             1                   *                 1              0            2
+
+Material used           0                   0                 *              0            0
+
+Stability               1                   1                 1              *            3 
 
 
-                                         Affordable:         Maintainence:    Material used   Stable   total
+Ranking of objectives is as follows:
+Stability
 
-   Affordable                       *            1                       1                       0        2
+Affordable
 
-  Maintainence:                     1             *                      1                       0        2
+Material used
 
- Material used                0                 0                      *                        0          0
+### List of Objectives :
+1.Powerful Mechanical parts.
 
-    Stable                         1                   1                    1                   *          3
- make this table with heading 
-
-
-ranking of objectives is as follows :
-stable
-
-affordable
-
-affordable
-
-material used
-
-  list of Objectives :
-1.	The bot able to dig sand gravel .
-
-2.	The bot is made by ----------- motors.
+2.Use of ----------- motors.
 
 3.	The product should  be accsessable to 
 
