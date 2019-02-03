@@ -109,5 +109,6 @@ https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwiDjf
 Photos of the Day: Dual-Armed Digging Robot
 https://www.ecnmag.com/news/2017/06/photos-day-dual-armed-digging-robot-2
 
-
-2. 
+2.
+ aditya krishna vamsy:
+https://youtu.be/8qvgaV9gvOk
