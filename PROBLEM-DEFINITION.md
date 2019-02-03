@@ -45,11 +45,17 @@ The speed of collecting sand
 The material for the belt or tiers
 
 Speed of moving 
+
 **Observation and from Lit.Survey**
 1.	Based on the cost of competing products in the market  
 2.      based on the basic need our robot is able to meet 
 3.      based on the accessibility 
-4.      based on the use of the basic motors .    
+4.      based on the use of the basic motors . 
+ **requirement of the survey**
+1. cost between 2000-2500
+2.  bot must be able to dig sand and gravel
+3. the bot must be accessible to mining companies , excavation team.
+4. the motors must be of the power -----.
 
 The types of the land it must move on?
 	Affordable:	Maintainance:	Material used	Stable	total
