@@ -1,27 +1,22 @@
-need statement :
- isro in its next chandrayaan is willing to have an autonomous excavation bot which is helpful in collecting sample for 
+**# Need statement :**
+ Isro in its next chandrayaan is willing to have an autonomous excavation bot which is helpful in collecting sample for 
 scientific study.
 
-designers:
-  1. achyutpujar
-  2. aditya krishna vamsy .M
-  3. aditya .M
-  4. abhishek THM.
+**Designers:**
+  1. Achyutpujar
+  2. Aditya krishna vamsy .M
+  3. Aditya .M
+  4. Abhishek THM.
   
-clients: Madhu *
+clients: Madhu Ma'am
 
 users: customer, public.
-sl no. |         question       |answer     | category 
-1.  **arrange tis in a table**
-Objective :
-What are the materials the bot has to be able to dig
-
-
-What are all the basic need that our robo should meet?
-
-Who will have access to the product?
-
-What are the basic motors needed to use ?
+| sl no. |         question       |     answer     | category| 
+|------|-----|-----|-------|
+| 1 | What are the materials the bot has to be able to dig?| | Objective|
+| 2 | What are all the basic need that our robo should meet?| |
+| 3 | Who will have access to the product?| |
+| 4 | What are the basic motors needed to use ? | |
 
 
 
