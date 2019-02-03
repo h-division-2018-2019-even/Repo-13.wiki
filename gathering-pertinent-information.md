@@ -104,3 +104,10 @@ https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwiDjf
 [5] https://spectrum.ieee.org/image/MjkyMjA1NQ.jpeg
 [6] https://spectrum.ieee.org/automaton/robotics/industrial-robots/eu-developing-robot-badgers-for-underground-excavation
 [7] http://4.bp.blogspot.com/-h8pAU2Y3MNk/TweuQYijlUI/AAAAAAAAADc/I8d5405k6KU/s1600/KOMATSU+650.jpg
+**friends this might help **
+ aditya krishna vamsy:
+Photos of the Day: Dual-Armed Digging Robot
+https://www.ecnmag.com/news/2017/06/photos-day-dual-armed-digging-robot-2
+
+
+2. 
