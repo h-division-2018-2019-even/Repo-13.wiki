@@ -104,6 +104,7 @@ with normal  material used. / the material used should be . the machine shouls b
 having a shape
 
 **List of Functions :**
+
 The robot is operated by -------.
 The robot takes -------- to dig 15 cm.
 
