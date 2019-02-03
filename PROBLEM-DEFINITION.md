@@ -10,19 +10,15 @@ scientific study.
   
 **Clients**: Madhu Ma'am
 
-users: customer, public.
+Users: Customer, Public. 
+
 | sl no. |         question       |     answer     | category| 
 |------|-----|-----|-------|
 | 1 | What are the materials the bot has to be able to dig?| a | Objective | 
 | 2 | What are all the basic need that our robo should meet?| a | Objective |
 | 3 | Who will have access to the product?| a | Objective |
 | 4 | What are the basic motors needed to use ? | a | Objective |
-
-
-
-Constraint:
-
-What is the max cost of the machine
+| 5 | What is the maximum cost of the machine? |
 
 Is there any limitations for the shape of the bot
 
