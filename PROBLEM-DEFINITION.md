@@ -1,5 +1,5 @@
 # **Need Statement:-**
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp     ISRO in its next Chandrayaan is willing to have an autonomous excavation bot which is helpful in collecting samples1(soil,mud,etc.) for scientific study and research.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  ISRO in its next Chandrayaan is willing to have an autonomous excavation bot which is helpful in collecting samples1(soil,mud,etc.) for scientific study and research.
 
 **Designers:**
   1. Achyut Pujar
@@ -36,7 +36,20 @@ Users: Scientists & researchers(ISRO).
 
 <br/> 
 <br/>
-## **1.2 Pair-wise Comparison Chart**
+
+## 1.1 List of Objectives :  
+1.Powerful Mechanical parts.
+
+2.Use of ----------- motors.
+
+3.The product/bot should  be accessible to everyone. 
+
+4.The bot must be quick and stable.
+
+<br/> 
+<br/>
+
+## 1.2 Pair-wise Comparison Chart
 
 <br/>
 
@@ -46,23 +59,17 @@ Users: Scientists & researchers(ISRO).
 |Maintenance|1|*|1|0|2|
 |Material Used|0|0|*|0|0|
 |Stable|1|1|1|*|3|
+<br/> 
+<br/>
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp     **Ranking of objectives is as follows:**  <br/>
+&nbsp;&nbsp;&nbsp;&nbsp;  **Ranking of objectives is as follows:**  <br/>
 1. Stability <br/>
 2. Affordable <br/>
 3. Maintenance <br/>
-4. Material Used
+4. Material Used <br/>
 
-### List of Objectives :
-1.Powerful Mechanical parts.
 
-2.Use of ----------- motors.
-
-3.The product/bot should  be accessible to everyone. 
-
-4.The bot must be quick and stable.
-
-**Problem Definition Version 1.1**
+&nbsp;&nbsp;&nbsp;&nbsp    **Problem Definition Version 1.1**
 
       Design and build an **Excavation-Bot** for the users which is powerful,safe and quick.
 
