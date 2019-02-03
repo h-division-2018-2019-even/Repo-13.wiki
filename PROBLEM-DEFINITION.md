@@ -1,32 +1,29 @@
 # **Need Statement:-**
- Isro in its next chandrayaan is willing to have an autonomous excavation bot which is helpful in collecting sample for 
-scientific study.
+ ISRO in its next chandrayaan is willing to have an autonomous excavation bot which is helpful in collecting samples1(soil,mud,etc.) for scientific study and research.
 
 **Designers:**
-  1. Achyutpujar
-  2. Aditya krishna vamsy .M
-  3. Aditya .M
-  4. Abhishek THM.
+  1. Achyut Pujar
+  2. Aditya Krishna Vamsy .M
+  3. Aditya Girigoudar
+  4. Abhishek THM
   
-**Clients**: Madhu Ma'am
+**Clients**: Madam Madhu Asundi
 
-Users: Customer, Public. 
+Users: Scientists & researchers(ISRO).
 
 | **Sl no.** |         **Question**       |     **Answer**     | **Category**| 
 |------|-----|-----|-------|
-| 1 | What are the materials the bot has to be able to dig?|  | Objective | 
-| 2 | What are all the basic need that our robo should meet?|  | |
-| 3 | Who will have access to the product?|  |  |
-| 4 | What are the basic motors needed to use ? |  |  |
-| 5 | What is the maximum cost of the machine? | | |
-| 6 | Is there any limitations for the shape of the bot? | | Constraints |
-| 7 | Is there any limit for digging ? |||
-|8| The maximum cost of the model ? |||
-|9| The mode of operation? ||Function|
-|10| The time limit for digging ?|||
-|11| The speed of collecting sand?|||
-|12| The material for the belt or tiers?|||
-|13| Speed of moving?||| 
+| 1 | What are the materials the bot has to collect?|  | Objective | 
+| 2 | What are all the basic needs the bot should meet?|  | |
+| 3 | Who will have the access/command to the product/bot?|  |  |
+| 4 | What are the basic materials needed to use ? |  |  |
+| 5 | What is the maximum cost? | | |
+| 6 | Are there any limitations of the bot? | | Constraints |
+| 8 | What is the mode of operation? ||Function|
+| 9 | Time limit for digging ?|||
+| 10 | Speed of the bot in collecting the sample(s) ?|||
+| 11 | Material needed for locomotion?|||
+| 12 | Speed of locomotion?||| 
 
 
 
