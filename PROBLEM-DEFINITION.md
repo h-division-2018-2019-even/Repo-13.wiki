@@ -101,6 +101,21 @@ Problem Definition Version 1.2
 
 For the  exploration there is a need of digging different soils .their aim is to dig sand and gravel so there is a need to design a stable robot that is affordable and easy to maintain 
 with normal  material used. / the material used should be . the machine shouls be made within 2000 
-having a shape of------------ with the maximum speed of travel------------.
+having a shape
+
+**List of Functions :**
+The robot is operated by -------.
+The robot takes -------- to dig 15 cm.
+
+The robot works efficiently for --------.
+The robot can work in 
+
+Problem Definition Version 1.3
+
+For the  exploration there is a need of digging different soils .their aim is to dig sand and gravel so there is a need to design a stable robot that is affordable and easy to maintain 
+with normal  material used. / the material used should be . the machine should be made within 2000 
+having a shape of------------ with the maximum speed of travel------------.The robot should be able to operate in -------.
+The robot takes ---------to dig 15 cm. The robot works for --------- efficiently and works in -----(terrain).
+ of------------ with the maximum speed of travel------------.
 
 
