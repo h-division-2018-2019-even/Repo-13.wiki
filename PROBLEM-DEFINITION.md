@@ -15,9 +15,9 @@ sl no. |         question       |answer     | category
 1.  **arrange tis in a table**
 Objective :
 What are the materials the bot has to be able to dig
-r
 
-What are all the basic need that our robo should meet
+
+What are all the basic need that our robo should meet?
 
 Who will have access to the product?
 
@@ -45,6 +45,10 @@ The speed of collecting sand
 The material for the belt or tiers
 
 Speed of moving 
+**Observation and from Lit.Survey**
+1.	Based on the cost of competing products in the market  
+2.      based on the basic need our robot is able to meet 
+3.    based on the
 
 The types of the land it must move on?
 	Affordable:	Maintainance:	Material used	Stable	total
