@@ -1,4 +1,4 @@
-**# Need statement :**
+# **Need Statement:-**
  Isro in its next chandrayaan is willing to have an autonomous excavation bot which is helpful in collecting sample for 
 scientific study.
 
@@ -12,30 +12,21 @@ scientific study.
 
 Users: Customer, Public. 
 
-| sl no. |         question       |     answer     | category| 
+| **Sl no.** |         **Question**       |     **Answer**     | **Category**| 
 |------|-----|-----|-------|
-| 1 | What are the materials the bot has to be able to dig?| a | Objective | 
-| 2 | What are all the basic need that our robo should meet?| a | Objective |
-| 3 | Who will have access to the product?| a | Objective |
-| 4 | What are the basic motors needed to use ? | a | Objective |
-| 5 | What is the maximum cost of the machine? |
-
-Is there any limitations for the shape of the bot
-
-Is there any limit for digging ?
-
-The max cost of the model 
-
-Function:
-The mode of operation
-
-The time limit for digging 
-
-The speed of collecting sand
-
-The material for the belt or tiers
-
-Speed of moving 
+| 1 | What are the materials the bot has to be able to dig?|  | Objective | 
+| 2 | What are all the basic need that our robo should meet?|  | |
+| 3 | Who will have access to the product?|  |  |
+| 4 | What are the basic motors needed to use ? |  |  |
+| 5 | What is the maximum cost of the machine? | | |
+| 6 | Is there any limitations for the shape of the bot? | | Constraints |
+| 7 | Is there any limit for digging ? |||
+|8| The maximum cost of the model ? |||
+|9| The mode of operation? ||Function|
+|10| The time limit for digging ?|||
+|11| The speed of collecting sand?|||
+|12| The material for the belt or tiers?|||
+|13| Speed of moving?||| 
 
 **Observation and from Lit.Survey**
 1.	Based on the cost of competing products in the market  
