@@ -47,13 +47,13 @@ the robot consists of :
 interior is made of 
 1. motherboard that is programmed to preform the prescribed task .
 2. has a conveyer belt to run the motors.
-   **description of digging machine** 
+    
  https://www.youtube.com/watch?v=n9eyT_hOYxM
-  **with the robot**
+  **description of digging machine** 
  https://www.youtube.com/watch?v=sW7Hk89ceCg
-  **final test of the machine **
+  **with the robot**
   https://www.youtube.com/watch?v=BmTJ4sGeW9E
-
+  **final test of the machine **
 ### 4.RC Excavator
 It is the common Excavator used in digging of land. RC Excavator is the proto type of **PC200 Excavator** 
 ![](http://4.bp.blogspot.com/-h8pAU2Y3MNk/TweuQYijlUI/AAAAAAAAADc/I8d5405k6KU/s1600/KOMATSU+650.jpg)
