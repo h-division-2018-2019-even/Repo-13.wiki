@@ -8,15 +8,15 @@ scientific study.
   3. Aditya .M
   4. Abhishek THM.
   
-clients: Madhu Ma'am
+**Clients**: Madhu Ma'am
 
 users: customer, public.
 | sl no. |         question       |     answer     | category| 
 |------|-----|-----|-------|
-| 1 | What are the materials the bot has to be able to dig?| | Objective|
-| 2 | What are all the basic need that our robo should meet?| |
-| 3 | Who will have access to the product?| |
-| 4 | What are the basic motors needed to use ? | |
+| 1 | What are the materials the bot has to be able to dig?| a | Objective | 
+| 2 | What are all the basic need that our robo should meet?| a | Objective |
+| 3 | Who will have access to the product?| a | Objective |
+| 4 | What are the basic motors needed to use ? | a | Objective |
 
 
 
