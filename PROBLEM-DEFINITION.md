@@ -6,7 +6,7 @@ designers:
   1. achyutpujar
   2. aditya krishna vamsy .M
   3. aditya .M
-  4. abhishek THM
+  4. abhishek THM.
   
 clients: Madhu *
 
@@ -48,7 +48,8 @@ Speed of moving
 **Observation and from Lit.Survey**
 1.	Based on the cost of competing products in the market  
 2.      based on the basic need our robot is able to meet 
-3.    based on the
+3.      based on the accessibility 
+4.      based on the use of the basic motors .    
 
 The types of the land it must move on?
 	Affordable:	Maintainance:	Material used	Stable	total
