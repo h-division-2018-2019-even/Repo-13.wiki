@@ -72,6 +72,16 @@ Need:
 -Paint. I spray-painted the whole model in Caterpillar-colors.  I wanted my model to look as real as possible. Just go to a Caterpillar  dealer and ask for the spray-paint, they will provide you the paint.
 -A metal lathe is very handy.
 
+### 5.Bucket Wheel Excavator
+ bucket-wheel excavator (BWE) is a heavy equipment machine used in surface mining.
+The primary function of BWEs is to act as a continuous digging machine in large-scale open-pit mining operations, removing thousands of tons of overburden a day. What sets BWEs apart from other large-scale mining equipment, such as bucket chain excavators, is their use of a large wheel consisting of a continuous pattern of buckets used to scoop material as the wheel turns. They rank among the largest vehicles (land or sea) ever produced, and the largest of the bucket-wheel excavators (the 14,200 ton Bagger 293) still holds the Guinness World Record for the heaviest land-based vehicle ever constructed by man.
+
+![](https://www.robotshop.com/media/catalog/product/cache/thumbnail/9df78eab33525d08d6e5fb8d27136e95/l/e/lego-technic-bucket-wheel-excavator-power-functions.jpg)
+    _**Fig.5 BW Excavator**_
+
+Automation of the BWEs requires integrating many sensors and electrical components such as GPS, data acquisition systems, and online monitoring capabilities. The goal of these systems is to take away some of the work from the operators in order to achieve higher mining speeds. Project managers and operators are now able to track crucial data regarding the BWEs and other machinery in the mining operations via the Internet. Sensors can detect how much material is being scooped onto the conveyor belt, and the automation system can then vary the speed on the conveyor belts in order to feed a continuous amount of material.
+Bucket wheel excavators and bucket chain excavators take jobs that were previously accomplished by rope shovels and draglines. They have been replaced in most applications by hydraulic excavators, but still remain in use for very large-scale operations, where they can be used for the transfer of loose materials or the excavation of soft to semi-hard overburden.[11]   <br/>
+**cost:-**  14728.26 Rupees[12]
 
 ## Solution(s):
 The three important aspects of robotics, i.e. mechanical, electrical, and software, each pose a
@@ -111,6 +121,9 @@ https://www.youtube.com/watch?v=n9eyT_hOYxM
 [6] https://spectrum.ieee.org/automaton/robotics/industrial-robots/eu-developing-robot-badgers-for-underground-excavation
 [7] http://4.bp.blogspot.com/-h8pAU2Y3MNk/TweuQYijlUI/AAAAAAAAADc/I8d5405k6KU/s1600/KOMATSU+650.jpg
 [9] https://www3.laurentian.ca/engineering/wp-content/uploads/2016/09/lunabot-600x400.jpg
+[10] https://www.robotshop.com/media/catalog/product/cache/thumbnail/9df78eab33525d08d6e5fb8d27136e95/l/e/lego-technic-bucket-wheel-excavator-power-functions.jpg
+[11] https://en.wikipedia.org/wiki/Bucket-wheel_excavator#Automation
+[12] https://www.robotshop.com/en/lego-technic---bucket-wheel-excavator-w--power-functions.html
 
 https://www.ecnmag.com/news/2017/06/photos-day-dual-armed-digging-robot-2
 
