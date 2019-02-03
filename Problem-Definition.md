@@ -1,13 +1,13 @@
 # **Need Statement:-**
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp     ISRO in its next Chandrayaan is willing to have an autonomous excavation bot which is helpful in collecting samples1(soil,mud,etc.) for scientific study and research.
+        ISRO in its next Chandrayaan is willing to have an autonomous excavation bot which is helpful in collecting samples1(soil,mud,etc.) for scientific study and research.
 
 **Designers:**
-  1. Achyut Pujar
+  1. Achyut Pujar.
   2. Aditya Krishna Vamsy .M
-  3. Aditya Girigoudar
-  4. Abhishek THM
+  3. Aditya Girigoudar.
+  4. Abhishek THM.
   
-**Clients**: Madam Madhu Asundi
+**Clients**: Madam Madhu Asundi.
 
 Users: Scientists & researchers(ISRO).
 
