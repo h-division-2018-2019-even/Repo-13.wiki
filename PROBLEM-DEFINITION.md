@@ -1,5 +1,5 @@
 # **Need Statement:-**
- ISRO in its next Chandrayaan is willing to have an autonomous excavation bot which is helpful in collecting samples1(soil,mud,etc.) for scientific study and research.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp     ISRO in its next Chandrayaan is willing to have an autonomous excavation bot which is helpful in collecting samples1(soil,mud,etc.) for scientific study and research.
 
 **Designers:**
   1. Achyut Pujar
@@ -33,32 +33,25 @@ Users: Scientists & researchers(ISRO).
 |2|Based on the basic need our robot is able to meet.|Bot must be able to dig the sand and gravel| 
 |3|Based on the accessibility.|The bot must be accessible to mining companies,excavation team.| 
 |4|Based on the use of the basic motors.|The motors must be powerful| 
- 
-The types of the land on which it moves:
-	       Affordable	     Maintenance	     Material used	    Stability	    Total
-Affordable   	   *	                1	                   1	               0	      2
-Maintenance        1	                *	                   1	               0	      2
-Material used	   0	                0	                   *	               0	      0
-Stability	           1	                1	                   1	               *	      3  
 
-### Pair-wise Comparison Chart:
-                    Affordable         Maintenance      Material used     Stability     Total
+<br/> 
+<br/>
+## **1.2 Pair-wise Comparison Chart**
 
-Affordable              *                   1                 1              0            2
+<br/>
 
-Maintenance             1                   *                 1              0            2
+|Objectives|Affordable|Maintenance|Material Used|Stable|Total|
+|---|:---:|:---:|:---:|:---:|:---:|
+|Affordable|*|1|1|0|2|
+|Maintenance|1|*|1|0|2|
+|Material Used|0|0|*|0|0|
+|Stable|1|1|1|*|3|
 
-Material used           0                   0                 *              0            0
-
-Stability               1                   1                 1              *            3 
-
-
-Ranking of objectives is as follows:
-Stability
-
-Affordable
-
-Material used
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp     **Ranking of objectives is as follows:**  <br/>
+1. Stability <br/>
+2. Affordable <br/>
+3. Maintenance <br/>
+4. Material Used
 
 ### List of Objectives :
 1.Powerful Mechanical parts.
