@@ -10,8 +10,8 @@ __**Autonomous Excavation Bot**__ has a trend nowadays as it is directly linked 
 In simple words,
 **Excavating robot** is a robot with three degrees of freedom in a planar form, can realize the autonomous motion, obstacle avoidance and other special tasks, but its trajectory planning is more complicated than non-redundant structure.
 
-## Existing Solution 
-### 1.RASSOR Excavator
+## Existing Solution(s): 
+### 1.RASSOR Excavator:
    The National Aeronautics and Space Administration (NASA) seeks partners interested in the commercial application of the Regolith Advanced Surface Systems Operations Robot (RASSOR) Excavator. NASAs Kennedy Space Center is soliciting licensees for this innovative technology. RASSOR is a teleoperated mobile robotic platform with a unique space regolith excavation capability. Its design incorporates net-zero reaction force, thus allowing it to load, haul, and dump space regolith under extremely low gravity conditions with high reliability. With space transportation costs hovering at approximately $4,000 per pound and tight launch vehicle shroud constraints, this compact, lightweight unit enables the launch of an efficient, rugged, versatile robotic excavator on precursor landing missions with minimum cost. RASSOR could also be scaled up and used for terrestrial mining operations in difficult-to-reach or dangerous locations.
 **The Technology**
 egolith excavation is desired in future space missions for the purpose of In Situ Resource Utilization (ISRU) to make local commodities, such as propellants and breathing air, and to pursue construction operations. The excavation of regolith on another planetary body surface, such as the Moon, Mars, an asteroid, or a comet is extremely difficult because of the high bulk density of regolith at lower depths. Additionally, because of the low gravity in these space surface environments, the mass of the excavator vehicle does not provide enough reaction force to enable the excavation blade to penetrate the regolith if traditional terrestrial methods are used.
@@ -22,7 +22,7 @@ RASSOR uses counterrotating bucket drums on opposing arms to provide near-zero h
 
 During loading, the bucket drums excavate soil/regolith by scoops mounted on the drums exteriors that sequentially take multiple cuts of soil/regolith while rotating at approximately 20 revolutions per minute. During hauling, the bucket drums are raised by rotating the arms to provide clearance above the surface being excavated. The mobility platform can then travel while the soil/regolith remains in the raised bucket drums. When the excavator reaches the dump location, the bucket drums are commanded to reverse their direction of rotation, which causes soil/regolith to be expelled out of each successive scoop. RASSOR has wireless control, telemetry, and onboard transmitting cameras, allowing for teleoperation with situational awareness. The unit can be programmed to operate autonomously for selected tasks.[4]
 
-### 2.Underground Excavation
+### 2.Underground Excavation:
     The European Union is sponsoring a project to make underground robotics happen through the development of a robotic system that will be able to drill, maneuver, localize, map and navigate in the underground space, and which will be equipped with tools for constructing horizontal and vertical networks of stable bores and pipelines. Called BADGER (roBot for Autonomous nDerGround trenchless opERations, mapping and navigation), it is both an interesting and innovative idea and also the most ridiculous acronym I have ever seen.
 
 ![](https://spectrum.ieee.org/image/MjkyMjA1NQ.jpeg)
@@ -31,22 +31,22 @@ During loading, the bucket drums excavate soil/regolith by scoops mounted on the
 The drilling mechanism will be a combination of rotary and impact drilling tech, along with “a novel . . . ultrasonic drill-tool” designed to “foster pulverization of the rock.” All that pulverized rock will be sucked up and flushed out the back of the robot to keep the tunnel clear. The robot will propel itself through bioinspired peristaltic motion, kind of like a worm. Or your intestines. The entire thing is modular, and the drive modules, joint modules, and tool modules can all be swapped out depending on what you’re trying to accomplish. Ground penetrating radar antenna arrays, electronic navigation sensors, and lasers help keep the robot on course via underground SLAM while avoiding underground obstacles like rocks, other pipes.
 Eventually the idea is to end up with a “robotic system, following a highly modular approach and architecture, while at the same time ensuring reliable and dependable operation in real-life underground environments in synergy with existing robust market technologies for trenchless applications.[6]
 
-### 3.Engineering Students Digging sand
+### 3.Engineering Students Digging sand:
 
 The team designed and built a robot, called a “lunabot”, that can collect and move mud.the bot is run in wireless mode
 with the help of a laptop .The robot is so smartly programmed that i full fills the need of digging the sand.The bot functions with the help of a on board laptop system ...
 
-**about the structure**
-the robot consists of :
-1. metal body for stiffness.
-2. has separate motors for the wheels to run .
-3. out of the six motors 4 work for the locomotion.
-4.the remaining two wheels called the mining wheels are run by powerful motors.
-5. the work of the six motors makes it suitable for exploration.
-6. has a slider that runs with the help of the pully arrangement that pics the sand .
+**About the structure**
+The bot consists of :
+1. Metal body for stiffness.
+2. Has separate motors for the wheels to run .
+3. Out of the six motors 4 work for the locomotion.
+4.The remaining two wheels called the mining wheels are run by powerful motors.
+5.The work of the six motors makes it suitable for exploration.
+6.Has a slider that runs with the help of the pully arrangement that pics the sand .
 interior is made of 
-1. motherboard that is programmed to preform the prescribed task .
-2. has a conveyer belt to run the motors.
+7.Programmed to preform the specified task .
+8.Use of conveyor belt to run the motors.
     
  https://www.youtube.com/watch?v=n9eyT_hOYxM
   **description of digging machine** 
@@ -54,24 +54,24 @@ interior is made of
   **with the robot**
   https://www.youtube.com/watch?v=BmTJ4sGeW9E
   **final test of the machine **
-### 4.RC Excavator
+### 4.RC Excavator:
 It is the common Excavator used in digging of land. RC Excavator is the proto type of **PC200 Excavator** 
 ![](http://4.bp.blogspot.com/-h8pAU2Y3MNk/TweuQYijlUI/AAAAAAAAADc/I8d5405k6KU/s1600/KOMATSU+650.jpg)
 _**RC Excavator[7]**_
-What you need is:
+Need:
 - A model tracked excavator from "Bruder"
 -Six metal geared servo's that need to be hacked so they can run indefinitely
 -Six CTI motorcontrollers, ore you can use the controllers that are in the servo's
 -Six microswitches
 -Six diodes
 -Two cheap 2.4Ghz transmitters with reseivers if you want to build it yourself, ore you can use what ever transmitter you like. But you will need six channels.
--3 Wooddrillbits
--Slewgears 
+-3 Wood drillbits
+-Slew gears 
 -Aluminium tubing
 -JB weld
 -Epoxy
--Paint. I spraypainted the wholemodel in Caterpillarcolors.  I wanted my model to look as realas possible. Just go to a Caterpillar  dealer and ask for the spraypaint, they will sell  you the paint.
--A metallathe is very handy
+-Paint. I spray-painted the whole model in Caterpillar-colors.  I wanted my model to look as real as possible. Just go to a Caterpillar  dealer and ask for the spray-paint, they will provide you the paint.
+-A metal lathe is very handy.
 
 
 ## Solution(s):
@@ -86,9 +86,9 @@ unique challenge when designing a robot. Using these aspects we can design a rob
 
 Sl.no.     Components or parts used(Left Column)     Mechanism or working principle with links(Right Column)  
                  Electrical                               Mechanical
-  1.            Arduino(Mega)            |                Robotic arm(Link:)
-  2.           Jumper cables             |                
-  3.             Battery                 |
+  1.            Arduino(Mega)            |                Mechanical arm(Link:)
+  2.           Jumper cables             |                Conveyor belts
+  3.             Battery                 |                Wheels
   4.           Bread Board               |
   5.            Sensors                  | 
 
