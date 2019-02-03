@@ -1,5 +1,5 @@
 # **Need Statement:-**
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  ISRO in its next Chandrayaan is willing to have an autonomous excavation bot which is helpful in collecting samples1(soil,mud,etc.) for scientific study and research.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp     ISRO in its next Chandrayaan is willing to have an autonomous excavation bot which is helpful in collecting samples1(soil,mud,etc.) for scientific study and research.
 
 **Designers:**
   1. Achyut Pujar
@@ -36,20 +36,7 @@ Users: Scientists & researchers(ISRO).
 
 <br/> 
 <br/>
-
-## 1.1 List of Objectives :  
-1.Powerful Mechanical parts.
-
-2.Use of ----------- motors.
-
-3.The product/bot should  be accessible to everyone. 
-
-4.The bot must be quick and stable.
-
-<br/> 
-<br/>
-
-## 1.2 Pair-wise Comparison Chart
+## **1.2 Pair-wise Comparison Chart**
 
 <br/>
 
@@ -59,17 +46,23 @@ Users: Scientists & researchers(ISRO).
 |Maintenance|1|*|1|0|2|
 |Material Used|0|0|*|0|0|
 |Stable|1|1|1|*|3|
-<br/> 
-<br/>
 
-&nbsp;&nbsp;&nbsp;&nbsp;  **Ranking of objectives is as follows:**  <br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp     **Ranking of objectives is as follows:**  <br/>
 1. Stability <br/>
 2. Affordable <br/>
 3. Maintenance <br/>
-4. Material Used <br/>
+4. Material Used
 
+### List of Objectives :
+1.Powerful Mechanical parts.
 
-&nbsp;&nbsp;&nbsp;&nbsp    **Problem Definition Version 1.1**
+2.Use of ----------- motors.
+
+3.The product/bot should  be accessible to everyone. 
+
+4.The bot must be quick and stable.
+
+**Problem Definition Version 1.1**
 
       Design and build an **Excavation-Bot** for the users which is powerful,safe and quick.
 
@@ -91,23 +84,4 @@ The bot can work in
 
 Problem Definition Version 1.3
 
-Design and build an **Excavation-Bot** which is powerful,safe and quick 
-
-
-**List of Functions :**
-
-The robot is operated by -------.
-The robot takes -------- to dig 15 cm.
-
-The robot works efficiently for --------.
-The robot can work in 
-
-Problem Definition Version 1.3
-
-For the  exploration there is a need of digging different soils .their aim is to dig sand and gravel so there is a need to design a stable robot that is affordable and easy to maintain 
-with normal  material used. / the material used should be . the machine should be made within 2000 
-having a shape of------------ with the maximum speed of travel------------.The robot should be able to operate in -------.
-The robot takes ---------to dig 15 cm. The robot works for --------- efficiently and works in -----(terrain).
- of------------ with the maximum speed of travel------------.
-
-
+Design and build an **Excavation-Bot** which is powerful,safe and quick. The cost of this bot should not exceed Rs.2500(INR). The bot should be able to run on any ground conditions and the bot should collect a minimum sample of 500 milligrams or more.The bot should also be able to identify the samples and place them acoordingly into the container.
