@@ -6,7 +6,7 @@ designers:
   1. achyutpujar
   2. aditya krishna vamsy .M
   3. aditya .M
-  4. abhishek THM.
+  4. abhishek THM
   
 clients: Madhu *
 
