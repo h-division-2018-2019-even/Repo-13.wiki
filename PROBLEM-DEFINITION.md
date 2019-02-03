@@ -47,6 +47,12 @@ The material for the belt or tiers
 Speed of moving 
 
 The types of the land it must move on?
+	Affordable:	Maintainance:	Material used	Stable	total
+Affordable  	*	  1	1	0	2
+Maintaience          	1	*	1	0	2
+Material used	0	0	*	0	0
+stable	1	1	1	*	3
+
 
                                          Affordable:         Maintainence:    Material used   Stable   total
 
@@ -95,4 +101,4 @@ For the  exploration there is a need of digging different soils .their aim is to
 with normal  material used. / the material used should be . the machine shouls be made within 2000 
 having a shape of------------ with the maximum speed of travel------------.
 
-**rest my team will** .
+
