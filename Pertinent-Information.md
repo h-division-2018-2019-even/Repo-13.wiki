@@ -103,39 +103,46 @@ The Arduino Mega 2560 is a microcontroller board based on the ATmega2560. It has
 ## Solution(s):
 The three important aspects of robotics, i.e. mechanical, electrical, and software, each pose a
 unique challenge when designing a robot. Using these aspects we can design a robot which can fulfill our needs.
+
 **Aspects:**
 1. Mechanical:Here we use robotic arms which use mechanical parts.
 2. Electrical:Here we use electric components like battery,jumper cables or simply cables,etc.
-3. Software:Here we code using Arduino(Mega,Uno,etc.),Java runtime or any other coding platforms which support arduino code.Link:https://store.arduino.cc/usa/arduino-mega-2560-rev3
+3. Software:Here we code using Arduino(Mega,Uno,etc.),Java runtime or any other coding platforms which support arduino code.
+Link:https://store.arduino.cc/usa/arduino-mega-2560-rev3
 
 ### Stepper Motor:
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Stepper_motor.jpg/330px-Stepper_motor.jpg)
 
 A Stepper Motor or a step motor is a brushless, synchronous motor, which divides a full rotation into a number of steps. Unlike a brushless DC motor, which rotates continuously when a fixed DC voltage is applied to it, a step motor rotates in discrete step angles.<br/>
+
 Link:https://en.wikipedia.org/wiki/Stepper_motor
 
 ### Soldering Gun:
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/SolderGun.jpg/330px-SolderGun.jpg)
 
 A soldering gun is an approximately pistol-shaped, electrically powered tool for soldering metals using tin-based solder to achieve a strong mechanical bond with good electrical contact.
+
 Link:https://en.wikipedia.org/wiki/Soldering_gun
 
 ### Jumper cables/wires:
 ![](https://blog.sparkfuneducation.com/hs-fs/hubfs/EDU/BLOG%20Images/Jan%202018/A_few_Jumper_Wires.jpg)
 
 Jumper wires are simply wires that have connector pins at each end, allowing them to be used to connect two points to each other without soldering. Jumper wires are typically used with breadboards and other prototyping tools in order to make it easy to change a circuit as needed.
+
 Link:http://blog.sparkfuneducation.com/what-is-jumper-wire
 
 ### Bread Board:
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/400_points_breadboard.jpg/300px-400_points_breadboard.jpg)
 
 A breadboard is a construction base for prototyping of electronics. Originally it was literally a bread board, a polished piece of wood used for slicing bread[citation needed]. [1] In the 1970s the solderless breadboard (a.k.a. plugboard, a terminal array board) became available and nowadays the term "breadboard" is commonly used to refer to these.
+
 Link:https://en.wikipedia.org/wiki/Breadboard
 
 ### Sensors:
 ![](https://5.imimg.com/data5/XP/RS/MY-9380557/sensors-250x250.jpg)
 
 A sensor is a device, module, or subsystem whose purpose is to detect events or changes in its environment and send the information to other electronics, frequently a computer processor. A sensor is always used with other electronics.
+
 Link:https://en.wikipedia.org/wiki/Sensor
 
 ### Conveyor belt:
@@ -148,10 +155,15 @@ A conveyor belt is the carrying medium of a belt conveyor system (often shortene
 https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwiDjfjXiZbgAhXGqY8KHcduBwkQjRx6BAgBEAU&url=%2Furl%3Fsa%3Di%26source%3Dimages%26cd%3D%26ved%3D%26url%3Dhttps%253A%252F%252Fgiphy.com%252Fgifs%252Frobot-robotics-robotic-arm-v4sOCVX9Dhsv6%26psig%3DAOvVaw2QVoXjhKqFaxYTX76O39mJ%26ust%3D1548957175850084&psig=AOvVaw2QVoXjhKqFaxYTX76O39mJ&ust=1548957175850084
 
 https://www.youtube.com/watch?v=n9eyT_hOYxM
+
   **description of digging machine** 
+
  https://www.youtube.com/watch?v=sW7Hk89ceCg
+
   **with the robot**
+
   https://www.youtube.com/watch?v=BmTJ4sGeW9E
+
   **final test of the machine **
 
 [1]. https://www.vocabulary.com/dictionary/excavation
