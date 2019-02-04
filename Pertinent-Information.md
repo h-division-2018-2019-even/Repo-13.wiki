@@ -40,17 +40,16 @@ with the help of a laptop .The robot is so smartly programmed that i full fills 
    
 _**Fig.3 LunaBot [9]**_
 
-**About the structure**
-The bot consists of :
-1. Metal body for stiffness.
-2. Has separate motors for the wheels to run .
-3. Out of the six motors 4 work for the locomotion.
-4.The remaining two wheels called the mining wheels are run by powerful motors.
-5.The work of the six motors makes it suitable for exploration.
-6.Has a slider that runs with the help of the pully arrangement that pics the sand .
-interior is made of 
-7.Programmed to preform the specified task .
-8.Use of conveyor belt to run the motors.
+**About the structure:**
+|1| Metal body for stiffness.
+|2| Has separate motors for the wheels to run .
+|3| Out of the six motors 4 work for the locomotion.
+|4|The remaining two wheels called the mining wheels are run by powerful motors.
+|5|The work of the six motors makes it suitable for exploration.
+|6|Has a slider that runs with the help of the pully arrangement that pics the sand .
+Interior is made up of: 
+|7|Programmed to preform the specified task .
+|8|Use of conveyor belt to run the motors.
     
  
 ### 4.RC Excavator:
