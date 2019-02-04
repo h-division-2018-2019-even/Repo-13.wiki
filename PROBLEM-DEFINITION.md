@@ -92,7 +92,7 @@ Users: Scientists & researchers(ISRO).
 1. The bot is operated by remote control.   <br/>
 2. The bot can store about  500 grams of sample(s).   <br/>
 3. The bot works efficiently for 1 hr.   <br/>
-4. The bot can work in    <br/>
+4. The bot can work in all terrains.    <br/>
 
 **Problem Definition Version 1.3**
 
