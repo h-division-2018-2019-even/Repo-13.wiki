@@ -44,7 +44,7 @@ Users: Scientists & researchers(ISRO).
 | **Sl.No** | **Objectives** |
 |:---:|---|
 |1|Powerful Mechanical parts|
-|2|Use of ----------- motors|
+|2|Use of servo motors|
 |3|The product/bot should  be accessible to everyone| 
 |4|The bot must be quick and stable|
 
