@@ -32,7 +32,7 @@ Users: Scientists & researchers(Space Organisations).
 |1|Based on the cost of competing products in the market.|Cost is between 2000-2500|  
 |2|Based on the basic need our robot is able to meet.|Bot must be able to dig the sand and gravel| 
 |3|Based on the accessibility.|The bot must be accessible to mining companies,excavation team.| 
-|4|Based on the use of the basic motors.|The motors must be efficient.| 
+|4|Based on the || 
 
 <br/> 
 <br/>
@@ -43,7 +43,7 @@ Users: Scientists & researchers(Space Organisations).
 
 | **Sl.No** | **Objectives** |
 |:---:|---|
-|1|Powerful Mechanical parts|
+|1||
 |2|Use of servo motors|
 |3|The product/bot should  be accessible to mining companies ,excavation team| 
 |4|The bot must be quick and stable|
@@ -55,18 +55,18 @@ Users: Scientists & researchers(Space Organisations).
 
 <br/>
 
-|Objectives|Affordable|Maintenance|Material Used|Stable|Total|
+|Objectives|Affordable|Maintenance||Stable|Total|
 |---|:---:|:---:|:---:|:---:|:---:|
 |Affordable|*|1|1|0|2|
 |Maintenance|1|*|1|0|2|
-|Material Used|0|0|*|0|0|
+||0|0|*|0|0|
 |Stable|1|1|1|*|3|
 
 &nbsp;&nbsp;&nbsp;&nbsp;    **Ranking of objectives is as follows:**  <br/>
 1. Stability <br/>
 2. Affordable <br/>
 3. Maintenance <br/>
-4. Material Used<br/>
+4. <br/>
 
 <br/>
 
