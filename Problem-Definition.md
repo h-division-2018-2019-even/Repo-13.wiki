@@ -18,12 +18,12 @@ Users: Scientists & researchers(Space Organisations).
 | 3 |what are the areas where you want to use the excavation bot |mining areas and by excavation team |objective |
 | 4 |  |  |  |
 | 5 | What is the maximum cost? | the bot should cost between 2000-25000 | constraint |
-| 6 | Are there any limitations of the bot in shape? | | Constraint |
+| 6 |  | | Constraint |
 | 7 |please specify dimensions for the bot  |(40cmx40cm)|Constraint |
 | 8 | what is the maximum weight of the bot |the bot should not exceed 5 kg|constraint|
 | 9 | What is the mode of operation? |only rc(remote controlled)|Function|
-| 10 | in which lands you want the robot to work ?|sea sand and wet sand |functions|
-| 11 | |||
+| 10 | in which lands you want the robot to work ?|sea sand and wet sand |function|
+| 11 | do you want the bot to indicate once the task is complete |yes by any means |function|
  
 <br/>
 
