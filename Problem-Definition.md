@@ -21,7 +21,7 @@ Users: Scientists & researchers(Space Organisations).
 | 6 |What is the mode of operation? | only rc(remote controlled)|Function |
 | 7 |please specify dimensions for the bot  |(40cmx40cmx30cm)|Constraint |
 | 8 | what is the maximum weight of the bot |the bot should not exceed 5 kg|constraint|
-| 9 | What should be the range of wireless controller ? |approximately five sq.feet|Function|
+| 9 | What should be the range of wireless controller ? |approximately five sq.feet|constraint|
 | 10 | in which terrain you want the robot to work ?|sea sand and wet sand |function|
 | 11 | do you want the bot to indicate once the task is complete |yes by any means |function|
 | 12 | What should be the mode of interaction with the user ? | user interface | function |
