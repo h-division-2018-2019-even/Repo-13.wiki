@@ -14,16 +14,16 @@ Users: Scientists & researchers(Space Organisations).
 | **Sl no.** |         **Question**       |     **Answer**     | **Category**| 
 |------|-----|-----|-------|
 | 1 | What are the materials the bot has to collect?|  | Objective | 
-| 2 | What are all the basic needs the bot should meet?|  | |
-| 3 | Who will have the access/command to the product/bot?|  |  |
-| 4 | What is the output voltage of battery? |  |  |
+| 2 | What is the purpose of the excavation bot ?|it collects sand,gravel  | |
+| 3 ||  |  |
+| 4 |  |  |  |
 | 5 | What is the maximum cost? | | |
 | 6 | Are there any limitations of the bot in shape? | | Constraints |
-| 7 | Maximum Time limit for digging ?|||
-| 8 | Speed of the bot?|||
+| 7 | |||
+| 8 | |||
 | 9 | What is the mode of operation? ||Function|
-| 10 | Speed of the bot in collecting the sample(s) ?|||
-| 11 | Material needed for locomotion?|||
+| 10 |  ?|||
+| 11 | |||
  
 <br/>
 
@@ -32,7 +32,7 @@ Users: Scientists & researchers(Space Organisations).
 |1|Based on the cost of competing products in the market.|Cost is between 2000-2500|  
 |2|Based on the basic need our robot is able to meet.|Bot must be able to dig the sand and gravel| 
 |3|Based on the accessibility.|The bot must be accessible to mining companies,excavation team.| 
-|4|Based on the use of the basic motors.|The motors must be powerful| 
+|4|Based on the use of the basic motors.|The motors must be efficient.| 
 
 <br/> 
 <br/>
