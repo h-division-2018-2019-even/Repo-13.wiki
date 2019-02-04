@@ -71,6 +71,7 @@ Need:
 -Epoxy
 -Paint. I spray-painted the whole model in Caterpillar-colors.  I wanted my model to look as real as possible. Just go to a Caterpillar  dealer and ask for the spray-paint, they will provide you the paint.
 -A metal lathe is very handy.
+https://giant.gfycat.com/InfatuatedHilariousIcelandichorse.webm
 
 ### 5.Bucket Wheel Excavator:
  bucket-wheel excavator (BWE) is a heavy equipment machine used in surface mining.
