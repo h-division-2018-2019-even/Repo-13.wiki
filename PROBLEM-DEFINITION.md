@@ -16,7 +16,7 @@ Users: Scientists & researchers(ISRO).
 | 1 | What are the materials the bot has to collect?|  | Objective | 
 | 2 | What are all the basic needs the bot should meet?|  | |
 | 3 | Who will have the access/command to the product/bot?|  |  |
-| 4 | What are the basic features of the  bot? |  |  |
+| 4 | What is the output voltage of battery? |  |  |
 | 5 | What is the maximum cost? | | |
 | 6 | Are there any limitations of the bot in shape? | | Constraints |
 | 7 | maximum Time limit for digging ?|||
