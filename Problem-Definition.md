@@ -13,18 +13,17 @@ Users: Scientists & researchers(Space Organisations).
 
 | **Sl no.** |         **Question**       |     **Answer**     | **Category**| 
 |------|-----|-----|-------|
-| 1 | What are the materials the bot has to collect?| sand and gravel  | Objective | 
-| 2 | What is the purpose of the excavation bot ?|it collects sand,gravel  |objective |
-| 3 |what are the areas where you want to use the excavation bot |mining areas and by excavation team |objective |
-| 4 | should it be portable ? |yes, it must be portable  | constraint |
-| 5 | What is the maximum cost? | the bot should cost not more than 4000 INR | constraint |
-| 6 |What is the mode of operation? | only rc(remote controlled)|Function |
-| 7 |please specify dimensions for the bot  |(40cmx40cmx30cm)|Constraint |
-| 8 | what is the maximum weight of the bot |the bot should not exceed 5 kg|constraint|
-| 9 | What should be the range of wireless controller ? |approximately five sq.feet|constraint|
-| 10 | in which terrain you want the robot to work ?|sea sand and wet sand |function|
-| 11 | do you want the bot to indicate once the task is complete |yes by any means |function|
-| 12 | What should be the mode of interaction with the user ? | user interface | function |
+| 1 | What are the materials the bot has to collect?| Soil sample and gravel.  | Objective | 
+| 2 | What is the purpose of the excavation bot ?|To collect and store sand,gravel,mud.  |Objective |
+| 3 |what are the areas where you want to use the excavation bot |Mining areas and by excavation team. |Objective |
+| 4 |Maximum cost of the bot?  | The cost must not exceed 4000. | Constraint |
+| 5 |Any age requirement for the usage of the bot?  |Yes,above age 16+.|  |
+| 6 | How deep should be the hole when it starts to dig? | Minimum 18cm.| Constraint |
+| 7 |Please specify dimensions for the bot.  |(40cmx40cm)|Constraint |
+| 8 | what is the maximum weight of the bot? |The bot should not exceed 5 kg.|Constraint|
+| 9 | What is the mode of operation? |only rc(remote controlled).|Function|
+| 10 | In which areas you want the robot to work ?|Loamy soil and wet sand. |Function|
+| 11 | Do you want the bot to alert the user once the task is complete? |Yes|Function|
  
 <br/>
 
@@ -33,8 +32,7 @@ Users: Scientists & researchers(Space Organisations).
 |1|Based on the cost of competing products in the market.|Cost is between 2000-2500|  
 |2|Based on the basic need our robot is able to meet.|Bot must be able to dig the sand and gravel| 
 |3|Based on the accessibility.|The bot must be accessible to mining companies,excavation team.| 
-|4|Based on the battery performance . | the bot should have long lasting battery | 
-|5|Based on portability.| the bot must be portable .|
+|4|Based on storage |The bot should at least hold 10 grams of sample.| 
 
 <br/> 
 <br/>
@@ -45,10 +43,10 @@ Users: Scientists & researchers(Space Organisations).
 
 | **Sl.No** | **Objectives** |
 |:---:|---|
-|1|build a robot whose purpose is to collect sand and gravel|
-|2| The bot should be portable. |
-|3|The product/bot should  be able to meet requirements of mining companies ,excavation team| 
-|4|The bot must be user friendly|
+|1|Build a bot which collects sand and gravel|
+|2|Should be able to work in excavation(digging) team and mining |
+|3|The product/bot should  be accessible to mining companies ,excavation team| 
+|4|The bot must alert the user after the completion of the process.|
 
 <br/>
 <br/>
@@ -57,15 +55,15 @@ Users: Scientists & researchers(Space Organisations).
 
 <br/>
 
-|Objectives|Affordable|Maintenance||safety|Total|
+|Objectives|Affordable|Maintenance||Stable|Total|
 |---|:---:|:---:|:---:|:---:|:---:|
 |Affordable|*|1|1|0|2|
 |Maintenance|1|*|1|0|2|
 ||0|0|*|0|0|
-|Safety|1|1|1|*|3|
+|Stable|1|1|1|*|3|
 
 &nbsp;&nbsp;&nbsp;&nbsp;    **Ranking of objectives is as follows:**  <br/>
-1. Safe <br/>
+1. Stability <br/>
 2. Affordable <br/>
 3. Maintenance <br/>
 4. <br/>
@@ -80,24 +78,21 @@ Users: Scientists & researchers(Space Organisations).
 
 ## **1.2 List of Constraints :**
 
-1. The price of the machine should be within Rs.2000(INR) <br/>
-2. The bot must not weigh more than five kgs. <br/>
+1. The cost of the machine should be within Rs.2000(INR) <br/>
+2.  <br/>
 3. The bot must be able to collect sample of 10 grams. <br/>
-4. The dimensions of the bot must not exceed 40cmx40cmx30cm.
-5. The bot should have long lasting battery performance.
 <br/>
 
 **Problem Definition Version 1.2**
 
-&nbsp;&nbsp;&nbsp;&nbsp;  Design and build an  **Excavation-Bot**   that is stable while usage affordable to buy which is easy to maintain having fiber like material used in cuboidal shape able to collect sample weigh 10 grams and cost must not exceed 4000 INR. 
+&nbsp;&nbsp;&nbsp;&nbsp;  Design and build an  **Excavation-Bot**   that is stable while usage affordable to buy which is easy to maintain having fiber like material used in cuboidal shape able to collect sample weigh 10 grams and cost must not exceed 2500. 
 
 ## **1.3 List of Functions :**
 
 1. The bot is operated by remote control.   <br/>
-2. The should perform digging as well as collecting the sample.
-3. The bot can store about  200 grams of sample(s).   <br/>
-4.   <br/>
-5. The bot should alert the operator once the task is completed.   <br/>
+2. The bot can store about  10 grams of sample(s).   <br/>
+3.    <br/>
+4. The bot can work in all terrains.    <br/>
 
 **Problem Definition Version 1.3**
 
