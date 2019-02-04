@@ -16,7 +16,7 @@ Users: Scientists & researchers(Space Organisations).
 | 1 | What are the materials the bot has to collect?| Soil sample and gravel.  | Objective | 
 | 2 | What is the purpose of the excavation bot ?|To collect and store sand,gravel,mud.  |Objective |
 | 3 |what are the areas where you want to use the excavation bot |Mining areas and by excavation team. |Objective |
-| 4 |Maximum cost of the bot?  | The cost must not exceed 4000. | Constraint |
+| 4 |Maximum cost of the bot?  | The cost must not exceed 4000 INR. | Constraint |
 | 5 |Any age requirement for the usage of the bot?  |Yes,above age 16+.|  |
 | 6 | How deep should be the hole when it starts to dig? | Minimum 18cm.| Constraint |
 | 7 |Please specify dimensions for the bot.  |(40cmx40cm)|Constraint |
