@@ -30,6 +30,7 @@ During loading, the bucket drums excavate soil/regolith by scoops mounted on the
 
 The drilling mechanism will be a combination of rotary and impact drilling tech, along with “a novel . . . ultrasonic drill-tool” designed to “foster pulverization of the rock.” All that pulverized rock will be sucked up and flushed out the back of the robot to keep the tunnel clear. The robot will propel itself through bioinspired peristaltic motion, kind of like a worm. Or your intestines. The entire thing is modular, and the drive modules, joint modules, and tool modules can all be swapped out depending on what you’re trying to accomplish. Ground penetrating radar antenna arrays, electronic navigation sensors, and lasers help keep the robot on course via underground SLAM while avoiding underground obstacles like rocks, other pipes.
 Eventually the idea is to end up with a “robotic system, following a highly modular approach and architecture, while at the same time ensuring reliable and dependable operation in real-life underground environments in synergy with existing robust market technologies for trenchless applications.[6]
+Cost Estimation:It can cost $50-$200 per yard depending on local rates.
 
 ### 3.Lunabot:
 
@@ -69,7 +70,8 @@ Need:
 -Epoxy
 -Paint. I spray-painted the whole model in Caterpillar-colors.  I wanted my model to look as real as possible. Just go to a Caterpillar  dealer and ask for the spray-paint, they will provide you the paint.
 -A metal lathe is very handy.
-https://giant.gfycat.com/InfatuatedHilariousIcelandichorse.webm
+https://giant.gfycat.com/InfatuatedHilariousIcelandichorse.webm.
+cost Estimation: Small projects cost as little as $500, while major projects cost as much as $8,000.
 
 ### 5.Bucket Wheel Excavator:
 Bucket-Wheel Excavator(BWE) is a heavy equipment machine used in surface mining.
