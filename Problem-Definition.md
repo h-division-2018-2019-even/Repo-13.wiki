@@ -84,6 +84,7 @@ Users: Scientists & researchers(Space Organisations).
 2. The bot must not weigh more than five kgs. <br/>
 3. The bot must be able to collect sample of 10 grams. <br/>
 4. The dimensions of the bot must not exceed 40cmx40cmx30cm.
+5. The bot should have long lasting battery performance.
 <br/>
 
 **Problem Definition Version 1.2**
@@ -93,9 +94,10 @@ Users: Scientists & researchers(Space Organisations).
 ## **1.3 List of Functions :**
 
 1. The bot is operated by remote control.   <br/>
-2. The bot can store about  500 grams of sample(s).   <br/>
-3. .   <br/>
-4. The bot can work.    <br/>
+2. The should perform digging as well as collecting the sample.
+3. The bot can store about  200 grams of sample(s).   <br/>
+4.   <br/>
+5. The bot should alert the operator once the task is completed.   <br/>
 
 **Problem Definition Version 1.3**
 
