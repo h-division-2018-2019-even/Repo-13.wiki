@@ -152,32 +152,29 @@ A conveyor belt is the carrying medium of a belt conveyor system (often shortene
 
 **## References:**
 
-https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwiDjfjXiZbgAhXGqY8KHcduBwkQjRx6BAgBEAU&url=%2Furl%3Fsa%3Di%26source%3Dimages%26cd%3D%26ved%3D%26url%3Dhttps%253A%252F%252Fgiphy.com%252Fgifs%252Frobot-robotics-robotic-arm-v4sOCVX9Dhsv6%26psig%3DAOvVaw2QVoXjhKqFaxYTX76O39mJ%26ust%3D1548957175850084&psig=AOvVaw2QVoXjhKqFaxYTX76O39mJ&ust=1548957175850084
 
-https://www.youtube.com/watch?v=n9eyT_hOYxM
+
+[1]. https://www.vocabulary.com/dictionary/excavation <br/>
+[2]. https://techterms.com/definition/bot <br/>
+[3]. https://www.nasa.gov/images/content/721688main_RASSOR-climbing.jpg <br/> 
+[4] https://technology.nasa.gov/patent/KSC-TOPS-7 <br/>
+[5] https://spectrum.ieee.org/image/MjkyMjA1NQ.jpeg <br/>
+[6] https://spectrum.ieee.org/automaton/robotics/industrial-robots/eu-developing-robot-badgers-for-underground-excavation <br/>
+[7] http://4.bp.blogspot.com/-h8pAU2Y3MNk/TweuQYijlUI/AAAAAAAAADc/I8d5405k6KU/s1600/KOMATSU+650.jpg <br/>
+[9] https://www3.laurentian.ca/engineering/wp-content/uploads/2016/09/lunabot-600x400.jpg <br/>
+[10] https://www.robotshop.com/media/catalog/product/cache/thumbnail/9df78eab33525d08d6e5fb8d27136e95/l/e/lego-technic-bucket-wheel-excavator-power-functions.jpg <br/>
+[11] https://en.wikipedia.org/wiki/Bucket-wheel_excavator#Automation <br/>
+[12] https://www.robotshop.com/en/lego-technic---bucket-wheel-excavator-w--power-functions.html <br/>
+
+https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwiDjfjXiZbgAhXGqY8KHcduBwkQjRx6BAgBEAU&url=%2Furl%3Fsa%3Di%26source%3Dimages%26cd%3D%26ved%3D%26url%3Dhttps%253A%252F%252Fgiphy.com%252Fgifs%252Frobot-robotics-robotic-arm-v4sOCVX9Dhsv6%26psig%3DAOvVaw2QVoXjhKqFaxYTX76O39mJ%26ust%3D1548957175850084&psig=AOvVaw2QVoXjhKqFaxYTX76O39mJ&ust=1548957175850084 <br/>
+https://www.youtube.com/watch?v=n9eyT_hOYxM <br/>
 
   **description of digging machine** 
 
- https://www.youtube.com/watch?v=sW7Hk89ceCg
+ https://www.youtube.com/watch?v=sW7Hk89ceCg <br/>
 
   **with the robot**
 
-  https://www.youtube.com/watch?v=BmTJ4sGeW9E
-
-  **final test of the machine **
-
-[1]. https://www.vocabulary.com/dictionary/excavation
-[2]. https://techterms.com/definition/bot
-[3]. https://www.nasa.gov/images/content/721688main_RASSOR-climbing.jpg  
-[4] https://technology.nasa.gov/patent/KSC-TOPS-7
-[5] https://spectrum.ieee.org/image/MjkyMjA1NQ.jpeg
-[6] https://spectrum.ieee.org/automaton/robotics/industrial-robots/eu-developing-robot-badgers-for-underground-excavation
-[7] http://4.bp.blogspot.com/-h8pAU2Y3MNk/TweuQYijlUI/AAAAAAAAADc/I8d5405k6KU/s1600/KOMATSU+650.jpg
-[9] https://www3.laurentian.ca/engineering/wp-content/uploads/2016/09/lunabot-600x400.jpg
-[10] https://www.robotshop.com/media/catalog/product/cache/thumbnail/9df78eab33525d08d6e5fb8d27136e95/l/e/lego-technic-bucket-wheel-excavator-power-functions.jpg
-[11] https://en.wikipedia.org/wiki/Bucket-wheel_excavator#Automation
-[12] https://www.robotshop.com/en/lego-technic---bucket-wheel-excavator-w--power-functions.html
-
-https://www.ecnmag.com/news/2017/06/photos-day-dual-armed-digging-robot-2
-
+  https://www.youtube.com/watch?v=BmTJ4sGeW9E <br/>
+https://www.ecnmag.com/news/2017/06/photos-day-dual-armed-digging-robot-2 <br/>
 https://youtu.be/8qvgaV9gvOk
