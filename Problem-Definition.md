@@ -13,9 +13,9 @@ Users: Scientists & researchers(Space Organisations).
 
 | **Sl no.** |         **Question**       |     **Answer**     | **Category**| 
 |------|-----|-----|-------|
-| 1 | What are the materials the bot has to collect?|  | Objective | 
-| 2 | What is the purpose of the excavation bot ?|it collects sand,gravel  | |
-| 3 ||what are the areas where you want to use the excavation bot  |  |
+| 1 | What are the materials the bot has to collect?| sand and gravel  | Objective | 
+| 2 | What is the purpose of the excavation bot ?|it collects sand,gravel  |objective |
+| 3 |what are the areas where you want to use the excavation bot |mining areas and by excavation team |objective |
 | 4 |  |  |  |
 | 5 | What is the maximum cost? | the bot should cost between 2000-25000 | constraint |
 | 6 | Are there any limitations of the bot in shape? | | Constraint |
