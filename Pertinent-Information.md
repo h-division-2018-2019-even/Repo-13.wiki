@@ -90,11 +90,14 @@ Bucket wheel excavators and bucket chain excavators take jobs that were previous
 |1|30 RPM DC motor|Converts DC current to mechanical energy|http://www.nex-robotics.com/products/motors-and-accessories/30-rpm-centre-shaft-economy-series-dc-motor.html|
 |2|Stepper motor|A brushless DC electric motor that divides a full rotation into a number of equal steps.|https://en.wikipedia.org/wiki/Stepper_motor|
 |3|Soldering gun|Soldering materials|https://en.wikipedia.org/wiki/Soldering_gun|
-|4|Jumper Cables|Simply wires that have connector pins at each end, allowing them to be used to connect two points to each other without soldering.|http://blog.sparkfuneducation.com/what-is-jumper-wire|
+|4|Jumper Cables/Wires|Simply wires that have connector pins at each end, allowing them to be used to connect two points to each other without soldering.|http://blog.sparkfuneducation.com/what-is-jumper-wire|
 |5|Bread Board|A solderless device for temporary prototype with electronics and test circuit designs|http://wiring.org.co/learning/tutorials/breadboard/|
 |6|Sensors|Are sophisticated devices that are frequently used to detect and respond to electrical or optical signals|https://www.engineersgarage.com/articles/sensors|
 |7|Conveyor belts| A conveyor belt is the carrying medium of a belt conveyor system|https://en.wikipedia.org/wiki/Conveyor_belt|
-|8|Wheels|For locomotion of bot|https://en.wikipedia.org/wiki/Wheel| 
+
+### Arduino Mega:
+https://store-cdn.arduino.cc/usa/catalog/product/cache/1/image/520x330/604a3538c15e081937dbfbd20aa60aad/a/0/a000067_featured_1_.jpg
+The Arduino Mega 2560 is a microcontroller board based on the ATmega2560. It has 54 digital input/output pins (of which 15 can be used as PWM outputs), 16 analog inputs, 4 UARTs (hardware serial ports), a 16 MHz crystal oscillator, a USB connection, a power jack, an ICSP header, and a reset button. It contains everything needed to support the microcontroller; simply connect it to a computer with a USB cable or power it with a AC-to-DC adapter or battery to get started. The Mega 2560 board is compatible with most shields designed for the Uno and the former boards Duemilanove or Diecimila. 
 
 ## Solution(s):
 The three important aspects of robotics, i.e. mechanical, electrical, and software, each pose a
@@ -102,7 +105,36 @@ unique challenge when designing a robot. Using these aspects we can design a rob
 **Aspects:**
 1. Mechanical:Here we use robotic arms which use mechanical parts.
 2. Electrical:Here we use electric components like battery,jumper cables or simply cables,etc.
-3. Software:Here we code using Arduino(Mega,Uno,etc.),Java runtime or any other coding platforms which support arduino code.
+3. Software:Here we code using Arduino(Mega,Uno,etc.),Java runtime or any other coding platforms which support arduino code.Link:https://store.arduino.cc/usa/arduino-mega-2560-rev3
+
+### Stepper Motor:
+https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Stepper_motor.jpg/330px-Stepper_motor.jpg
+A Stepper Motor or a step motor is a brushless, synchronous motor, which divides a full rotation into a number of steps. Unlike a brushless DC motor, which rotates continuously when a fixed DC voltage is applied to it, a step motor rotates in discrete step angles.
+Link:https://en.wikipedia.org/wiki/Stepper_motor
+
+### Soldering Gun:
+https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/SolderGun.jpg/330px-SolderGun.jpg
+A soldering gun is an approximately pistol-shaped, electrically powered tool for soldering metals using tin-based solder to achieve a strong mechanical bond with good electrical contact.
+Link:https://en.wikipedia.org/wiki/Soldering_gun
+
+### Jumper cables/wires:
+https://blog.sparkfuneducation.com/hs-fs/hubfs/EDU/BLOG%20Images/Jan%202018/A_few_Jumper_Wires.jpg?width=960&name=A_few_Jumper_Wires.jpg
+Jumper wires are simply wires that have connector pins at each end, allowing them to be used to connect two points to each other without soldering. Jumper wires are typically used with breadboards and other prototyping tools in order to make it easy to change a circuit as needed.
+Link:http://blog.sparkfuneducation.com/what-is-jumper-wire
+
+### Bread Board:
+https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/400_points_breadboard.jpg/300px-400_points_breadboard.jpg
+A breadboard is a construction base for prototyping of electronics. Originally it was literally a bread board, a polished piece of wood used for slicing bread[citation needed]. [1] In the 1970s the solderless breadboard (a.k.a. plugboard, a terminal array board) became available and nowadays the term "breadboard" is commonly used to refer to these.
+Link:https://en.wikipedia.org/wiki/Breadboard
+
+### Sensors:
+https://upload.wikimedia.org/wikipedia/commons/2/27/Light_sensor.png
+A sensor is a device, module, or subsystem whose purpose is to detect events or changes in its environment and send the information to other electronics, frequently a computer processor. A sensor is always used with other electronics.
+Link:https://en.wikipedia.org/wiki/Sensor
+
+### Conveyor belt:
+https://upload.wikimedia.org/wikipedia/commons/2/2a/Power_transmission_belt.gif
+A conveyor belt is the carrying medium of a belt conveyor system (often shortened to belt conveyor).
 
 **## References:**
 
