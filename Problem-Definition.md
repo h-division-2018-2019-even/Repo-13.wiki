@@ -16,11 +16,11 @@ Users: Scientists & researchers(Space Organisations).
 | 1 | What are the materials the bot has to collect?| Soil sample and gravel.  | Objective | 
 | 2 | What is the purpose of the excavation bot ?|To collect and store sand,gravel,mud.  |Objective |
 | 3 |what are the areas where you want to use the excavation bot |Mining areas and by excavation team. |Objective |
-| 4 |Maximum cost of the bot?  | The cost must not exceed 4000 INR. | Constraint |
+| 4 |Maximum cost of the bot?  | The cost must not exceed 4000. | Constraint |
 | 5 |Any age requirement for the usage of the bot?  |Yes,above age 16+.|  |
-| 6 | How deep should be the hole when it starts to dig? | Minimum 18cm.| Constraint |
+| 6 | How deep should be the hole when it starts to dig? | Minimum 8cm.| Constraint |
 | 7 |Please specify dimensions for the bot.  |(40cmx40cm)|Constraint |
-| 8 | what is the maximum weight of the bot? |The bot should not exceed 5 kg.|Constraint|
+| 8 | what is the maximum weight of the bot? |The bot should not exceed 2 kg.|Constraint|
 | 9 | What is the mode of operation? |only rc(remote controlled).|Function|
 | 10 | In which areas you want the robot to work ?|Loamy soil and wet sand. |Function|
 | 11 | Do you want the bot to alert the user once the task is complete? |Yes|Function|
@@ -55,18 +55,18 @@ Users: Scientists & researchers(Space Organisations).
 
 <br/>
 
-|Objectives|Affordable|Maintenance||Stable|Total|
+|Objectives|Affordable|Maintenance|Smart|Stable|Total|
 |---|:---:|:---:|:---:|:---:|:---:|
 |Affordable|*|1|1|0|2|
 |Maintenance|1|*|1|0|2|
-||0|0|*|0|0|
+|Smart|0|0|*|0|0|
 |Stable|1|1|1|*|3|
 
 &nbsp;&nbsp;&nbsp;&nbsp;    **Ranking of objectives is as follows:**  <br/>
 1. Stability <br/>
 2. Affordable <br/>
 3. Maintenance <br/>
-4. <br/>
+4. Smart<br/>
 
 <br/>
 
@@ -79,9 +79,11 @@ Users: Scientists & researchers(Space Organisations).
 ## **1.2 List of Constraints :**
 
 1. The cost of the machine should be within Rs.2000(INR) <br/>
-2.  <br/>
+2. The bot should alert the user once the process/taks is completed. <br/>
 3. The bot must be able to collect sample of 10 grams. <br/>
-<br/>
+4. The bot should at least dig upto 8cm. <br/>
+5. The bot should sort sand,gravel,mud,etc. accordingly.
+6. The weight of the bot should not exceed 2kgs.
 
 **Problem Definition Version 1.2**
 
@@ -89,10 +91,11 @@ Users: Scientists & researchers(Space Organisations).
 
 ## **1.3 List of Functions :**
 
-1. The bot is operated by remote control.   <br/>
-2. The bot can store about  10 grams of sample(s).   <br/>
-3.    <br/>
-4. The bot can work in all terrains.    <br/>
+1. The bot is operated by remote control.<br/>
+2. The bot can store about 10 grams of sample(s).<br/>
+3. Accordingly storage of sample(s).<br/>
+4. The bot can alert the user once the process/task is completed.<br/>
+5. Equips Obstacle avo
 
 **Problem Definition Version 1.3**
 
