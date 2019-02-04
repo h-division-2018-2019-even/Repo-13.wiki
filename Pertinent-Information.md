@@ -31,7 +31,7 @@ During loading, the bucket drums excavate soil/regolith by scoops mounted on the
 The drilling mechanism will be a combination of rotary and impact drilling tech, along with “a novel . . . ultrasonic drill-tool” designed to “foster pulverization of the rock.” All that pulverized rock will be sucked up and flushed out the back of the robot to keep the tunnel clear. The robot will propel itself through bioinspired peristaltic motion, kind of like a worm. Or your intestines. The entire thing is modular, and the drive modules, joint modules, and tool modules can all be swapped out depending on what you’re trying to accomplish. Ground penetrating radar antenna arrays, electronic navigation sensors, and lasers help keep the robot on course via underground SLAM while avoiding underground obstacles like rocks, other pipes.
 Eventually the idea is to end up with a “robotic system, following a highly modular approach and architecture, while at the same time ensuring reliable and dependable operation in real-life underground environments in synergy with existing robust market technologies for trenchless applications.[6]
 
-### 3.Engineering Students Digging sand:
+### 3.Lunabot:
 
 The team designed and built a robot, called a “lunabot”, that can collect and move mud.the bot is run in wireless mode
 with the help of a laptop .The robot is so smartly programmed that i full fills the need of digging the sand.The bot functions with the help of a on board laptop system ...
@@ -72,7 +72,7 @@ Need:
 -Paint. I spray-painted the whole model in Caterpillar-colors.  I wanted my model to look as real as possible. Just go to a Caterpillar  dealer and ask for the spray-paint, they will provide you the paint.
 -A metal lathe is very handy.
 
-### 5.Bucket Wheel Excavator
+### 5.Bucket Wheel Excavator:
  bucket-wheel excavator (BWE) is a heavy equipment machine used in surface mining.
 The primary function of BWEs is to act as a continuous digging machine in large-scale open-pit mining operations, removing thousands of tons of overburden a day. What sets BWEs apart from other large-scale mining equipment, such as bucket chain excavators, is their use of a large wheel consisting of a continuous pattern of buckets used to scoop material as the wheel turns. They rank among the largest vehicles (land or sea) ever produced, and the largest of the bucket-wheel excavators (the 14,200 ton Bagger 293) still holds the Guinness World Record for the heaviest land-based vehicle ever constructed by man.
 
@@ -85,10 +85,15 @@ Bucket wheel excavators and bucket chain excavators take jobs that were previous
 
 |Sl.No|Components used|Mechanism|link|
 |:---:|---|---|---|
-|1|30 RPM DC motor|converts DC current to mechanical energy||
-|2|stepper motor|is a DC motor that works in many steps||
-|3|soldering gun|used to solder materials together|	|
-|4|
+|1|Arduino Mega|It is a micro_controller board|https://store.arduino.cc/usa/arduino-mega-2560-rev3|
+|1|30 RPM DC motor|Converts DC current to mechanical energy|http://www.nex-robotics.com/products/motors-and-accessories/30-rpm-centre-shaft-economy-series-dc-motor.html|
+|2|Stepper motor|A brushless DC electric motor that divides a full rotation into a number of equal steps.|https://en.wikipedia.org/wiki/Stepper_motor|
+|3|Soldering gun|Soldering materials|https://en.wikipedia.org/wiki/Soldering_gun|
+|4|Jumper Cables|Simply wires that have connector pins at each end, allowing them to be used to connect two points to each other without soldering.|http://blog.sparkfuneducation.com/what-is-jumper-wire|
+|5|Bread Board|A solderless device for temporary prototype with electronics and test circuit designs|http://wiring.org.co/learning/tutorials/breadboard/|
+|6|Sensors|Are sophisticated devices that are frequently used to detect and respond to electrical or optical signals|https://www.engineersgarage.com/articles/sensors|
+|7|Conveyor belts| A conveyor belt is the carrying medium of a belt conveyor system|https://en.wikipedia.org/wiki/Conveyor_belt|
+|8|Wheels|For locomotion of bot|https://en.wikipedia.org/wiki/Wheel| 
 
 ## Solution(s):
 The three important aspects of robotics, i.e. mechanical, electrical, and software, each pose a
@@ -97,17 +102,6 @@ unique challenge when designing a robot. Using these aspects we can design a rob
 1. Mechanical:Here we use robotic arms which use mechanical parts.
 2. Electrical:Here we use electric components like battery,jumper cables or simply cables,etc.
 3. Software:Here we code using Arduino(Mega,Uno,etc.),Java runtime or any other coding platforms which support arduino code.
-
-### TABLE 1: Information collected by various sources:
-
-Sl.no.     Components or parts used(Left Column)     Mechanism or working principle with links(Right Column)  
-                 Electrical                               Mechanical
-  1.            Arduino(Mega)            |                Mechanical arm(Link:)
-  2.           Jumper cables             |                Conveyor belts
-  3.             Battery                 |                Wheels
-  4.           Bread Board               |
-  5.            Sensors                  | 
-
 
 **## References:**
 
