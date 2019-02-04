@@ -72,8 +72,7 @@ Users: Scientists & researchers(ISRO).
 
  &nbsp;&nbsp;     **Problem Definition Version 1.1**
 
-&nbsp;&nbsp;&nbsp;&nbsp;  Design and build and  **Excavation-Bot**  for the users which is powerful,safe and quick.
- To design a bot that is stable while usage affordable to buy that is which to maintain having fiber like material used
+&nbsp;&nbsp;&nbsp;&nbsp;  Design and build and  **Excavation-Bot**  for the users  that is stable while usage affordable to buy that is which to maintain having fiber like material used
 
 <br/>
 
@@ -86,7 +85,7 @@ Users: Scientists & researchers(ISRO).
 
 **Problem Definition Version 1.2**
 
-&nbsp;&nbsp;&nbsp;&nbsp;  Design and build an  **Excavation-Bot**  , which is powerful,safe and quick. The cost of this bot should not exceed Rs.2500.To design a bot that is stable while usage affordable to buy which is easy to maintain having fiber like material used in cuboidal shape able to collect sample weigh 10 grams and cost must not exceed 2500. 
+&nbsp;&nbsp;&nbsp;&nbsp;  Design and build an  **Excavation-Bot**   that is stable while usage affordable to buy which is easy to maintain having fiber like material used in cuboidal shape able to collect sample weigh 10 grams and cost must not exceed 2500. 
 
 ## **1.3 List of Functions :**
 
@@ -97,5 +96,4 @@ Users: Scientists & researchers(ISRO).
 
 **Problem Definition Version 1.3**
 
-&nbsp;&nbsp;&nbsp;&nbsp;     Design and build an  **Excavation-Bot**  which is To design a bot that is stable while usage affordable to buy which is easy to maintain having fiber like material used in cuboidal shape able to collect sample weigh 10 grams The cost of this bot should not exceed Rs.2500(INR).
-.The bot must be able to perform the functions like able to function by remote controlled able to carry 500 grams of weight. The cost of this bot should not exceed Rs.2500(INR).
+&nbsp;&nbsp;&nbsp;&nbsp;     Design and build an  **Excavation-Bot**   that is stable while usage affordable to buy which is easy to maintain having fiber like material used in cuboidal shape able to collect sample weigh 10 grams The cost of this bot should not exceed Rs.2500(INR).The bot must be able to perform the functions like able to function by remote controlled able to carry 500 grams of weight. 
