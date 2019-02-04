@@ -44,7 +44,7 @@ Users: Scientists & researchers(Space Organisations).
 | **Sl.No** | **Objectives** |
 |:---:|---|
 |1||
-|2|Use of servo motors|
+|2||
 |3|The product/bot should  be accessible to mining companies ,excavation team| 
 |4|The bot must be quick and stable|
 
@@ -79,7 +79,7 @@ Users: Scientists & researchers(Space Organisations).
 ## **1.2 List of Constraints :**
 
 1. The cost of the machine should be within Rs.2000(INR) <br/>
-2. The bot should be of the  cuboidal shape <br/>
+2.  <br/>
 3. The bot must be able to collect sample of 10 grams. <br/>
 <br/>
 
@@ -91,7 +91,7 @@ Users: Scientists & researchers(Space Organisations).
 
 1. The bot is operated by remote control.   <br/>
 2. The bot can store about  500 grams of sample(s).   <br/>
-3. The bot works efficiently for 1 hr.   <br/>
+3. .   <br/>
 4. The bot can work in all terrains.    <br/>
 
 **Problem Definition Version 1.3**
