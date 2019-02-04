@@ -82,6 +82,11 @@ The primary function of BWEs is to act as a continuous digging machine in large-
 Automation of the BWEs requires integrating many sensors and electrical components such as GPS, data acquisition systems, and online monitoring capabilities. The goal of these systems is to take away some of the work from the operators in order to achieve higher mining speeds. Project managers and operators are now able to track crucial data regarding the BWEs and other machinery in the mining operations via the Internet. Sensors can detect how much material is being scooped onto the conveyor belt, and the automation system can then vary the speed on the conveyor belts in order to feed a continuous amount of material.
 Bucket wheel excavators and bucket chain excavators take jobs that were previously accomplished by rope shovels and draglines. They have been replaced in most applications by hydraulic excavators, but still remain in use for very large-scale operations, where they can be used for the transfer of loose materials or the excavation of soft to semi-hard overburden.[11]   <br/>
 **cost:-**  14728.26 Rupees[12]
+|Sl.No|Components used|Mechanism|link|
+|:---:|---|---|---|
+|1|30 RPM DC motor|converts DC current to mechanical energy|
+|2|stepper motor|is a DC motor that works in many steps|
+|3|soldering gun|used to solder materials together|	
 
 ## Solution(s):
 The three important aspects of robotics, i.e. mechanical, electrical, and software, each pose a
