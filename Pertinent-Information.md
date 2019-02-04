@@ -171,11 +171,11 @@ A conveyor belt is the carrying medium of a belt conveyor system (often shortene
 https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwiDjfjXiZbgAhXGqY8KHcduBwkQjRx6BAgBEAU&url=%2Furl%3Fsa%3Di%26source%3Dimages%26cd%3D%26ved%3D%26url%3Dhttps%253A%252F%252Fgiphy.com%252Fgifs%252Frobot-robotics-robotic-arm-v4sOCVX9Dhsv6%26psig%3DAOvVaw2QVoXjhKqFaxYTX76O39mJ%26ust%3D1548957175850084&psig=AOvVaw2QVoXjhKqFaxYTX76O39mJ&ust=1548957175850084 <br/>
 https://www.youtube.com/watch?v=n9eyT_hOYxM <br/>
 
-  **description of digging machine** 
+  **Description of digging machine:** 
 
  https://www.youtube.com/watch?v=sW7Hk89ceCg <br/>
 
-  **with the robot**
+  **Bot Videos:**
 
   https://www.youtube.com/watch?v=BmTJ4sGeW9E <br/>
 https://www.ecnmag.com/news/2017/06/photos-day-dual-armed-digging-robot-2 <br/>
