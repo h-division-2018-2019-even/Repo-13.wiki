@@ -43,8 +43,8 @@ Users: Scientists & researchers(Space Organisations).
 
 | **Sl.No** | **Objectives** |
 |:---:|---|
-|1||
-|2||
+|1|build a robot whose purpose is to collect sand and gravel|
+|2| should be able to work in excavation(digging) team and mining |
 |3|The product/bot should  be accessible to mining companies ,excavation team| 
 |4|The bot must be quick and stable|
 
