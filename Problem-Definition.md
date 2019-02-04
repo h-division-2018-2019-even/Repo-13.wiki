@@ -7,9 +7,9 @@
   3. Aditya Girigoudar
   4. Abhishek THM
   
-**Clients**: Madam Madhu Asundi
+**Client(s)**: Madam Madhu Asundi
 
-Users: Scientists & researchers(ISRO).
+Users: Scientists & researchers(Space Organisations).
 
 | **Sl no.** |         **Question**       |     **Answer**     | **Category**| 
 |------|-----|-----|-------|
