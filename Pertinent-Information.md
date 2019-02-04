@@ -11,6 +11,7 @@ In simple words,
 **Excavating robot** is a robot with three degrees of freedom in a planar form, can realize the autonomous motion, obstacle avoidance and other special tasks, but its trajectory planning is more complicated than non-redundant structure.
 
 ## Solution(s):
+![Solution](https://cdn.pixabay.com/photo/2016/07/16/11/22/board-1521348__340.jpg)
 The three important aspects of robotics, i.e. mechanical, electrical, and software, each pose a
 unique challenge when designing a robot. Using these aspects we can design a robot which can fulfill our needs.
 
