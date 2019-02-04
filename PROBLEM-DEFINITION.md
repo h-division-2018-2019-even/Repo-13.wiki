@@ -73,27 +73,29 @@ Users: Scientists & researchers(ISRO).
  &nbsp;&nbsp;     **Problem Definition Version 1.1**
 
 &nbsp;&nbsp;&nbsp;&nbsp;  Design and build and  **Excavation-Bot**  for the users which is powerful,safe and quick.
+ To design a bot that is stable while usage affordable to buy that is which to maintain having fiber like material used
 
 <br/>
 
 ## **1.2 List of Constraints :**
 
 1. The cost of the machine should be within Rs.2000(INR) <br/>
-2. The bot should be of the shape ---------------- <br/>
-3. The bot must be able to collect sample of --------------milligrams. <br/>
+2. The bot should be of the  cuboidal shape <br/>
+3. The bot must be able to collect sample of 10 grams. <br/>
 <br/>
 
 **Problem Definition Version 1.2**
 
-&nbsp;&nbsp;&nbsp;&nbsp;  Design and build an  **Excavation-Bot**  , which is powerful,safe and quick. The cost of this bot should not exceed Rs.2500.
+&nbsp;&nbsp;&nbsp;&nbsp;  Design and build an  **Excavation-Bot**  , which is powerful,safe and quick. The cost of this bot should not exceed Rs.2500.To design a bot that is stable while usage affordable to buy which is easy to maintain having fiber like material used in cuboidal shape able to collect sample weigh 10 grams and cost must not exceed 2500. 
 
 ## **1.3 List of Functions :**
 
-1. The bot is operated by -------.   <br/>
-2. The bot can store about --------milligrams of sample(s).   <br/>
-3. The bot works efficiently for --------.   <br/>
+1. The bot is operated by remote control.   <br/>
+2. The bot can store about  500 grams of sample(s).   <br/>
+3. The bot works efficiently for 1 hr.   <br/>
 4. The bot can work in    <br/>
 
 **Problem Definition Version 1.3**
 
-&nbsp;&nbsp;&nbsp;&nbsp;     Design and build an  **Excavation-Bot**  which is powerful,safe and quick. The cost of this bot should not exceed Rs.2500(INR). The bot should be able to run on any ground conditions and the bot should collect a minimum sample of 500 milligrams or more.The bot should also be able to identify the samples and place them acoordingly into the container.
+&nbsp;&nbsp;&nbsp;&nbsp;     Design and build an  **Excavation-Bot**  which is To design a bot that is stable while usage affordable to buy which is easy to maintain having fiber like material used in cuboidal shape able to collect sample weigh 10 grams The cost of this bot should not exceed Rs.2500(INR).
+.The bot must be able to perform the functions like able to function by remote controlled able to carry 500 grams of weight. The cost of this bot should not exceed Rs.2500(INR).
