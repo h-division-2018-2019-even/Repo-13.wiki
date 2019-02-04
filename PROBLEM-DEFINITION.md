@@ -18,8 +18,8 @@ Users: Scientists & researchers(ISRO).
 | 3 | Who will have the access/command to the product/bot?|  |  |
 | 4 | What are the basic features needed to use ? |  |  |
 | 5 | What is the maximum cost? | | |
-| 6 | Are there any limitations of the bot? | | Constraints |
-| 7 | Time limit for digging ?|||
+| 6 | Are there any limitations of the bot in shape? | | Constraints |
+| 7 | maximum Time limit for digging ?|||
 | 8 | Minimum speed of the bot?|||
 | 9 | What is the mode of operation? ||Function|
 | 10 | Speed of the bot in collecting the sample(s) ?|||
