@@ -40,7 +40,7 @@ During loading, the bucket drums excavate soil/regolith by scoops mounted on the
 
 The drilling mechanism will be a combination of rotary and impact drilling tech, along with “a novel . . . ultrasonic drill-tool” designed to “foster pulverization of the rock.” All that pulverized rock will be sucked up and flushed out the back of the robot to keep the tunnel clear. The robot will propel itself through bioinspired peristaltic motion, kind of like a worm. Or your intestines. The entire thing is modular, and the drive modules, joint modules, and tool modules can all be swapped out depending on what you’re trying to accomplish. Ground penetrating radar antenna arrays, electronic navigation sensors, and lasers help keep the robot on course via underground SLAM while avoiding underground obstacles like rocks, other pipes.
 Eventually the idea is to end up with a “robotic system, following a highly modular approach and architecture, while at the same time ensuring reliable and dependable operation in real-life underground environments in synergy with existing robust market technologies for trenchless applications.[6]
-Cost Estimation:It can cost $50-$200 per yard depending on local rates.
+### Cost Estimation:It can cost $50-$200 per yard depending on local rates.
 
 ### 3.Lunabot:
 
@@ -82,7 +82,7 @@ Need:
 -Paint. I spray-painted the whole model in Caterpillar-colors.  I wanted my model to look as real as possible. Just go to a Caterpillar  dealer and ask for the spray-paint, they will provide you the paint.
 -A metal lathe is very handy.
 https://giant.gfycat.com/InfatuatedHilariousIcelandichorse.webm.
-cost Estimation: Small projects cost as little as $500, while major projects cost as much as $8,000.
+### Cost Estimation: Small projects cost as little as $500, while major projects cost as much as $8,000.
 
 ### 5.Bucket Wheel Excavator:
 Bucket-Wheel Excavator(BWE) is a heavy equipment machine used in surface mining.
@@ -93,7 +93,7 @@ The primary function of BWEs is to act as a continuous digging machine in large-
 
 Automation of the BWEs requires integrating many sensors and electrical components such as GPS, data acquisition systems, and online monitoring capabilities. The goal of these systems is to take away some of the work from the operators in order to achieve higher mining speeds. Project managers and operators are now able to track crucial data regarding the BWEs and other machinery in the mining operations via the Internet. Sensors can detect how much material is being scooped onto the conveyor belt, and the automation system can then vary the speed on the conveyor belts in order to feed a continuous amount of material.
 Bucket wheel excavators and bucket chain excavators take jobs that were previously accomplished by rope shovels and draglines. They have been replaced in most applications by hydraulic excavators, but still remain in use for very large-scale operations, where they can be used for the transfer of loose materials or the excavation of soft to semi-hard overburden.[11]   <br/>
-**cost:-**  14728.26 Rupees[12]
+### Cost Estimation: 14728.26 Rupees[12]
 
 |Sl.No|Components used|Mechanism|link|
 |:---:|---|---|---|
