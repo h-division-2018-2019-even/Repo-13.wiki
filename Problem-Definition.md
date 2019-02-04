@@ -95,7 +95,7 @@ Users: Scientists & researchers(Space Organisations).
 2. The bot can store about 10 grams of sample(s).<br/>
 3. Accordingly storage of sample(s).<br/>
 4. The bot can alert the user once the process/task is completed.<br/>
-5. Equips Obstacle avo
+5. Equips Obstacle avoiding sensors.
 
 **Problem Definition Version 1.3**
 
