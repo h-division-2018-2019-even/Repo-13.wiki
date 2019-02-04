@@ -16,11 +16,11 @@ Users: Scientists & researchers(ISRO).
 | 1 | What are the materials the bot has to collect?|  | Objective | 
 | 2 | What are all the basic needs the bot should meet?|  | |
 | 3 | Who will have the access/command to the product/bot?|  |  |
-| 4 | What are the basic features needed to use ? |  |  |
+| 4 | What are the basic features of the  bot? |  |  |
 | 5 | What is the maximum cost? | | |
 | 6 | Are there any limitations of the bot in shape? | | Constraints |
 | 7 | maximum Time limit for digging ?|||
-| 8 | Minimum speed of the bot?|||
+| 8 |  speed of the bot?|||
 | 9 | What is the mode of operation? ||Function|
 | 10 | Speed of the bot in collecting the sample(s) ?|||
 | 11 | Material needed for locomotion?|||
