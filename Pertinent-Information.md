@@ -12,7 +12,7 @@ In simple words,
 
 ## Existing Solution(s): 
 ### 1.RASSOR Excavator:
-              The National Aeronautics and Space Administration (NASA) seeks partners interested in the commercial application of the Regolith Advanced Surface Systems Operations Robot (RASSOR) Excavator. NASAs Kennedy Space Center is soliciting licensees for this innovative technology. RASSOR is a teleoperated mobile robotic platform with a unique space regolith excavation capability. Its design incorporates net-zero reaction force, thus allowing it to load, haul, and dump space regolith under extremely low gravity conditions with high reliability. With space transportation costs hovering at approximately $4,000 per pound and tight launch vehicle shroud constraints, this compact, lightweight unit enables the launch of an efficient, rugged, versatile robotic excavator on precursor landing missions with minimum cost. RASSOR could also be scaled up and used for terrestrial mining operations in difficult-to-reach or dangerous locations.
+The National Aeronautics and Space Administration (NASA) seeks partners interested in the commercial application of the Regolith Advanced Surface Systems Operations Robot (RASSOR) Excavator. NASAs Kennedy Space Center is soliciting licensees for this innovative technology. RASSOR is a teleoperated mobile robotic platform with a unique space regolith excavation capability. Its design incorporates net-zero reaction force, thus allowing it to load, haul, and dump space regolith under extremely low gravity conditions with high reliability. With space transportation costs hovering at approximately $4,000 per pound and tight launch vehicle shroud constraints, this compact, lightweight unit enables the launch of an efficient, rugged, versatile robotic excavator on precursor landing missions with minimum cost. RASSOR could also be scaled up and used for terrestrial mining operations in difficult-to-reach or dangerous locations.
 **The Technology**
 egolith excavation is desired in future space missions for the purpose of In Situ Resource Utilization (ISRU) to make local commodities, such as propellants and breathing air, and to pursue construction operations. The excavation of regolith on another planetary body surface, such as the Moon, Mars, an asteroid, or a comet is extremely difficult because of the high bulk density of regolith at lower depths. Additionally, because of the low gravity in these space surface environments, the mass of the excavator vehicle does not provide enough reaction force to enable the excavation blade to penetrate the regolith if traditional terrestrial methods are used.
 ![](https://www.nasa.gov/images/content/721688main_RASSOR-climbing.jpg)
@@ -33,7 +33,7 @@ Eventually the idea is to end up with a “robotic system, following a highly mo
 
 ### 3.Lunabot:
 
-            The team designed and built a robot, called a “lunabot”, that can collect and move mud.the bot is run in wireless mode with the help of a laptop. The robot is so smartly programmed that i full fills the need of digging the sand.The bot functions with the help of a on board laptop system ...
+The team designed and built a robot, called a “lunabot”, that can collect and move mud.the bot is run in wireless mode with the help of a laptop. The robot is so smartly programmed that i full fills the need of digging the sand.The bot functions with the help of a on board laptop system ...
   
 ![](https://www3.laurentian.ca/engineering/wp-content/uploads/2016/09/lunabot-600x400.jpg)
    
@@ -52,7 +52,7 @@ Interior is made up of:
     
  
 ### 4.RC Excavator:
-           It is the common Excavator used in digging of land. RC Excavator is the proto type of **PC200 Excavator** 
+It is the common Excavator used in digging of land. RC Excavator is the proto type of **PC200 Excavator** 
 ![](http://4.bp.blogspot.com/-h8pAU2Y3MNk/TweuQYijlUI/AAAAAAAAADc/I8d5405k6KU/s1600/KOMATSU+650.jpg)
 _**RC Excavator[7]**_
 Need:
@@ -72,7 +72,7 @@ Need:
 https://giant.gfycat.com/InfatuatedHilariousIcelandichorse.webm
 
 ### 5.Bucket Wheel Excavator:
-             Bucket-Wheel Excavator(BWE) is a heavy equipment machine used in surface mining.
+Bucket-Wheel Excavator(BWE) is a heavy equipment machine used in surface mining.
 The primary function of BWEs is to act as a continuous digging machine in large-scale open-pit mining operations, removing thousands of tons of overburden a day. What sets BWEs apart from other large-scale mining equipment, such as bucket chain excavators, is their use of a large wheel consisting of a continuous pattern of buckets used to scoop material as the wheel turns. They rank among the largest vehicles (land or sea) ever produced, and the largest of the bucket-wheel excavators (the 14,200 ton Bagger 293) still holds the Guinness World Record for the heaviest land-based vehicle ever constructed by man.https://gfycat.com/misguidedflashyamericanwirehair.
 
 ![](https://www.robotshop.com/media/catalog/product/cache/thumbnail/9df78eab33525d08d6e5fb8d27136e95/l/e/lego-technic-bucket-wheel-excavator-power-functions.jpg)
