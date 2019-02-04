@@ -108,32 +108,38 @@ unique challenge when designing a robot. Using these aspects we can design a rob
 3. Software:Here we code using Arduino(Mega,Uno,etc.),Java runtime or any other coding platforms which support arduino code.Link:https://store.arduino.cc/usa/arduino-mega-2560-rev3
 
 ### Stepper Motor:
-https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Stepper_motor.jpg/330px-Stepper_motor.jpg
-A Stepper Motor or a step motor is a brushless, synchronous motor, which divides a full rotation into a number of steps. Unlike a brushless DC motor, which rotates continuously when a fixed DC voltage is applied to it, a step motor rotates in discrete step angles.
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Stepper_motor.jpg/330px-Stepper_motor.jpg)
+
+A Stepper Motor or a step motor is a brushless, synchronous motor, which divides a full rotation into a number of steps. Unlike a brushless DC motor, which rotates continuously when a fixed DC voltage is applied to it, a step motor rotates in discrete step angles.<br/>
 Link:https://en.wikipedia.org/wiki/Stepper_motor
 
 ### Soldering Gun:
-https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/SolderGun.jpg/330px-SolderGun.jpg
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/SolderGun.jpg/330px-SolderGun.jpg)
+
 A soldering gun is an approximately pistol-shaped, electrically powered tool for soldering metals using tin-based solder to achieve a strong mechanical bond with good electrical contact.
 Link:https://en.wikipedia.org/wiki/Soldering_gun
 
 ### Jumper cables/wires:
-https://blog.sparkfuneducation.com/hs-fs/hubfs/EDU/BLOG%20Images/Jan%202018/A_few_Jumper_Wires.jpg?width=960&name=A_few_Jumper_Wires.jpg
+![](https://blog.sparkfuneducation.com/hs-fs/hubfs/EDU/BLOG%20Images/Jan%202018/A_few_Jumper_Wires.jpg)
+
 Jumper wires are simply wires that have connector pins at each end, allowing them to be used to connect two points to each other without soldering. Jumper wires are typically used with breadboards and other prototyping tools in order to make it easy to change a circuit as needed.
 Link:http://blog.sparkfuneducation.com/what-is-jumper-wire
 
 ### Bread Board:
-https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/400_points_breadboard.jpg/300px-400_points_breadboard.jpg
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/400_points_breadboard.jpg/300px-400_points_breadboard.jpg)
+
 A breadboard is a construction base for prototyping of electronics. Originally it was literally a bread board, a polished piece of wood used for slicing bread[citation needed]. [1] In the 1970s the solderless breadboard (a.k.a. plugboard, a terminal array board) became available and nowadays the term "breadboard" is commonly used to refer to these.
 Link:https://en.wikipedia.org/wiki/Breadboard
 
 ### Sensors:
-https://upload.wikimedia.org/wikipedia/commons/2/27/Light_sensor.png
+![](https://5.imimg.com/data5/XP/RS/MY-9380557/sensors-250x250.jpg)
+
 A sensor is a device, module, or subsystem whose purpose is to detect events or changes in its environment and send the information to other electronics, frequently a computer processor. A sensor is always used with other electronics.
 Link:https://en.wikipedia.org/wiki/Sensor
 
 ### Conveyor belt:
-https://upload.wikimedia.org/wikipedia/commons/2/2a/Power_transmission_belt.gif
+![](https://upload.wikimedia.org/wikipedia/commons/2/2a/Power_transmission_belt.gif)
+
 A conveyor belt is the carrying medium of a belt conveyor system (often shortened to belt conveyor).
 
 **## References:**
