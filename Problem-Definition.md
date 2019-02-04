@@ -33,10 +33,10 @@ Users: Scientists & researchers(Space Organisations).
 
 |S.No| **Observation and from Lit.Survey** | **Requirement of the survey**| 
 |---|---|---|
-|1|Based on the cost of competing products in the market.|Cost is between 2000-2500|  
+|1|Based on the cost of competing products in the market.|price is between 2000-4000 INR|  
 |2|Based on the basic need our robot is able to meet.|Bot must be able to dig the sand and gravel| 
-|3|Based on the accessibility.|The bot must be accessible to mining companies,excavation team.| 
-|4|Based on storage |The bot should at least hold 10 grams of sample.| 
+|3|Based on the accessibility.|The bot must be accessible and should meet the requirements of mining companies,excavation team.| 
+|4|Based on storage |The bot should at least hold 50 grams of sample.| 
 |5|Based on portability.| the bot must be portable. |
 <br/> 
 <br/>
