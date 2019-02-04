@@ -19,8 +19,8 @@ Users: Scientists & researchers(Space Organisations).
 | 4 | What is the output voltage of battery? |  |  |
 | 5 | What is the maximum cost? | | |
 | 6 | Are there any limitations of the bot in shape? | | Constraints |
-| 7 | maximum Time limit for digging ?|||
-| 8 |  speed of the bot?|||
+| 7 | Maximum Time limit for digging ?|||
+| 8 | Speed of the bot?|||
 | 9 | What is the mode of operation? ||Function|
 | 10 | Speed of the bot in collecting the sample(s) ?|||
 | 11 | Material needed for locomotion?|||
