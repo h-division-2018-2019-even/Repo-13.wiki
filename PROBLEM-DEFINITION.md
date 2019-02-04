@@ -72,7 +72,7 @@ Users: Scientists & researchers(ISRO).
 
  &nbsp;&nbsp;     **Problem Definition Version 1.1**
 
-&nbsp;&nbsp;&nbsp;&nbsp;  Design and build and  **Excavation-Bot**  for the users  that is stable while usage affordable to buy that is which to maintain having fiber like material used
+&nbsp;&nbsp;&nbsp;&nbsp;  Design and build and  **Excavation-Bot**  for the users  that is stable while usage affordable to buy and is easy to  maintain having fiber like material used
 
 <br/>
 
