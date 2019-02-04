@@ -10,6 +10,16 @@ __**Autonomous Excavation Bot**__ has a trend nowadays as it is directly linked 
 In simple words,
 **Excavating robot** is a robot with three degrees of freedom in a planar form, can realize the autonomous motion, obstacle avoidance and other special tasks, but its trajectory planning is more complicated than non-redundant structure.
 
+## Solution(s):
+The three important aspects of robotics, i.e. mechanical, electrical, and software, each pose a
+unique challenge when designing a robot. Using these aspects we can design a robot which can fulfill our needs.
+
+**Aspects:**
+1. Mechanical:Here we use robotic arms which use mechanical parts.
+2. Electrical:Here we use electric components like battery,jumper cables or simply cables,etc.
+3. Software:Here we code using Arduino(Mega,Uno,etc.),Java runtime or any other coding platforms which support arduino code.
+Link:https://store.arduino.cc/usa/arduino-mega-2560-rev3
+
 ## Existing Solution(s): 
 ### 1.RASSOR Excavator:
 The National Aeronautics and Space Administration (NASA) seeks partners interested in the commercial application of the Regolith Advanced Surface Systems Operations Robot (RASSOR) Excavator. NASAs Kennedy Space Center is soliciting licensees for this innovative technology. RASSOR is a teleoperated mobile robotic platform with a unique space regolith excavation capability. Its design incorporates net-zero reaction force, thus allowing it to load, haul, and dump space regolith under extremely low gravity conditions with high reliability. With space transportation costs hovering at approximately $4,000 per pound and tight launch vehicle shroud constraints, this compact, lightweight unit enables the launch of an efficient, rugged, versatile robotic excavator on precursor landing missions with minimum cost. RASSOR could also be scaled up and used for terrestrial mining operations in difficult-to-reach or dangerous locations.
@@ -98,17 +108,9 @@ Bucket wheel excavators and bucket chain excavators take jobs that were previous
 
 ### Arduino Mega:
 ![Arduino Mega](https://store-cdn.arduino.cc/usa/catalog/product/cache/1/image/520x330/604a3538c15e081937dbfbd20aa60aad/a/0/a000067_featured_1_.jpg)
+
 The Arduino Mega 2560 is a microcontroller board based on the ATmega2560. It has 54 digital input/output pins (of which 15 can be used as PWM outputs), 16 analog inputs, 4 UARTs (hardware serial ports), a 16 MHz crystal oscillator, a USB connection, a power jack, an ICSP header, and a reset button. It contains everything needed to support the microcontroller; simply connect it to a computer with a USB cable or power it with a AC-to-DC adapter or battery to get started. The Mega 2560 board is compatible with most shields designed for the Uno and the former boards Duemilanove or Diecimila. 
 
-## Solution(s):
-The three important aspects of robotics, i.e. mechanical, electrical, and software, each pose a
-unique challenge when designing a robot. Using these aspects we can design a robot which can fulfill our needs.
-
-**Aspects:**
-1. Mechanical:Here we use robotic arms which use mechanical parts.
-2. Electrical:Here we use electric components like battery,jumper cables or simply cables,etc.
-3. Software:Here we code using Arduino(Mega,Uno,etc.),Java runtime or any other coding platforms which support arduino code.
-Link:https://store.arduino.cc/usa/arduino-mega-2560-rev3
 
 ### Stepper Motor:
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Stepper_motor.jpg/330px-Stepper_motor.jpg)
