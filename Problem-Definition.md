@@ -86,7 +86,7 @@ the system is healthy) <br/>
 
 1. The cost of the machine should be within Rs.4000(INR) <br/>
 2. The bot should have a long lasting battery <br/>
-3. The bot must be able to collect sample of 100 grams. <br/>
+3. The bot must be able to collect sample of 10 grams. <br/>
 4. The bot should at least dig upto 8cm. <br/>
 5. The bot should sort sand,gravel,mud,etc. accordingly.
 6. The weight of the bot should not exceed 2kgs.
@@ -94,7 +94,7 @@ the system is healthy) <br/>
 
 **Problem Definition Version 1.2**
 
-&nbsp;&nbsp;&nbsp;&nbsp;  Design and build an  **Excavation-Bot**   that is stable while usage affordable to buy which is easy to maintain having fiber like material used in cuboidal shape able to collect sample weigh 10 grams and cost must not exceed 4000 INR. 
+&nbsp;&nbsp;&nbsp;&nbsp;  Design and build and  **Excavation-Bot**  for the users  that is safe while usage affordable to buy and is easy to  maintain having and indicates if any error (smart)in cuboidal shape able to collect sample weigh 10 grams and cost must not exceed 4000 INR. 
 
 ## **1.3 List of Functions :**
 
@@ -108,4 +108,5 @@ the system is healthy) <br/>
 
 **Problem Definition Version 1.3**
 
-&nbsp;&nbsp;&nbsp;&nbsp;     Design and build an  **Excavation-Bot**   that is stable while usage affordable to buy which is easy to maintain having fiber like material used in cuboidal shape able to collect sample weigh 10 grams The cost of this bot should not exceed Rs.4400(INR).The bot must be able to perform the functions like able to function by remote controlled able to carry 100 grams of weight. 
+&nbsp;&nbsp;&nbsp;&nbsp;       Design and build and  **Excavation-Bot**  for the users  that is safe while usage affordable to buy and is easy to  maintain having and indicates if any error (smart)in cuboidal shape able to collect sample weigh 10 grams and cost must not exceed 4000 INR. 
+.The bot must be able to perform the functions like able to function by remote controlled able to carry 100 grams of weight. 
