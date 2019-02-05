@@ -28,6 +28,8 @@ Users: Scientists & researchers(Space Organisations),mining companies,excavation
 | 12 | Do you want the bot to alert the user once the task is complete? |Yes|Function|
 | 14 | what is  storage capacity of the bot ?| 100 gms | constraint|
 | 15 | what should be the mode of interaction with the operator ? | user interface | function |
+| 16 | Do you want the robot to be rugged?| Yes | Objective |
+| 17 | How many 
  
 <br/>
 
