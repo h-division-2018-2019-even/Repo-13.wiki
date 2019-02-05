@@ -71,13 +71,14 @@ Users: Scientists & researchers(Space Organisations),mining companies,excavation
 1. Safe  <br/>
 2. Affordable <br/>
 3. Maintenance <br/>
-4. Smart<br/>
+4. Smart(checks whether the 
+the system is healthy) <br/>
 
 <br/>
 
  &nbsp;&nbsp;     **Problem Definition Version 1.1**
 
-&nbsp;&nbsp;&nbsp;&nbsp;  Design and build and  **Excavation-Bot**  for the users  that is stable while usage affordable to buy and is easy to  maintain having fiber like material used
+&nbsp;&nbsp;&nbsp;&nbsp;  Design and build and  **Excavation-Bot**  for the users  that is safe while usage affordable to buy and is easy to  maintain having and indicates if any error (smart).
 
 <br/>
 
