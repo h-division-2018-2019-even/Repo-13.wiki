@@ -21,11 +21,11 @@ Users: Scientists & researchers(Space Organisations),mining companies,excavation
 | 6 | How deep should be the hole when it starts to dig? | Minimum 8cm.| Constraint |
 | 7 |Please specify dimensions for the bot.  |(40cmx40cmx20cm)|Constraint |
 | 8 | what is the maximum weight of the bot? |The bot should not exceed 2 kg.|Constraint|
-| 9 | What is the mode of operation? |only rc(remote controlled).|Function|
-| 10 | In which terrain you want the robot to work ?|Loamy soil and wet sand. |constraint|
-| 11 | Do you want the bot to alert the user once the task is complete? |Yes|Function|
-| 12 | For how long the bot should work efficently ? | for approximately 3 hours | constaint|
-| 13 | what is the range of the wireless controller ? | approximately five sq.feet |constraint |
+| 9 | In which terrain you want the robot to work ?|Loamy soil and wet sand. |constraint|
+| 10 | For how long the bot should work efficently ? | for approximately 3 hours | constaint| 
+| 11 | what is the range of the wireless controller ? | approximately five sq.feet |constraint |
+|11| What is the mode of operation? |only rc(remote controlled).|Function|
+| 12 | Do you want the bot to alert the user once the task is complete? |Yes|Function|
 | 14 | what is  storage capacity of the bot ?| 100 gms | constraint|
 | 15 | what should be the mode of interaction with the operator ? | user interface | function |
  
