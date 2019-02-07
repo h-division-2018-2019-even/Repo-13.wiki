@@ -47,13 +47,11 @@ Users: Scientists & researchers(Space Organisations),mining companies,excavation
 
 | **Sl.No** | **Objectives** |
 |:---:|---|
-|1|Build a bot which should collects gravel and sand.|
-|2|The bot should be affordable.|
-|3|The product/bot should  be able to meet the requirements of the  mining companies ,excavation team| 
-|4|The bot must provide interactive user interface.|
-|5|The mode of operation of the bot should be wireless.|
-|6|Rugged.
-|7|The bot is operated by remote control.<br/>
+|1|The bot should be affordable.| 
+|2|The bot must provide interactive user interface.|
+|3|The mode of operation of the bot should be wireless.|
+|4|Rugged.
+|5|The bot is operated by remote control.<br/>
 
 <br/>
 <br/>
@@ -91,6 +89,7 @@ Users: Scientists & researchers(Space Organisations),mining companies,excavation
 4. The bot should at least dig upto 2cm. <br/>
 5. The bot should sort sand,gravel,mud,etc. accordingly.
 6. The weight of the bot should not exceed 2.5kgs.
+7. The container in the bot has a storage capacity of 10 grams.<br/> 
 
 **Problem Definition Version 1.2**
 
@@ -99,9 +98,10 @@ Users: Scientists & researchers(Space Organisations),mining companies,excavation
 ## **1.3 List of Functions :**
 
 1. The bot should collect the sample from the ground.
-2. The container in the bot has a storage capacity of 10 grams.<br/> 
-3. Overcomes obstacles.
-4. Indication of load.
+2. Indication of load.
+3. Loading and dumping
+4. Digging soil.
+5. Trenching
 
 **Problem Definition Version 1.3**
 
