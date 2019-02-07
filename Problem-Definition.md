@@ -105,4 +105,4 @@ Users: Scientists & researchers(Space Organisations),mining companies,excavation
 
 **Problem Definition Version 1.3**
 
-&nbsp;&nbsp;&nbsp;&nbsp;       Design and build and  **Excavation-Bot**  which is Aesthetically pleasing, is user friendly which equips interactive interface, the bot is controlled though remote. The bot has a container which has a storage capacity of 10 grams.The bot should not exceed 2.5 kgs and should work for a minimum of 2 hours. The bot is rugged which reduces the maintenance to some extent, and cost should not exceed 4000 INR which helps in affordability. 
+&nbsp;&nbsp;&nbsp;&nbsp;       Design and build and  **Excavation-Bot**  which is Aesthetically pleasing, is user friendly which equips interactive interface, the bot is controlled though remote. The bot has a container which has a storage capacity of 10 grams.The bot should not exceed 2.5 kgs and should work for a minimum of 2 hours. The bot is rugged which reduces the maintenance to some extent, and cost should not exceed 4000 INR which helps in affordability our bot  shows the indication of the load ,digs the soil , can load and dump. 
