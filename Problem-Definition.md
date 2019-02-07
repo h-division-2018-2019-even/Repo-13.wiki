@@ -33,12 +33,11 @@ Users: Scientists & researchers(Space Organisations),mining companies,excavation
 <br/>
 
 |S.No| **Observation and from Lit.Survey** | **Requirement of the survey**| 
-|---|---|---|
-|1|Based on the cost of competing products in the market.|Price is between 2000-4000 INR.|  
-|2|Based on the basic need our bot is able to meet.|Bot must be able to collect sample.| 
-|3|Based on the accessibility.|The bot must be accessible and should meet the requirements of mining companies,excavation team.| 
-|4|Based on storage |The bot should at least hold 50 grams of sample.| 
-|5|Based on user interface.| The bot must provide interactive interface. |
+|---|---|---|  
+|1|Based on the basic need our bot is able to meet.|Bot must be able to collect sample.| 
+|2|Based on the accessibility.|The bot must be accessible and should meet the requirements of mining companies,excavation team.| 
+|3|Based on storage |The bot should at least hold 50 grams of sample.| 
+|4|Based on user interface.| The bot must provide interactive interface. |
 <br/> 
 <br/>
 
@@ -53,6 +52,8 @@ Users: Scientists & researchers(Space Organisations),mining companies,excavation
 |3|The product/bot should  be able to meet the requirements of the  mining companies ,excavation team| 
 |4|The bot must provide interactive user interface.|
 |5|The mode of operation of the bot should be wireless.|
+|6|Rugged.
+|7|The bot is operated by remote control.<br/>
 
 <br/>
 <br/>
@@ -61,9 +62,9 @@ Users: Scientists & researchers(Space Organisations),mining companies,excavation
 
 <br/>
 
-|Objectives|Design|User friendly|Rugged|Affordable|Total|
+|Objectives|Aesthetically Pleasing|User friendly|Rugged|Affordable|Total|
 |---|:---:|:---:|:---:|:---:|:---:|
-|Design|*|0|0|0|0|
+|Aesthetically Pleasing|*|0|0|0|0|
 |User friendly|1|*|0|1|2|
 |Rugged|1|0|*|0|1|
 |Affordable|1|1|1|*|3|
@@ -78,7 +79,7 @@ Users: Scientists & researchers(Space Organisations),mining companies,excavation
 
  &nbsp;&nbsp;     **Problem Definition Version 1.1**
 
-&nbsp;&nbsp;&nbsp;&nbsp;  Design and build and  **Excavation-Bot**  which is unique in its design, user friendly, rugged and affordable.
+&nbsp;&nbsp;&nbsp;&nbsp;  Design and build and  **Excavation-Bot**  which is Aesthetically pleasing, user friendly, rugged and affordable.
 
 <br/>
 
@@ -93,16 +94,15 @@ Users: Scientists & researchers(Space Organisations),mining companies,excavation
 
 **Problem Definition Version 1.2**
 
-&nbsp;&nbsp;&nbsp;&nbsp;  Design and build and  **Excavation-Bot**  which is unique in its design to overcome obstacles, which is user friendly(which provides interactive interface to the user) and which is affordable to buy and is rugged which reduces the maintenance to some extent. 
+&nbsp;&nbsp;&nbsp;&nbsp;  Design and build and  **Excavation-Bot** which is Aesthetically pleasing, which is user friendly(which provides interactive interface to the user) and which is affordable to buy and is rugged which reduces the maintenance to some extent. 
 
 ## **1.3 List of Functions :**
 
-1. The bot is operated by remote control.<br/>
-2. The bot should collect the sample from the ground.
-3. The container in the bot has a storage capacity of 10 grams.<br/> 
-4. Overcomes obstacles.
-5. The bot has be interactive interface.
+1. The bot should collect the sample from the ground.
+2. The container in the bot has a storage capacity of 10 grams.<br/> 
+3. Overcomes obstacles.
+4. Indication of load.
 
 **Problem Definition Version 1.3**
 
-&nbsp;&nbsp;&nbsp;&nbsp;       Design and build and  **Excavation-Bot**  which is having a unique design to overcome the obstacles, is user friendly which equips interactive interface, the bot is controlled though remote. The bot has a container which has a storage capacity of 10 grams.The bot should not exceed 2.5 kgs and should work for a minimum of 2 hours. The bot is rugged which reduces the maintenance to some extent, and cost should not exceed 4000 INR which helps in affordability. 
+&nbsp;&nbsp;&nbsp;&nbsp;       Design and build and  **Excavation-Bot**  which is Aesthetically pleasing, is user friendly which equips interactive interface, the bot is controlled though remote. The bot has a container which has a storage capacity of 10 grams.The bot should not exceed 2.5 kgs and should work for a minimum of 2 hours. The bot is rugged which reduces the maintenance to some extent, and cost should not exceed 4000 INR which helps in affordability. 
