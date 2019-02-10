@@ -4,14 +4,15 @@
 ![Black Box](http://www.triz-journal.com/wp-content/uploads/2005/04/f42.jpg)
 
 
-**2. List of main functions of a system:**
-1. dig sand and gravel.
-2. the bot is user interface.
+**2. List of main functions:**
+1.Collect sand/gravel.
+2.
 3. 
 
-User Interaction- System Behavior table
+### User-to-Bot Interaction:
+### System Behavior table:
 
-**morphological chart**
+**Morphological Chart:**
 
 1. 
 ![wheels](http://www.artbiz.com/fam_bot_files/image005.jpg)
@@ -21,7 +22,7 @@ User Interaction- System Behavior table
 4.
 ![](https://qph.fs.quoracdn.net/main-qimg-722b39298bb0354512b465d8d27d6046-c)
 
-**digging parts**
+**Parts essential for digging:**
 1.
 ![](https://cdn.forconstructionpros.com/files/base/acbm/fcp/image/2018/02/16x9/960w/Bobcat_R_Series_E85__1.5a7ca0a6a9de6.jpg)
 2.
