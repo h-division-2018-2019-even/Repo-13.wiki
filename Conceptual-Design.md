@@ -25,8 +25,10 @@
 ### System Behavior table:
 
 **Morphological Chart:**
-
-
+||means1|means2|means3|
+|---|---|--|---|
+|locomotion||||
+|digging||||
 1. 
 ![wheels](http://www.artbiz.com/fam_bot_files/image005.jpg)
 2.![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1KCaw3sQh8N2RFmQvQtE3HUYYQt2-89ot35t9X7f0IZa4PA3m)
