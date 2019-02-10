@@ -1,3 +1,4 @@
+![BLACK BOX ](C:\Users\USCitizen\Pictures)
 **1. Black box representation:**
 
 
