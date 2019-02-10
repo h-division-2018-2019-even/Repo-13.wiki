@@ -1,7 +1,7 @@
-
 ![BLACK BOX]
-![Black Box](http://www.triz-journal.com/wp-content/uploads/2005/04/f42.jpg)
+
 **1. Black box representation:**
+![Black Box](http://www.triz-journal.com/wp-content/uploads/2005/04/f42.jpg)
 
 
 **2. List of main functions of a system:**
