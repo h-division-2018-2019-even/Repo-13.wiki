@@ -9,7 +9,7 @@
 
 **2. List of main functions:**
 1.Collect sand/gravel.
-2.
+2. 
 3. 
 
 ### User-to-Bot Interaction:
