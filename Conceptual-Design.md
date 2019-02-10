@@ -15,6 +15,16 @@
 
 |user interaction | system behavior  |
 |-------|------|  
+|press on button| system activates|
+|-------|-----|
+|commands to move |moves as per the user requirements |
+|-------|-------|
+|commands to dig the soil|digs the soil |
+|-------|-------|
+|commands to store the samples|stores the samples|
+|--------|------|
+|commands to return|bot comes back as per the instructions|
+
 ### User-to-Bot Interaction:
 ### System Behavior table:
 
