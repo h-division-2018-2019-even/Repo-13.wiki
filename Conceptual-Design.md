@@ -1,6 +1,6 @@
-![BLACK BOX]
+# BLACK BOX:
 
-**1. Black box representation:**
+**1.Black box representation:**
 ![Black Box](http://www.triz-journal.com/wp-content/uploads/2005/04/f42.jpg)
 
 
