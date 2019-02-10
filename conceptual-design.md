@@ -1,4 +1,4 @@
-![BLACK BOX ](C:\Users\USCitizen\Pictures)
+![BLACK BOX ](C:\Users\USCitizen\Pictures\annotation.png)
 **1. Black box representation:**
 
 
