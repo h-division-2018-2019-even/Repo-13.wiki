@@ -28,5 +28,5 @@
 
 | Functions | Means 1 | Means 2 | Means 3 |
 |-----------|---------|---------|---------|
-|           |     (![wheels](http://www.artbiz.com/fam_bot_files/image005.jpg))    | ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1KCaw3sQh8N2RFmQvQtE3HUYYQt2-89ot35t9X7f0IZa4PA3m)         |  ![](https://c8.alamy.com/comp/D4TC02/the-teodor-heavy-duty-bomb-disposal-robot-D4TC02.jpg)      |
+|           |     ![wheels](http://www.artbiz.com/fam_bot_files/image005.jpg)    | ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1KCaw3sQh8N2RFmQvQtE3HUYYQt2-89ot35t9X7f0IZa4PA3m)         |  ![](https://c8.alamy.com/comp/D4TC02/the-teodor-heavy-duty-bomb-disposal-robot-D4TC02.jpg)      |
  
