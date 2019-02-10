@@ -21,4 +21,4 @@ User Interaction- System Behavior table
 
 **digging parts**
 1.
-![]((https://cdn.forconstructionpros.com/files/base/acbm/fcp/image/2018/02/16x9/960w/Bobcat_R_Series_E85__1.5a7ca0a6a9de6.jpg))
+![](https://cdn.forconstructionpros.com/files/base/acbm/fcp/image/2018/02/16x9/960w/Bobcat_R_Series_E85__1.5a7ca0a6a9de6.jpg)
