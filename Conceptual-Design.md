@@ -29,5 +29,5 @@
 | Functions | Means 1 | Means 2 | Means 3 |
 |-----------|---------|---------|---------|
 |    locomotion       |     ![wheels](http://www.artbiz.com/fam_bot_files/image005.jpg)    | ![](https://i.ytimg.com/vi/mAMSd8paMsU/maxresdefault.jpg)         |  ![](https://c8.alamy.com/comp/D4TC02/the-teodor-heavy-duty-bomb-disposal-robot-D4TC02.jpg)      |
-|   digging    | ![](https://qph.fs.quoracdn.net/main-qimg-722b39298bb0354512b465d8d27d6046-c)        |         |         | 
+|   digging    | ![](https://cdn.forconstructionpros.com/files/base/acbm/fcp/image/2018/02/16x9/960w/Bobcat_R_Series_E85__1.5a7ca0a6a9de6.jpg)        |   ![](https://target.scene7.com/is/image/Target/GUEST_30955562-f048-448a-8924-a7869e6dbe46?wid=488&hei=488&fmt=pjpeg)      |    ![](https://i.ytimg.com/vi/mAMSd8paMsU/maxresdefault.jpg)     | 
  
