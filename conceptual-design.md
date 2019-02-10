@@ -1,4 +1,4 @@
-![](https://cdn.forconstructionpros.com/files/base/acbm/fcp/image/2018/02/16x9/960w/Bobcat_R_Series_E85__1.5a7ca0a6a9de6.jpg)
+
 ![BLACK BOX](blob:https://web.whatsapp.com/9cb02fd6-2067-4833-aa9f-ad2eb3f1aa7f.png)
 **1. Black box representation:**
 
@@ -17,7 +17,8 @@ User Interaction- System Behavior table
 2.![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1KCaw3sQh8N2RFmQvQtE3HUYYQt2-89ot35t9X7f0IZa4PA3m)
 3![](https://c8.alamy.com/comp/D4TC02/the-teodor-heavy-duty-bomb-disposal-robot-D4TC02.jpg).
 4.
-
+![](https://qph.fs.quoracdn.net/main-qimg-722b39298bb0354512b465d8d27d6046-c)
 
 **digging parts**
-![](https://qph.fs.quoracdn.net/main-qimg-722b39298bb0354512b465d8d27d6046-c)
+1.
+![]((https://cdn.forconstructionpros.com/files/base/acbm/fcp/image/2018/02/16x9/960w/Bobcat_R_Series_E85__1.5a7ca0a6a9de6.jpg))
