@@ -18,3 +18,6 @@ User Interaction- System Behavior table
 3![](https://c8.alamy.com/comp/D4TC02/the-teodor-heavy-duty-bomb-disposal-robot-D4TC02.jpg).
 4.
 ![](https://qph.fs.quoracdn.net/main-qimg-722b39298bb0354512b465d8d27d6046-c)
+
+
+**digging parts**
