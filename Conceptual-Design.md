@@ -13,7 +13,7 @@
 3. 
 ###system interaction - system behavior
 
-| asdfg | fghg |
+|user interaction | system behavior  |
 |-------|------|  
 ### User-to-Bot Interaction:
 ### System Behavior table:
