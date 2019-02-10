@@ -1,5 +1,5 @@
 
-![BLACK BOX](blob:https://web.whatsapp.com/9cb02fd6-2067-4833-aa9f-ad2eb3f1aa7f)
+![BLACK BOX](blob:https://web.whatsapp.com/9cb02fd6-2067-4833-aa9f-ad2eb3f1aa7f.png)
 **1. Black box representation:**
 
 
