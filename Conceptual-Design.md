@@ -3,6 +3,7 @@
 **1.Black box representation:**
 ![Black Box](http://www.triz-journal.com/wp-content/uploads/2005/04/f42.jpg)
 
+![annotation](https://user-images.githubusercontent.com/46970931/52536965-1359d500-2d87-11e9-90a7-52c8d8cf33d3.png)
 
 
 
