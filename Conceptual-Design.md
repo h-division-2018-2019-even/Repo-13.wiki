@@ -25,8 +25,8 @@
 ### System Behavior table:
 
 **Morphological Chart:**
-||means1|means2|means3|
-|---|---|--|---|
+| |means1|means2|means3|
+|---|---|---|---|
 |locomotion||||
 |digging||||
 1. 
