@@ -1,6 +1,6 @@
 
 ![BLACK BOX]
-https://lh3.googleusercontent.com/nMGqQ0YlDZQBCjeasreMd2wBRKUEr8VXDOIHEK8_FP6h6zAZ5RbfhD-gL2u1Wzk2BJ8q3y8=s163.jpg
+http://www.triz-journal.com/wp-content/uploads/2005/04/f42.jpg
 **1. Black box representation:**
 
 
