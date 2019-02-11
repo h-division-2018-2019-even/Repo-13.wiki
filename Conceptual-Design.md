@@ -1,19 +1,16 @@
 # BLACK BOX:
 
 **1.Black box representation:**
-![Black Box](http://www.triz-journal.com/wp-content/uploads/2005/04/f42.jpg)
-
+<br/>
 ![annotation](https://user-images.githubusercontent.com/46970931/52536965-1359d500-2d87-11e9-90a7-52c8d8cf33d3.png)
-
-
-
+<br/>
 **2. List of main functions:**
 1.Collect sand/gravel. <br/>
 2. <br/>
 3. <br/>
 
-###system interaction - system behavior
-
+### System interaction - system behavior
+<br/>
 
 |user interaction | system behavior  |
 |-------|------|  
@@ -24,10 +21,11 @@
 |commands to return|bot comes back as per the instructions|
 
 ### User-to-Bot Interaction:
+<br/>
 ### System Behavior table:
-
+<br/>
 **Morphological Chart:**
-
+<br/>
 | Functions | Means 1 | Means 2 | Means 3 |
 |-----------|---------|---------|---------|
 |    locomotion       |     ![wheels](http://www.artbiz.com/fam_bot_files/image005.jpg)    | ![](https://i.ytimg.com/vi/mAMSd8paMsU/maxresdefault.jpg)         |  ![](https://c8.alamy.com/comp/D4TC02/the-teodor-heavy-duty-bomb-disposal-robot-D4TC02.jpg)      |
