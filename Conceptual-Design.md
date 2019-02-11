@@ -29,4 +29,4 @@
 | Functions | Means 1 | Means 2 | Means 3 |
 |-----------|---------|---------|---------|
 |    locomotion       |     ![wheels](http://www.artbiz.com/fam_bot_files/image005.jpg)    | ![](https://i.ytimg.com/vi/mAMSd8paMsU/maxresdefault.jpg)         |  ![](https://c8.alamy.com/comp/D4TC02/the-teodor-heavy-duty-bomb-disposal-robot-D4TC02.jpg)      |
-|   digging    |    ![](https://sc01.alicdn.com/kf/HTB1Rb5IbkSWBuNjSszd762eSpXak/20-ton-excavator-skeleton-bucket-types-CAT320.png)    |  http://contentinjection.com/wp-content/uploads/2014/03/latest-and-affordable-tilt-excavator.jpg      |  |
+|   digging    |    ![](https://sc01.alicdn.com/kf/HTB1Rb5IbkSWBuNjSszd762eSpXak/20-ton-excavator-skeleton-bucket-types-CAT320.png)    |  ![](http://contentinjection.com/wp-content/uploads/2014/03/latest-and-affordable-tilt-excavator.jpg)      |  |
