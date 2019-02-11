@@ -24,8 +24,10 @@
 <br/>
 ### System Behavior table:
 <br/>
+
 **Morphological Chart:**
-<br/>
+
+
 | Functions | Means 1 | Means 2 | Means 3 |
 |-----------|---------|---------|---------|
 |    locomotion       |     ![wheels](http://www.artbiz.com/fam_bot_files/image005.jpg)    | ![](https://i.ytimg.com/vi/mAMSd8paMsU/maxresdefault.jpg)         |  ![](https://c8.alamy.com/comp/D4TC02/the-teodor-heavy-duty-bomb-disposal-robot-D4TC02.jpg)      |
