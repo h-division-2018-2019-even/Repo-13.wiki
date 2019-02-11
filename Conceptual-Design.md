@@ -8,10 +8,12 @@
 
 
 **2. List of main functions:**
-1.Collect sand/gravel.
-2. 
-3. 
+1.Collect sand/gravel. <br/>
+2. <br/>
+3. <br/>
+
 ###system interaction - system behavior
+
 
 |user interaction | system behavior  |
 |-------|------|  
