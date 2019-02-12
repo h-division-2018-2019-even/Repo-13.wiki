@@ -5,10 +5,12 @@
 ![annotation](https://user-images.githubusercontent.com/46970931/52536965-1359d500-2d87-11e9-90a7-52c8d8cf33d3.png)
 <br/>
 **2. List of main functions:**
-1.Collect sand/gravel. <br/>
-2. <br/>
-3. <br/>
 
+1.Collect sand/gravel. <br/>
+2. locomotion<br/>
+3. storage of the sample <br/>
+4. indicates after the work is done <br/>
+5.functions through wireless connections.
 ### System interaction - system behavior
 <br/>
 
