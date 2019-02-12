@@ -9,8 +9,8 @@
 1.Collect sand/gravel. <br/>
 2. locomotion<br/>
 3. storage of the sample <br/>
-4. indicates after the work is done <br/>
-5.functions through wireless connections.
+4. indicating after the work is done <br/>
+5.functioning through wireless connections.
 ### System interaction - system behavior
 <br/>
 
