@@ -34,3 +34,4 @@
 |-----------|---------|---------|---------|
 |    locomotion       |     ![wheels](http://www.artbiz.com/fam_bot_files/image005.jpg)    | ![](https://i.ytimg.com/vi/mAMSd8paMsU/maxresdefault.jpg)         |  ![](https://c8.alamy.com/comp/D4TC02/the-teodor-heavy-duty-bomb-disposal-robot-D4TC02.jpg)      |
 |   digging    |    ![](https://sc01.alicdn.com/kf/HTB1Rb5IbkSWBuNjSszd762eSpXak/20-ton-excavator-skeleton-bucket-types-CAT320.png)    |  ![](http://contentinjection.com/wp-content/uploads/2014/03/latest-and-affordable-tilt-excavator.jpg)      | ![](https://store.engineersgarage.com/wp-content/uploads/2016/12/5-Axis-Servo-based-Robotic-arm-trainer-1.jpg) |
+| Indicators| ![](https://p.globalsources.com/IMAGES/PDT/B0229846961/Micro-Speakers.jpg)| ![](https://images-na.ssl-images-amazon.com/images/I/61iCTpHc-VL._SX466_.jpg)|![](https://www.delcomproducts.com/images/SBeaconRed.jpg)|
