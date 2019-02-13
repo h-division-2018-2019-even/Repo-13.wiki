@@ -11,7 +11,7 @@
 3. storage of the sample <br/>
 4. indicating after the work is done <br/>
 5.functioning through wireless connections.
-### System interaction - system behavior
+###3. System interaction - system behavior
 <br/>
 
 |user interaction | system behavior  |
@@ -22,12 +22,15 @@
 |commands to store the samples|stores the samples|
 |commands to return|bot comes back as per the instructions|
 
-### User-to-Bot Interaction:
-<br/>
 
 <br/>
 
-**Morphological Chart:**
+<br/>
+
+ **5.glass box representation**
+
+ 
+**6.Morphological Chart:**
 
 
 | Functions | Means 1 | Means 2 | Means 3 |
