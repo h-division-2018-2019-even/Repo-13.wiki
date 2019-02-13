@@ -12,7 +12,7 @@
 4. indicating after the work is done <br/>
 5.functioning through wireless connections.
 
-###3. System interaction - system behavior
+#3. System interaction - system behavior
 <br/>
 
 |user interaction | system behavior  |
