@@ -12,7 +12,7 @@
 4. indicating after the work is done <br/>
 5.functioning through wireless connections.
 
-**3. System interaction - system behavior**
+**3. user interaction - system behavior**
 <br/>
 
 |user interaction | system behavior  |
@@ -27,7 +27,9 @@
 <br/>
 
 <br/>
- **4.functional tree**
+ **hi**
+![excavation functional tree](https://user-images.githubusercontent.com/46970931/52732065-41d4eb80-2fe5-11e9-94c1-9f643b8db16c.jpg) 
+
 
  **5.glass box representation**
 
