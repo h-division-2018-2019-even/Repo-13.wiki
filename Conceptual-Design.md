@@ -45,7 +45,3 @@
 |        |         |           |          |
 
 <br/>
-
-## Functional Tree:- <br/>
-
-![](https://user-images.githubusercontent.com/46969186/52734505-6af87a80-2feb-11e9-9fd8-37cc03f2bce9.jpg)
