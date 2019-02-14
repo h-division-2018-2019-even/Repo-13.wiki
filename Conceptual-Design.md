@@ -7,26 +7,26 @@
 **2. List of main functions:**
 
 1.Collect sand/gravel. <br/>
-2. locomotion<br/>
-3. storage of the sample <br/>
-4. indicating after the work is done <br/>
-5.functioning through wireless connections.
+2.Locomotion<br/>
+3.Storage of the sample <br/>
+4.Indicating after the work is done <br/>
+5.Functioning through wireless connections.
 
-**3. user interaction - system behavior**
+**3.User-Interaction -- System Behavior**
 <br/>
 
-|user interaction | system behavior  |
+|User-Interaction | System Behavior  |
 |-------|------|  
-|bot is made to on| catches signals|
-||processes the signals  |
-|commands to move |catches the signals from the user |
-| |movement of the bot as per the signals sent  |
-|commands to dig the soil|catches the signals sent by the user|
-||the process of collection starts|
-|commands to store the samples|catches the signals from the user|
-|| the picker is directed to the storage  unit|
-|| the picker is directed to the storage  unit|
-|commands to return|bot comes back as per the instructions of the user|
+|Bot is turned on| Catches user-defined signal|
+||Processes the signals  |
+|Command to move |Catches the signals from the user |
+| |Movement of the bot as per the signals sent  |
+|Command to collect the soil|Collects soil|
+||The process of collection starts|
+|Command to store the samples|Stores the sample|
+|| The picker is directed to the storage  unit|
+|| The picker is directed to the storage  unit|
+|Command to return|Bot comes back as per the instructions of the user|
 
 
 <br/>
