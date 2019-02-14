@@ -34,6 +34,10 @@
  ## Functional Tree:- <br/>
 
 ![](https://user-images.githubusercontent.com/46970931/52772902-af256280-305f-11e9-8e40-9bca1cf3572e.jpg)
+<br/>
+##5.Glass Box:-
+
+![](https://user-images.githubusercontent.com/46969186/52774546-78e9e200-3063-11e9-81a4-26e7184b6d47.PNG)
  
 **6.Morphological Chart:**
 
