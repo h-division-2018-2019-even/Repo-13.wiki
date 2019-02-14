@@ -17,14 +17,13 @@
 
 |User-Interaction | System Behavior  |
 |-------|------|  
-|Bot is turned on| Catches user-defined signal|
+|User turns the switch| Bot is turned ON|
 ||Processes the signals  |
 |Command to move |Catches the signals from the user |
 | |Movement of the bot as per the signals sent  |
 |Command to collect the soil|Collects soil|
-||The process of collection starts|
+||Puts it into the container|
 |Command to store the samples|Stores the sample|
-|| The picker is directed to the storage  unit|
 || The picker is directed to the storage  unit|
 |Command to return|Bot comes back as per the instructions of the user|
 
