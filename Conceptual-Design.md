@@ -27,11 +27,10 @@
 <br/>
 
 <br/>
- **hi**
-![excavation functional tree](https://user-images.githubusercontent.com/46970931/52732065-41d4eb80-2fe5-11e9-94c1-9f643b8db16c.jpg) 
 
+ ## Functional Tree:- <br/>
 
- **5.glass box representation**
+![](https://user-images.githubusercontent.com/46969186/52734505-6af87a80-2feb-11e9-9fd8-37cc03f2bce9.jpg)
 
  
 **6.Morphological Chart:**
