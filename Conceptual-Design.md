@@ -51,3 +51,22 @@
 |        |         |           |          |
 
 <br/>
+
+##7.Concept Design:-
+<br/>
+###1st Concept:-
+<br/>
+![](https://user-images.githubusercontent.com/46970931/52774693-d8e08880-3063-11e9-8a54-e18e56edf93e.jpg)
+<br/>
+###2nd Concept:-
+<br/>
+![](https://user-images.githubusercontent.com/46970931/52774705-e0a02d00-3063-11e9-892c-0eb31bfed158.jpg)
+<br/>
+###3rd Concept:-
+<br/>
+![](https://user-images.githubusercontent.com/46970931/52774732-f1e93980-3063-11e9-9602-e0da0444cdf2.jpg)
+<br/>
+###4th Concept:-
+<br/>
+![](https://user-images.githubusercontent.com/46970931/52774720-eb5ac200-3063-11e9-8c1c-8db299cdb04d.jpg)
+<br/>
