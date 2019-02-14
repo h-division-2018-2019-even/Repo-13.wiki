@@ -7,10 +7,9 @@
 **2. List of main functions:**
 
 1.Collect sand/gravel. <br/>
-2.Locomotion<br/>
-3.Storage of the sample <br/>
-4.Indicating after the work is done <br/>
-5.Functioning through wireless connections.
+2.Locomotion. <br/>
+3.Storage of the sample. <br/>
+4.Indicating after the work is done. <br/>
 
 **3.User-Interaction -- System Behavior**
 <br/>
