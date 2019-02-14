@@ -17,7 +17,8 @@
 
 |user interaction | system behavior  |
 |-------|------|  
-|press on button| system activates|
+|bot is made to on| catches signals|
+||processes the signals  |
 |commands to move |moves as per the user requirements |
 |commands to dig the soil|digs the soil |
 |commands to store the samples|stores the samples|
