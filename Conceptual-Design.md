@@ -23,8 +23,8 @@
 | |Movement of the bot as per the signals sent  |
 |Command to collect the soil|Collects soil|
 ||Puts it into the container|
-|Command to store the samples|Stores the sample|
-|| The picker is directed to the storage  unit|
+|Command to store the samples|The picker is directed to the storage  unit|
+||Stores the sample. |
 |Command to return|Bot comes back as per the instructions of the user|
 
 
