@@ -25,7 +25,8 @@
 ||the process of collection starts|
 |commands to store the samples|catches the signals from the user|
 || the picker is directed to the storage  unit|
-|commands to return|bot comes back as per the instructions|
+|| the picker is directed to the storage  unit|
+|commands to return|bot comes back as per the instructions of the user|
 
 
 <br/>
