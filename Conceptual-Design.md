@@ -19,9 +19,12 @@
 |-------|------|  
 |bot is made to on| catches signals|
 ||processes the signals  |
-|commands to move |moves as per the user requirements |
-|commands to dig the soil|digs the soil |
-|commands to store the samples|stores the samples|
+|commands to move |catches the signals from the user |
+| |movement of the bot as per the signals sent  |
+|commands to dig the soil|catches the signals sent by the user|
+||the process of collection starts|
+|commands to store the samples|catches the signals from the user|
+|| the picker is directed to the storage  unit|
 |commands to return|bot comes back as per the instructions|
 
 
