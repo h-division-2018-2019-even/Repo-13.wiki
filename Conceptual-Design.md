@@ -35,8 +35,7 @@
 
  ## Functional Tree:- <br/>
 
-![](https://user-images.githubusercontent.com/46969186/52734505-6af87a80-2feb-11e9-9fd8-37cc03f2bce9.jpg)
-
+![](https://user-images.githubusercontent.com/46970931/52772902-af256280-305f-11e9-8e40-9bca1cf3572e.jpg)
  
 **6.Morphological Chart:**
 
