@@ -1,17 +1,19 @@
 # BLACK BOX:
 
-**1.Black box representation:**
+## 1.Black box representation:
 <br/>
+
 ![annotation](https://user-images.githubusercontent.com/46970931/52536965-1359d500-2d87-11e9-90a7-52c8d8cf33d3.png)
 <br/>
-**2. List of main functions:**
+
+## 2. List of main functions of system:
 
 1.Collect sand/gravel. <br/>
 2.Locomotion. <br/>
 3.Storage of the sample. <br/>
 4.Indicating after the work is done. <br/>
 
-**3.User-Interaction -- System Behavior**
+## 3.User-Interaction -- System Behavior Table
 <br/>
 
 |User-Interaction | System Behavior  |
@@ -31,15 +33,15 @@
 
 <br/>
 
- ## Functional Tree:- <br/>
+ ## 4. Functional Tree:- <br/>
 
 ![](https://user-images.githubusercontent.com/46970931/52772902-af256280-305f-11e9-8e40-9bca1cf3572e.jpg)
 <br/>
-##5.Glass Box:-
+## 5.Glass Box representation:-
 
 ![](https://user-images.githubusercontent.com/46969186/52774546-78e9e200-3063-11e9-81a4-26e7184b6d47.PNG)
  
-**6.Morphological Chart:**
+## 6.Morphological Chart:
 
 
 | Functions | Means 1 | Means 2 | Means 3 |
@@ -52,21 +54,27 @@
 
 <br/>
 
-##7.Concept Design:-
+## 7.Concept Design:-
 <br/>
-###1st Concept:-
+### 1st Concept:-
 <br/>
+
 ![](https://user-images.githubusercontent.com/46970931/52774693-d8e08880-3063-11e9-8a54-e18e56edf93e.jpg)
 <br/>
-###2nd Concept:-
+### 2nd Concept:-
 <br/>
+
 ![](https://user-images.githubusercontent.com/46970931/52774705-e0a02d00-3063-11e9-892c-0eb31bfed158.jpg)
 <br/>
-###3rd Concept:-
+
+### 3rd Concept:-
 <br/>
+
 ![](https://user-images.githubusercontent.com/46970931/52774732-f1e93980-3063-11e9-9602-e0da0444cdf2.jpg)
 <br/>
-###4th Concept:-
+
+### 4th Concept:-
 <br/>
+
 ![](https://user-images.githubusercontent.com/46970931/52774720-eb5ac200-3063-11e9-8c1c-8db299cdb04d.jpg)
 <br/>
