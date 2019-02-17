@@ -9,6 +9,7 @@
 
 # Pugh Chart:
 |Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
+|--------|-----|-----|-----|------|------|
 |1|Affordable|9|++|
 |2|User friendly|8|
 |3|Rugged|7|
