@@ -66,22 +66,11 @@ It meets all the requirements as expected by the client.
 ### Sub System 1:- Locomotion
 
 |1|Collection|Storage|
-|---|---|---|
-|Energy Interaction|||
-|Data Interaction|||
-|Material Interaction|||
-|Spatial Interaction|||
-
-**Explanation:-**
- 
-### Sub System 1:- Locomotion
-
-|1|Collection|Storage|
-|---|---|---|
-|Energy Interaction|||
-|Data Interaction|||
-|Material Interaction|||
-|Spatial Interaction|||
+|---|:---:|:---:|
+|Energy Interaction|1|0|
+|Data Interaction|1|1|
+|Material Interaction|1|0|
+|Spatial Interaction|1|1|
 
 **Explanation:-**
  
