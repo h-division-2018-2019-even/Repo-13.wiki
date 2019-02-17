@@ -44,3 +44,11 @@ It meets all the requirements as expected by the client.
 ![](https://github.com/h-division-2018-2019-even/Repo-13/blob/master/GlassN.PNG)
 
 
+### Identified Sub System List:-
+
+|Sl.No| Sub System Name |
+|----|-----|
+|1|Locomotion|
+|2|Collection|
+|3|Storage|
+
