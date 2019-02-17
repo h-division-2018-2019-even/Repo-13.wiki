@@ -14,9 +14,9 @@
 |User friendly|8|+|Datum|+|+|
 |Rugged|7|++|Datum|-|-|
 |Aesthetically Pleasing|5|++|Datum|-|++|
-|+ Score||50|--|17|18|
-|- Score||0|--|-12|-25|
-|Total||50|--|5|-7|
+||+ Score||50|--|17|18|
+||- Score||0|--|-12|-25|
+||Total||50|--|5|-7|
 
 **3. Justification of Pugh chart**
 
