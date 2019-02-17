@@ -52,3 +52,14 @@ It meets all the requirements as expected by the client.
 |2|Collection|
 |3|Storage|
 
+### Interaction Details:
+
+**Material Interactions**:- Solids, Liquids, and Gases flow from one sub system to next.
+
+**Energy Interactions**:- Energy that must be transmitted or shielded between sub systems.
+
+**Data Interactions**:- Signals (tactile,acoustics, electrical, visual, etc.) that must be processed from one Sub system to the next.
+
+**Spatial Interaction** Geometric dimensions, degree of freedom, tolerances and Constraints that must be maintained between the sub system.
+
+ 
