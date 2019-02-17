@@ -38,7 +38,7 @@
 <br/>
 ## 5.Glass Box representation:-
 
-![](https://user-images.githubusercontent.com/46969186/52774546-78e9e200-3063-11e9-81a4-26e7184b6d47.PNG)
+![](https://github.com/h-division-2018-2019-even/Repo-13/blob/master/GlassN.PNG)
  
 ## 6.Morphological Chart:
 
