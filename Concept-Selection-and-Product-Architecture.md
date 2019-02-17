@@ -63,3 +63,46 @@ It meets all the requirements as expected by the client.
 **Spatial Interaction** Geometric dimensions, degree of freedom, tolerances and Constraints that must be maintained between the sub system.
 
  
+### Sub System 1:- Locomotion
+
+|1|Collection|Storage|
+|---|---|---|
+|Energy Interaction|||
+|Data Interaction|||
+|Material Interaction|||
+|Spatial Interaction|||
+
+**Explanation:-**
+ 
+### Sub System 1:- Locomotion
+
+|1|Collection|Storage|
+|---|---|---|
+|Energy Interaction|||
+|Data Interaction|||
+|Material Interaction|||
+|Spatial Interaction|||
+
+**Explanation:-**
+ 
+### Sub System 2:- Collection
+
+|1|Locomotion |Storage|
+|---|---|---|
+|Energy Interaction|||
+|Data Interaction|||
+|Material Interaction|||
+|Spatial Interaction|||
+
+**Explanation:-**
+ 
+### Sub System 3:- Storage
+
+|1|Locomotion|Collection|
+|---|---|---|
+|Energy Interaction|||
+|Data Interaction|||
+|Material Interaction|||
+|Spatial Interaction|||
+
+**Explanation:-**
