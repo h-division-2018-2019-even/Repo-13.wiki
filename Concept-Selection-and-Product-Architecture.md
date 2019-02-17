@@ -15,8 +15,11 @@
 |4|Aesthetically Pleasing|5|
 
 **3. Justification of Pugh chart**
-  |design no.|objective|score given|justifications|
+
+ |design no.|objective|score given|justifications|
 |---------|---------|---------|---------|
+|||||
+
 **4. Selected design**
 
 
