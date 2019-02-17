@@ -1,11 +1,11 @@
-**1. Weights assigned to prioritized objectives**
+# Weights assigned to prioritized objectives:
 
-|s.no|objectives|scores|
+|Sl.No|Objectives|Score|
 |----|----------|------|
-|1| affordable|9|
-|2| user interactive|8|
-|3|portable|7|
-|4|rugged |5|
+|1|Affordable|9|
+|2|User interactive|8|
+|3|Portable|7|
+|4|Rugged |5|
 
 **2. Pugh chart**
 
