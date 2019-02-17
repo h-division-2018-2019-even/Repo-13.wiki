@@ -35,4 +35,12 @@ It meets all the requirements as expected by the client.
 
 **7. Functional tree Vs Component hierarchy**
 
-**8.System Interaction details table(for all the subsystems)**
+## 8.System Interaction details table(for all the subsystems)
+
+### Glass Box Representation:-
+
+**For clustering the function and Sub-Function to Generate Sub System List**
+
+![](https://github.com/h-division-2018-2019-even/Repo-13/blob/master/GlassN.PNG)
+
+
