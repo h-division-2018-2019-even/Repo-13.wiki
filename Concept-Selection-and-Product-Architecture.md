@@ -3,11 +3,16 @@
 |Sl.No|Objectives|Score|
 |----|----------|------|
 |1|Affordable|9|
-|2|User interactive|8|
-|3|Portable|7|
-|4|Rugged |5|
+|2|User friendly|8|
+|3|Rugged|7|
+|4|Aesthetically Pleasing |5|
 
-**2. Pugh chart**
+# Pugh Chart:
+|Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
+|1|Affordable|9|++|
+|2|User friendly|8|
+|3|Rugged|7|
+|4|Aesthetically Pleasing|5|
 
 **3. Justification of Pugh chart**
 
