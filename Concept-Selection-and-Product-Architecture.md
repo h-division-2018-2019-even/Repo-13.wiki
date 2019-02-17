@@ -88,10 +88,10 @@ It meets all the requirements as expected by the client.
 ### Sub System 3:- Storage
 
 |1|Locomotion|Collection|
-|---|---|:---:|
-|Energy Interaction|||
-|Data Interaction|||
-|Material Interaction|||
-|Spatial Interaction|||
+|---|:---:|:---:|
+|Energy Interaction|1|1|
+|Data Interaction|1|1|
+|Material Interaction|0|1|
+|Spatial Interaction|1|1|
 
 **Explanation:-**
