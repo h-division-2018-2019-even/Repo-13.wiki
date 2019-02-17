@@ -24,7 +24,9 @@
 |---------|---------|---------|---------|
 |||||
 
-**4. Selected design**
+# Selected Design:
+The best Design for our project is **Design 1**.
+It meets all the requirements as expected by the client. 
 
 
 **5. Clustering of sub-function and functions in to sub system in glass box/function tree.**
