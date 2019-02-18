@@ -43,6 +43,9 @@
 
 # Selected Design:
 The best Design for our project is **Design 1**.
+
+![](https://user-images.githubusercontent.com/46970931/52774693-d8e08880-3063-11e9-8a54-e18e56edf93e.jpg)
+
 It meets all the requirements as expected by the client. 
 
 
