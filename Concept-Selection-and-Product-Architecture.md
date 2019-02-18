@@ -30,6 +30,11 @@
 ||User friendly|||
 |2|Rugged|||
 ||Aesthetically Pleasing|||
+||Affordable|+| the 2 arms of the bot is unique and these increases the expenses to some extent |
+||User friendly|+|as per the instructions the bot does the work|
+|3|Rugged|-| 2 arms of the bot are not stable and has a low chances of controlling the stress on it |
+||Aesthetically Pleasing|-|the bot with protruding arms doesn't look good|
+
 
 
 # Selected Design:
