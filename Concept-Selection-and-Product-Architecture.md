@@ -20,9 +20,12 @@
 
 **3. Justification of Pugh chart**
 
- |design no.|objective|score given|justifications|
+ |design no.|objective|score given|justification|
 |---------|---------|---------|---------|
-|||||
+||Affordable|++|as the model is made of pipes on the lower part we can say that the total cost is reduced |
+||User friendly|+|the bot moves and activates as per the needs of user|
+||Rugged|++|the pipe basement is stable and can move over the uneven surfaces so the bot can withstand forces exerted on it|
+||Aesthetically Pleasing|++|the outer appearance of the bot is good looking |
 
 # Selected Design:
 The best Design for our project is **Design 1**.
