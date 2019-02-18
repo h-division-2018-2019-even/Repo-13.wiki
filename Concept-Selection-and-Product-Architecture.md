@@ -26,7 +26,6 @@
 ||User friendly|+|the bot moves and activates as per the needs of user|
 |1|Rugged|++|the pipe basement is stable and can move over the uneven surfaces so the bot can withstand forces exerted on it|
 ||Aesthetically Pleasing|++|the outer appearance of the bot is good looking |
-
 ||Affordable|| |
 ||User friendly|||
 |2|Rugged|||
