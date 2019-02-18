@@ -24,8 +24,14 @@
 |---------|---------|---------|---------|
 ||Affordable|++|as the model is made of pipes on the lower part we can say that the total cost is reduced |
 ||User friendly|+|the bot moves and activates as per the needs of user|
-||Rugged|++|the pipe basement is stable and can move over the uneven surfaces so the bot can withstand forces exerted on it|
+|1|Rugged|++|the pipe basement is stable and can move over the uneven surfaces so the bot can withstand forces exerted on it|
 ||Aesthetically Pleasing|++|the outer appearance of the bot is good looking |
+
+||Affordable|| |
+||User friendly|||
+|2|Rugged|||
+||Aesthetically Pleasing|||
+
 
 # Selected Design:
 The best Design for our project is **Design 1**.
