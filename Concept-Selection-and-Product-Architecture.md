@@ -36,7 +36,7 @@
 ||Aesthetically Pleasing|-|the bot with protruding arms doesn't look good|
 ||Affordable|--|the bot as to withstand the stress on it has to made with a proper material needs a lot of financial assistance and the motors in the arm would cost a lot |
 ||User friendly|+|as per the instructions of the user the bot does work|
-|2|Rugged|-|the bot having 1 protruding arm which is long makes the bot unstable in the field and the arm has to bear a lots of stress|
+|4|Rugged|-|the bot having 1 protruding arm which is long makes the bot unstable in the field and the arm has to bear a lots of stress|
 ||Aesthetically Pleasing|++|the bot having a siren is looking like a bot with head which is good looking|
 
 
