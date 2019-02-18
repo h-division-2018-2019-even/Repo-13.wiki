@@ -73,8 +73,10 @@ It meets all the requirements as expected by the client.
 |1|Locomotion|
 |2|Collection|
 |3|Storage|
-### Function Tree:
-![](https://github.com/h-division-2018-2019-even/Repo-13/issues/1#issue-409941394)
+### Function Tree:-
+
+![](https://github.com/h-division-2018-2019-even/Repo-13/blob/master/function%20tree%201.jpg)
+
 ### Interaction Details:
 
 **Material Interactions**:- Solids, Liquids, and Gases flow from one sub system to next.
