@@ -22,21 +22,21 @@
 
  |design no.|objective|score given|justification|
 |---------|---------|---------|---------|
-||Affordable|++|as the model is made of pipes on the lower part we can say that the total cost is reduced |
+|1|Affordable|++|as the model is made of pipes on the lower part we can say that the total cost is reduced |
 ||User friendly|+|the bot moves and activates as per the needs of user|
-|1|Rugged|++|the pipe basement is stable and can move over the uneven surfaces so the bot can withstand forces exerted on it|
+||Rugged|++|the pipe basement is stable and can move over the uneven surfaces so the bot can withstand forces exerted on it|
 ||Aesthetically Pleasing|++|the outer appearance of the bot is good looking |
-||Affordable|| |
+|2|Affordable|| |
 ||User friendly|||
-|2|Rugged|||
+||Rugged|||
 ||Aesthetically Pleasing|||
-||Affordable|+| the 2 arms of the bot is unique and these increases the expenses to some extent |
+|3|Affordable|+| the 2 arms of the bot is unique and these increases the expenses to some extent |
 ||User friendly|+|as per the instructions the bot does the work|
-|3|Rugged|-| 2 arms of the bot are not stable and has a low chances of controlling the stress on it |
+||Rugged|-| 2 arms of the bot are not stable and has a low chances of controlling the stress on it |
 ||Aesthetically Pleasing|-|the bot with protruding arms doesn't look good|
-||Affordable|--|the bot as to withstand the stress on it has to made with a proper material needs a lot of financial assistance and the motors in the arm would cost a lot |
+|4|Affordable|--|the bot as to withstand the stress on it has to made with a proper material needs a lot of financial assistance and the motors in the arm would cost a lot |
 ||User friendly|+|as per the instructions of the user the bot does work|
-|4|Rugged|-|the bot having 1 protruding arm which is long makes the bot unstable in the field and the arm has to bear a lots of stress|
+||Rugged|-|the bot having 1 protruding arm which is long makes the bot unstable in the field and the arm has to bear a lots of stress|
 ||Aesthetically Pleasing|++|the bot having a siren is looking like a bot with head which is good looking|
 
 
