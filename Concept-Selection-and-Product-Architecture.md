@@ -97,11 +97,19 @@ It meets all the requirements as expected by the client.
 |Material Interaction|1|0|
 |Spatial Interaction|1|1|
 
-**Explanation:-**
- 
+**Explanation:-** 
+
+* Energy Interaction to collection:-To collect material,Arm movement,sensors,motors require energy from the battery.
+
+* Data Interaction To Collection:-To collect sand we require to send the data from the user.
+
+* Material interaction: The bot has to collect the sand or gravel.
+
+* Spatial Interaction:our system is stable due to the arrangement of the locomotive system 
+
 ### Sub System 2:- Collection
 
-|1|Locomotion |Storage|
+|2|Locomotion |Storage|
 |---|:---:|:---:|
 |Energy Interaction|1|1|
 |Data Interaction|1|1|
@@ -109,10 +117,18 @@ It meets all the requirements as expected by the client.
 |Spatial Interaction|1|1|
 
 **Explanation:-**
+
+* Energy Interaction to Collection : the system has to move and collect the sand and it stores the material.
+
+* Data Interaction to Collection : as per the instructions of the user bot moves , collect and dumps.
+
+* Material Interaction to Collection : to collect the material the bot arm has to interact with sand and dump into the storage system and The user needs to give commands as to where and when to excavate so data interaction is also present.
+
+* Spatial Interaction to Collection: The material is collected in a storage which involves spatial interaction.
  
 ### Sub System 3:- Storage
 
-|1|Locomotion|Collection|
+|3|Locomotion|Collection|
 |---|:---:|:---:|
 |Energy Interaction|1|1|
 |Data Interaction|1|1|
@@ -120,3 +136,12 @@ It meets all the requirements as expected by the client.
 |Spatial Interaction|1|1|
 
 **Explanation:-**
+
+* Energy Interaction to Storage : When the bot is moving it needs energy to dig and store the soil/material therefore both energy  interaction is involved.
+
+* Data Interaction to Storage : The user needs to give commands as to where and when to excavate so data interaction is also present.
+
+* Material Interaction to Storage :When the bot is moving it needs energy to dig and store the soil/material therefore both energy and material interaction is involved. Energy to dig and store the soil/material therefore both energy and material interaction is involved.
+
+* Spatial Interaction to Storage: The material is collected in a storage which involves spatial interaction.
+
