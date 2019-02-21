@@ -101,11 +101,11 @@ It meets all the requirements as expected by the client.
 
 * Energy Interaction to collection:-To collect material,Arm movement,sensors,motors require energy from the battery.
 
-* Data Interaction To Collection:-To collect sand we require to send the data from the user.
+* Data Interaction To Collection:-To collect sand (which involves the movement of the parts like wheels to move towards the target) we require the data from the user.
 
-* Material interaction: The bot has to collect the sand or gravel.
+* Material interaction: as our bot has to collect the sand or gravel the bot has to interact with sand .
 
-* Spatial Interaction:our system is stable due to the arrangement of the locomotive system 
+* Spatial Interaction:our system is stable due to the arrangement of the locomotive system  
 
 ### Sub System 2:- Collection
 
@@ -118,11 +118,11 @@ It meets all the requirements as expected by the client.
 
 **Explanation:-**
 
-* Energy Interaction to Collection : the system has to move and collect the sand and it stores the material.
+* Energy Interaction to Collection : the system has to move and collect the sand(that involves the movement of the arms that require motors) and it stores the material(the involves the movement of the arm).
 
 * Data Interaction to Collection : as per the instructions of the user bot moves , collect and dumps.
 
-* Material Interaction to Collection : to collect the material the bot arm has to interact with sand and dump into the storage system and The user needs to give commands as to where and when to excavate so data interaction is also present.
+* Material Interaction to Collection : to collect the material the bot arm has to interact with sand and dump into the storage system (there is material transfer that is the sand is moved from ground to bot's picker ).
 
 * Spatial Interaction to Collection: The material is collected in a storage which involves spatial interaction.
  
@@ -137,7 +137,7 @@ It meets all the requirements as expected by the client.
 
 **Explanation:-**
 
-* Energy Interaction to Storage : When the bot is moving it needs energy to dig and store the soil/material therefore both energy  interaction is involved.
+* Energy Interaction to Storage : When the bot is moving it needs energy to dig and store the soil/material therefore  energy  interaction is involved.
 
 * Data Interaction to Storage : The user needs to give commands as to where and when to excavate so data interaction is also present.
 
