@@ -7,3 +7,4 @@
   
  **2.locomotion**
   
+![excavation bot locomotion ](https://user-images.githubusercontent.com/46970931/54073093-24740400-42a9-11e9-9459-c9438dfe0b46.jpg)
