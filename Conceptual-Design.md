@@ -58,7 +58,7 @@
 ### 1st Concept:-
 <br/>
 
-![](https://user-images.githubusercontent.com/46970931/52774693-d8e08880-3063-11e9-8a54-e18e56edf93e.jpg)
+
 <br/>
 ### 2nd Concept:-
 <br/>
