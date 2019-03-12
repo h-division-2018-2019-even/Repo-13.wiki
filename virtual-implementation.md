@@ -8,3 +8,10 @@
  **2.locomotion**
   
 ![excavation bot locomotion ](https://user-images.githubusercontent.com/46970931/54073093-24740400-42a9-11e9-9459-c9438dfe0b46.jpg)
+ 
+**flow chart:**
+ 1. locomotion 
+
+
+ (![locomotion](https://user-images.githubusercontent.com/46970931/54220076-9735e700-4516-11e9-8456-46fa697c498a.jpg))
+2.
