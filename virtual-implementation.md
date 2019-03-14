@@ -17,7 +17,8 @@
 
 2.collection
 
-![collection ](https://user-images.githubusercontent.com/46970931/54220506-93569480-4517-11e9-898d-121008dbcf88.jpg)
+![correct collection ](https://user-images.githubusercontent.com/46970931/54349260-e2640d00-4670-11e9-9b40-4ee7978d3d5f.jpg)
+
 
 3.storage
 
