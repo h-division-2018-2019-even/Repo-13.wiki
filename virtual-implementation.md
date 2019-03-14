@@ -21,5 +21,4 @@
 
 3.storage
 
-![storage ](https://user-images.githubusercontent.com/46970931/54220706-04964780-4518-11e9-8b0b-04af57230bd3.jpg)
-
+![correct storage ](https://user-images.githubusercontent.com/46970931/54348671-8947a980-466f-11e9-9792-caf6198ebc2b.jpg)
