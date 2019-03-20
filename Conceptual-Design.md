@@ -54,11 +54,12 @@
 <br/>
 
 ## 7.Concept Design:-
+
 <br/>
-**1st Concept:-**
+**1st concept**
 <br/>
 
-![](![correct](https://user-images.githubusercontent.com/46970931/54072049-5f6f3b00-429b-11e9-84d8-9a10b3ebfc00.jpeg))
+![correct](https://user-images.githubusercontent.com/46970931/54072049-5f6f3b00-429b-11e9-84d8-9a10b3ebfc00.jpeg)
 <br/>
 ### 2nd Concept:-
 <br/>
