@@ -22,7 +22,7 @@
 
  |design no.|objective|score given|justification|
 |---------|---------|---------|---------|
-|1|Affordable|++|as the model is made of pipes on the lower part we can say that the total cost is reduced |
+|1|Affordable|++| as there is no complexity  in the parts of the bot it will cost less   |
 ||User friendly|+|the bot moves and activates as per the needs of user|
 ||Rugged|++|the pipe basement is stable and can move over the uneven surfaces so the bot can withstand forces exerted on it|
 ||Aesthetically Pleasing|++|the outer appearance of the bot is good looking |
