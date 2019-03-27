@@ -49,3 +49,10 @@
 
 ![COLLECTOR ](https://user-images.githubusercontent.com/46970931/55094538-94bdba80-50dc-11e9-8f23-f073628a8505.jpg)
 
+7. storage 
+
+
+8. 3D MODEL OF THE BOT IN DIFFERENT ANGLES 
+
+
+**BILL OF MATERIALS**
