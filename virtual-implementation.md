@@ -45,5 +45,7 @@
 
 ![basement macha ](https://user-images.githubusercontent.com/46970931/55094440-6f30b100-50dc-11e9-9d95-0ab777f61bea.jpg)
 
+6. collector 
 
+![COLLECTOR ](https://user-images.githubusercontent.com/46970931/55094538-94bdba80-50dc-11e9-8f23-f073628a8505.jpg)
 
