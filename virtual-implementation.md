@@ -33,5 +33,10 @@
 ![dc motor ](https://user-images.githubusercontent.com/46970931/55092714-07c53200-50d9-11e9-82ef-0e771397fbda.jpg)
 
 3.wheels
+ 
+4. base bolts 
+
+![BASE BOLT ](https://user-images.githubusercontent.com/46970931/55094241-06493900-50dc-11e9-805d-326d2ea5e950.jpg)
+
 
 
