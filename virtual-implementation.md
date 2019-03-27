@@ -23,3 +23,10 @@
 3.storage
 
 ![correct storage ](https://user-images.githubusercontent.com/46970931/54348671-8947a980-466f-11e9-9792-caf6198ebc2b.jpg)
+
+**3D model of the system **
+
+1.assembly of the bot 
+
+2.  dc motor
+   
