@@ -28,5 +28,10 @@
 
 1.assembly of the bot 
 
-2.  dc motor
+2.dc motor
    
+![dc motor ](https://user-images.githubusercontent.com/46970931/55092714-07c53200-50d9-11e9-82ef-0e771397fbda.jpg)
+
+3.wheels
+
+
