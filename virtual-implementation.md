@@ -53,7 +53,7 @@
 
 
 8. 3D MODEL OF THE BOT IN DIFFERENT ANGLES 
-
+ ![](![WhatsApp Image 2019-03-17 at 23 52 40](https://user-images.githubusercontent.com/46970931/56427161-706a8d80-62d8-11e9-8715-787483d314c3.jpeg))
 
 **BILL OF MATERIALS**
 |Sno.|Part name |Material with which the part is made up of |Description about the part |Quantity required |Fabrication needed |
