@@ -61,5 +61,5 @@
 |------|----|----|---------|---------|-----------|
 |1|DC motor|-| 60 rpm | 2 | No |
 |2|DC Motor| - | 3.5 rpm | 1 | No |
-|3|Wheels| plastic and Rubber| 4 | No |
-|4|Storage| Foam Sheet | 1 | Cutting and Joining |
+|3|Wheels| plastic and Rubber| 4cm width, 14cm diameter | 4 | No |
+|4|Storage| Foam Sheet |13cm width, 5cm hight, 7cm  length | 1 | Cutting and Joining |
