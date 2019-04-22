@@ -57,5 +57,4 @@
 
 **BILL OF MATERIALS**
 |Sno.|Part name |Material with which the part is made up of |Description about the part |Quantity required |Fabrication needed |
-
 |------|----|----|---------|---------|-----------|
