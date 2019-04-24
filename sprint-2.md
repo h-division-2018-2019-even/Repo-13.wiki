@@ -10,7 +10,7 @@
  2.data interaction:
    
  3.energy interaction:
-  the system has to move and collect the sand(that involves the movement of the arms that require motors) and it stores the material(the involves the movement of the arm) so 
+  the system has to move and collect the sand(that involves the movement of the arms that require motors) and it stores the material(the involves the movement of the arm) so with the help of 12 V battery power is supplied to two 60 rpm DC motors and 9V supply from battery is given to Arduino.
 ### program 
  int trigpin=4;
 int echopin=5;
