@@ -13,6 +13,7 @@
 
  3.energy interaction:
   the system has to move and collect the sand(that involves the movement of the arms that require motors) and it stores the material(the involves the movement of the arm) so with the help of 12 V battery power is supplied to two 60 rpm DC motors and 9V supply from battery is given to Arduino.
+
  4.Spatial Interaction : The material is collected in a storage which involves spatial interaction as the picker moves up and down showing 2 degree of freedom
 ### program 
  
