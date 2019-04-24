@@ -10,7 +10,7 @@
  2.data interaction:
    
  3.energy interaction:
- 
+  the system has to move and collect the sand(that involves the movement of the arms that require motors) and it stores the material(the involves the movement of the arm) so 
 ### program 
  int trigpin=4;
 int echopin=5;
