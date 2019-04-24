@@ -171,3 +171,8 @@ void left()
   digitalWrite(9,HIGH);
 
 }
+float getdistance() { float duration,distance; digitalWrite(trigpin,LOW); delayMicroseconds(2);
+
+digitalWrite(trigpin,HIGH); delayMicroseconds(10); digitalWrite(trigpin,LOW);
+
+duration=pulseIn(echopin,HIGH); distance=duration*0.017; return distance; }
