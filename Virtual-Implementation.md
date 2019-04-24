@@ -66,4 +66,7 @@
 |5|Picker| Metal Sheet | 11cm width, 16cm length| 1 | Cutting, Joining, Bending |
 |6|Base|Acrylic Sheet | 30cm Length, 24cm breadth | 1 | cutting |
 |7|2 channel relay | - | Helps to Drive the DC motor | 3 | No |
- 
+|8| |  |  |  |  | 
+|9| |  |  |  |  |
+|10| |  |  |  |  |  
+|11| |  |  |  |  | 
