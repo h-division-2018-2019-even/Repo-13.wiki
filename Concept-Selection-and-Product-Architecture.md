@@ -118,7 +118,7 @@ It meets all the requirements as expected by the client.
 
 **Explanation:-**
 
-* Energy Interaction to Collection : the system has to move and collect the sand(that involves the movement of the arms that require motors) and it stores the material(the involves the movement of the arm).
+* Energy Interaction to Collection : the system has to move and collect the sand(that involves the movement of the arms that require motors) and it stores the material(the involves the movement of the arm) so energy is needed .
 
 * Data Interaction to Collection : as per the instructions of the user bot moves , collect and dumps.
 
