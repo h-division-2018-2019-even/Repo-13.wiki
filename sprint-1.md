@@ -5,12 +5,13 @@
  3. attaching 60 rpm DC Motors and dummy shafts to the metal clamps 
  4. making the relevant connections to the base that would support the locomotion of the bot 
 ## interaction aspect details 
- 1.material interaction :
-
- 2.data interaction:
-
+1.data interaction:
+the Program from Arduino IDE sent to  Arduino Mega 2560 with the help of MIT app signals are sent  to Bluetooth .From
+Bluetooth the instruction are sent to Arduino Mega 2560 then Arduino Mega 2560 runs the program as per the  need of the user.
+ 2.material interaction :
+  
  3.energy interaction:
- 
+  with the help of 12 V battery power is supplied to two 60 rpm DC motors and 9V supply from battery is given to Arduino.
 ### program 
  int trigpin=4;
 int echopin=5;
@@ -163,18 +164,4 @@ void left()
 
   digitalWrite(9,HIGH);
 
-}
-float getdistance() 
-{
-  float duration,distance;
-  digitalWrite(trigpin,LOW);
-  delayMicroseconds(2);
-
-  digitalWrite(trigpin,HIGH);
-  delayMicroseconds(10);
-  digitalWrite(trigpin,LOW);
-
-  duration=pulseIn(echopin,HIGH);
-  distance=duration*0.017;
- return distance;
 }
