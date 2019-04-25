@@ -34,7 +34,7 @@
 ||User friendly|+|as per the instructions the bot does the work|
 ||Rugged|-| 2 arms of the bot are not stable and has a low chances of controlling the stress on it |
 ||Aesthetically Pleasing|-|the bot with protruding arms doesn't look good|
-|4|Affordable|--|the bot as to withstand the stress on it has to made with a proper material needs a lot of financial assistance and the motors in the arm would cost a lot |
+|4|Affordable|--|the bot has to withstand the stress on so it has to be made with a proper material needs a lot of financial assistance and the motors in the arm would cost a lot |
 ||User friendly|+|as per the instructions of the user the bot does work|
 ||Rugged|-|the bot having 1 protruding arm which is long makes the bot unstable in the field and the arm has to bear a lots of stress|
 ||Aesthetically Pleasing|++|the bot having a siren is looking like a bot with head which is good looking|
