@@ -16,4 +16,26 @@
 
  4.Spatial Interaction : The material is collected in a storage which involves spatial interaction as the picker moves up and down showing 2 degree of freedom
 ### program 
- 
+ void lift()
+{
+  
+  Serial.println("Lift");
+  digitalWrite(6,LOW);
+  digitalWrite(7,HIGH);
+}
+
+void drop()
+{
+  Serial.println("Drop");
+  digitalWrite(6,HIGH);
+  digitalWrite(7,LOW);
+}
+
+void stoppick()
+{
+  
+  Serial.print("Break");
+  digitalWrite(6,LOW);
+  digitalWrite(7,LOW);
+  
+}
