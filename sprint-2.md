@@ -39,3 +39,4 @@ void stoppick()
   digitalWrite(7,LOW);
   
 }
+### photo of the subsystem 
