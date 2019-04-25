@@ -172,7 +172,9 @@ void left()
 
 }
 float getdistance() { float duration,distance; digitalWrite(trigpin,LOW); delayMicroseconds(2);
-
 digitalWrite(trigpin,HIGH); delayMicroseconds(10); digitalWrite(trigpin,LOW);
 
 duration=pulseIn(echopin,HIGH); distance=duration*0.017; return distance; }
+
+### subsystem photo 
+![](blob:https://web.whatsapp.com/682f642e-24b0-4eb3-807d-8b958719d942)
