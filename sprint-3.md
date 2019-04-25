@@ -13,4 +13,4 @@
 4.Spatial Interaction : The material is collected in a storage which involves spatial interaction as the picker moves up and down showing 2 degree of freedom
   
 ### subsystems photo 
- 
+ ![WhatsApp Image 2019-04-25 at 13 55 34 (1)](https://user-images.githubusercontent.com/46970931/56722212-3845cd80-6764-11e9-9e01-28c766e6aa00.jpeg)
