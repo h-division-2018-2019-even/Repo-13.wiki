@@ -24,7 +24,7 @@
 |---------|---------|---------|---------|
 |1|Affordable|++| as there is no complexity  in the parts of the bot so it will cost less   |
 ||User friendly|+|the bot moves and activates as per the needs of user|
-||Rugged|++|the pipe basement is stable and can move over the uneven surfaces so the bot can withstand forces exerted on it|
+||Rugged|++|the  basement is stable and can move over the uneven surfaces so the bot can withstand forces exerted on it|
 ||Aesthetically Pleasing|++|the outer appearance of the bot is good looking |
 |2|Affordable|| |
 ||User friendly|||
