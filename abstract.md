@@ -1,0 +1,12 @@
+Create one more page called as abstract and write a brief abstract about your project in this wiki page. This page will not have more than 2 paragraphs. Each paragraph should consist at least 150 words. Abstract should consist of Problem identified, overview of the solution  and future scope of the project work. 
+  
+our team  as per the demand of our client we were given a need statement of creating a excavation bot that can excavate sea sand of as per the demand of our client at the beginning we have created  4 prototypes of the bot and of that we selected the best suited one by pugh chart to achieve the need statement in the easy way possible we choose the 1st model 
+to make our model more interactive  connection are made with bluetooth our bot is stable rugged and user friendly one of the attractive point of our bot is that it is less expensive we used a picker as our excavating tool which is attached to a 3.5 rpm dc motor the mechanism is as simple but it is effective 
+
+ our bot is work efficient and shows its best performance in the excavation field helping many archaeologist to achieve removing soil the need of humans will be reduced reducing the cost for the man power 
+*****************************
+We created this model as per our problem statement to build a excavator that can be controlled by using a mobile application and can excavate the soil.There are some existing solutions like the Mechanical Shovel and a generic trademark JCB. Excavator toys are available in the market. The JCBs cannot be controlled by using mobile app.The excavator toys cannot sustain heavy loads.Our Model can be used by anyone and can be controlled bu the easy to use app with very simple interface. It can move on its own and no one needs to pull or push it anywhere.
+
+We used 10 rpm for the axle shaft so that it provides the shaft with maximum torque required to excavate the soil. The model is capable of excavating,collection and storage in one container without the need for an extra container.The shaft can be move forward or backward as per the user needs. The model can be controlled by Bluetooth and a simple user-friendly app.
+
+This model can not only be used as a mode of entertainment, but it can also be used as a concept to demonstrate bigger models. It can be used to teach students about various mechanisms, use of Bluetooth and Arduino Boards.
