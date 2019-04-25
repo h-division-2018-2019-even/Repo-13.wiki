@@ -11,6 +11,6 @@
 3.energy interaction: so with the help of 12 V battery power is supplied to two 60 rpm DC motors and 9V supply from battery is given to Arduino.
 
 4.Spatial Interaction : The material is collected in a storage which involves spatial interaction as the picker moves up and down showing 2 degree of freedom
- 
-### program 
+  
+### subsystems photo 
  
