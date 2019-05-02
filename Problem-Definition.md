@@ -13,7 +13,7 @@ Users: Scientists & researchers(Space Organisations),mining companies,excavation
 
 | **Sl no.** |         **Question**       |     **Answer**     | **Category**| 
 |------|-----|-----|-------|
-| 1 | What are the materials the bot has to collect?| Soil sample and gravel.  | Objective | 
+| 1 | What are the materials the bot has to collect?| Soil sample .  | Objective | 
 | 2 | What is the purpose of the excavation bot ?|To collect and store sand,gravel,mud.  |Objective |
 | 3 |what are the areas where you want to use the excavation bot |Mining areas, excavation team . |Objective |
 | 4 |  What should be the mode of interaction with the operator ? | user interface | objective |
