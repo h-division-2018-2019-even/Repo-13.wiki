@@ -47,7 +47,6 @@
 |-----------|---------|---------|---------|
 |    Locomotion       |     ![](https://cdn.sparkfun.com//assets/parts/1/0/4/6/3/13259-02.jpg)    |  ![](https://static.turbosquid.com/Preview/001213/081/SM/tank-tracks-animation-wheel-model_D.jpg) | ![](https://www.horme.com.sg/Images/product/201407022138516U3TAGOOHI0DG_340.jpg) |
 |   Collecting    |    ![](https://sc01.alicdn.com/kf/HTB1Rb5IbkSWBuNjSszd762eSpXak/20-ton-excavator-skeleton-bucket-types-CAT320.png)    |  ![](http://contentinjection.com/wp-content/uploads/2014/03/latest-and-affordable-tilt-excavator.jpg)      | ![](https://store.engineersgarage.com/wp-content/uploads/2016/12/5-Axis-Servo-based-Robotic-arm-trainer-1.jpg) |
-| Indicators| ![](https://p.globalsources.com/IMAGES/PDT/B0229846961/Micro-Speakers.jpg)| ![](https://images-na.ssl-images-amazon.com/images/I/61iCTpHc-VL._SX466_.jpg)|![](https://www.delcomproducts.com/images/SBeaconRed.jpg)|
 | Compartment for storage   |  ![](https://storage.googleapis.com/3d_model_images/278/2781289/my-customized-cylindrical-container-3d-model-KltwJp3rO_200.jpg)  | ![](https://images.homedepot-static.com/productImages/d9be6e1f-311a-4a51-93d8-e3e7684b1ce4/svn/sand-pebble-taupe-neatfreak-bins-baskets-05622c012-d2c2acc012-64_300.jpg)  |  ![](https://t4.ftcdn.net/jpg/01/90/19/53/160_F_190195327_liUdAHs18tYTxtFIuIF9fkiBORHqexhF.jpg) |
 |        |         |           |          |
 
