@@ -59,8 +59,8 @@
 
 |Sno.|Part name |Material with which the part is made up of |Description about the part |Quantity required |Fabrication needed |
 |------|----|----|---------|---------|-----------|
-|1|DC motor|-| 60 rpm | 2 | No |
-|2|DC Motor| - | 3.5 rpm | 1 | No |
+|1|DC motor|-| 60 rpm | 4 | fitting |
+|2|DC Motor| - | 3.5 rpm | 1 | fitting |
 |3|Wheels| plastic and Rubber| 4cm width, 14cm diameter | 4 | No |
 |4|Storage| Foam Sheet |13cm width, 5cm hight, 7cm  length | 1 | Cutting and Joining |
 |5|Picker| Metal Sheet | 11cm width, 16cm length| 1 | Cutting, Joining, Bending |
@@ -70,4 +70,4 @@
 |9|battery | Lead acid battery | 12V,1300mAh  | 1 | Fitting  |
 |10|Bread board  |  plastic  | 400 points  | 1 | fitting and connection |  
 |11|Jumper wires  | copper | 40pc, 20cm, 10colours.Male female ,female female ,male male wires  | 40+ |Connecting  | 
-
+|12|Micro controller|Arduino mega   |AT2560 |1  |fitting|
