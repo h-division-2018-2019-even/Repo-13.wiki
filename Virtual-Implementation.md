@@ -66,7 +66,8 @@
 |5|Picker| Metal Sheet | 11cm width, 16cm length| 1 | Cutting, Joining, Bending |
 |6|Base|Acrylic Sheet | 30cm Length, 24cm breadth | 1 | cutting |
 |7|2 channel relay | - | Helps to Drive the DC motor | 3 | No |
-|8| |  |  |  |  | 
-|9| |  |  |  |  |
-|10| |  |  |  |  |  
-|11| |  |  |  |  | 
+|8|nuts and screws| metal  |Diameter: 3.5mm Length:16mm  |  | fitting | 
+|9|battery | Lead acid battery | 12V,1300mAh  | 1 | Fitting  |
+|10|Bread board  |  plastic  | 400 points  | 1 | fitting and connection |  
+|11|Jumper wires  | copper | 40pc, 20cm, 10colours.Male female ,female female ,male male wires  | 40+ |Connecting  | 
+
