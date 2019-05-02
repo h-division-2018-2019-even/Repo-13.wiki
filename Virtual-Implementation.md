@@ -2,7 +2,8 @@
  **sub system:**
 
  **1.collection**
-![collection pic](https://user-images.githubusercontent.com/46970931/54340683-ef2b3580-465d-11e9-8cf2-42b74b612039.jpg)
+![correct ckt ](https://user-images.githubusercontent.com/46970931/57062549-258c4500-6cde-11e9-9f30-da0c4af430ae.jpg)
+
  
   
  **2.locomotion**
