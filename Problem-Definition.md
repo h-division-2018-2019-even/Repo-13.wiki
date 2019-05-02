@@ -14,22 +14,21 @@ Users: Scientists & researchers(Space Organisations),mining companies,excavation
 | **Sl no.** |         **Question**       |     **Answer**     | **Category**| 
 |------|-----|-----|-------|
 | 1 | What are the materials the bot has to collect?| Soil sample .  | Objective | 
-| 2 | What is the purpose of the excavation bot ?|To collect and store sand,gravel,mud.  |Objective |
+| 2 | What is the purpose of the excavation bot ?|To collect and store sand,mud.  |Objective |
 | 3 |what are the areas where you want to use the excavation bot |Mining areas, excavation team . |Objective |
 | 4 |  What should be the mode of interaction with the operator ? | user interface | objective |
 | 5 | Do you want the robot to be rugged?| Yes | Objective | 
 | 6 |Maximum cost of the bot?  | The cost must not exceed 4000 INR. | Constraint |
 | 7 |Any age requirement for the usage of the bot?  |Yes,above age 16+.| constraint |
-| 8 | How deep should be the hole when it starts to dig? | Minimum 8cm.| Constraint |
+| 8 | How deep should be the excavation when it starts to collect? | Minimum 3cm.| Constraint |
 | 9 |Please specify dimensions for the bot.  |(40cmx40cmx20cm)|Constraint |
 | 10 | What is the maximum weight of the bot? |The bot should not exceed 2 kg.|Constraint|
 | 11 | In which terrain you want the robot to work ?|Loamy soil and wet sand. |constraint|
 | 12 | For how long the bot should work efficently ? | for approximately 3 hours | constaint| 
 | 13 | What is the range of the wireless controller ? | approximately five sq.feet |constraint |
 | 14 | What is storage capacity of the bot ?| 100 gms | constraint|
-| 15 | Do you want the bot to alert the user once the task is complete? |Yes|Function|
-| 16 | Do you want the bot to Load and dump ? |Yes|Function|
-| 17 | Do you want the bot to pass over the obstacles ? |Yes|Function|
+| 15 | Do you want the bot to Load and dump ? |Yes|Function|
+| 16 | Do you want the bot to pass over the obstacles ? |Yes|Function|
 | 17 | Do you want the bot to store sand ? |Yes|Function|
 
 
