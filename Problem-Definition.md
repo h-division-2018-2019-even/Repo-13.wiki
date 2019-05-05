@@ -104,10 +104,9 @@ Users: Scientists & researchers(Space Organisations),mining companies,excavation
 ## **1.3 List of Functions :**
 
 1. The bot should collect the sample from the ground.
-2. Indication of load.
-3. Loading and dumping
-4. Digging soil.
-5. Trenching
+2. Loading and dumping
+3. Digging soil.
+4. Trenching
 
 **Problem Definition Version 1.3**
 
