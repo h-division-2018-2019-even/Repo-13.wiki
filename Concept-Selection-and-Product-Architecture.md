@@ -99,7 +99,7 @@ It meets all the requirements as expected by the client.
 
 **Explanation:-** 
 
-* Energy Interaction :-To collect move ,sensors,motors require energy from the battery.
+* Energy Interaction :-To  move ,sensors,motors require energy from the battery.
 
 * Data Interaction :-To collect sand (which involves the movement of the parts like wheels to move towards the target) we require the data from the user which makes the bot to move .
 
