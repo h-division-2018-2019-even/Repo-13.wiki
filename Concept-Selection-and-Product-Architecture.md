@@ -99,13 +99,13 @@ It meets all the requirements as expected by the client.
 
 **Explanation:-** 
 
-* Energy Interaction to collection:-To collect material,Arm movement,sensors,motors require energy from the battery.
+* Energy Interaction :-To collect move ,sensors,motors require energy from the battery.
 
-* Data Interaction To Collection:-To collect sand (which involves the movement of the parts like wheels to move towards the target) we require the data from the user.
+* Data Interaction :-To collect sand (which involves the movement of the parts like wheels to move towards the target) we require the data from the user which makes the bot to move .
 
-* Material interaction: as our bot has to collect the sand or gravel the bot has to interact with sand .
+* Material interaction: as our bot has to collect the sand or gravel the bot has to interact with sand while moving.
 
-* Spatial Interaction:our system is stable due to the arrangement of the locomotive system  
+* Spatial Interaction:our system is stable due to the arrangement of the locomotive system. 
 
 ### Sub System 2:- Collection
 
