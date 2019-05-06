@@ -55,7 +55,7 @@ It meets all the requirements as expected by the client.
 
 ## 7. Functional tree Vs Component hierarchy
 
-![](https://github.com/h-division-2018-2019-even/Repo-13/blob/master/compo%20hirarchy.PNG)
+![](https://github.com/h-division-2018-2019-even/Repo-13/blob/master/Capture.PNG?raw=true)
 
 ## 8.System Interaction details table(for all the subsystems)
 
