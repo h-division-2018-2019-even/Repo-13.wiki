@@ -10,7 +10,7 @@
 
 1.Collect sand/gravel. <br/>
 2.Locomotion. <br/>
-3.Storage of the sample and Indicating after the work is done. <br/>
+3.Storage of the sample. <br/>
 
 ## 3.User-Interaction -- System Behavior Table
 <br/>
