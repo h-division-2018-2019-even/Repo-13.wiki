@@ -10,3 +10,5 @@ Here its:-
 
 [1. Problem Defination](https://github.com/h-division-2018-2019-even/Repo-13/wiki/Problem-Definition)
 
+[2. Conceptual Design](https://github.com/h-division-2018-2019-even/Repo-13/wiki/Conceptual-Design)
+
